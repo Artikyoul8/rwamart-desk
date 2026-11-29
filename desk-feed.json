@@ -1,7 +1,67 @@
 {
   "schema": 1,
-  "updated": "2026-11-27T23:48:07-05:00",
+  "updated": "2026-11-28T23:48:26-05:00",
   "entries": [
+    {
+      "id": "MART-2026-11-28-001",
+      "date": "2026-11-28",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Stablecoins",
+      "tier": "A",
+      "head": "Stablecoins total $273.16B on RWA.xyz, down 4.86% in 30 days, as holders rise to 309.76M",
+      "fact": "RWA.xyz data dated November 29 shows $273.16B of stablecoins outstanding, 4.86% less than 30 days earlier. Over the same period the dashboard's holder count rose 1.86% to 309.76M.",
+      "num": "$273.16B",
+      "numLabel": "total stablecoin market value on RWA.xyz, data dated November 29",
+      "mech": "",
+      "mechanism": "RWA.xyz adds up the supply of fiat-pegged tokens across the blockchains it tracks. For reserve-backed coins, a lower total generally means more tokens were redeemed with issuers and burned than were newly minted.",
+      "implication": "Stablecoins are the cash leg for most onchain fund and stock trades, so a shrinking float is worth tracking next to tokenized Treasury balances, which RWA.xyz puts at $14.15B.",
+      "evidence": [
+        "Tether's USDT leads at $173.08B, followed by Circle's USDC at $68.25B",
+        "Ethena USDe is third at $4.95B, ahead of DAI at $4.33B",
+        "Monthly transfer volume shown at $4.27T, down 58.54% from 30 days earlier"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/stablecoins"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: tokenized Treasury total of $14.15B on the same date",
+          "u": "https://app.rwa.xyz/treasuries"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-11-28-002",
+      "date": "2026-11-28",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Stablecoins",
+      "tier": "A",
+      "head": "Binance Pay, DK Bank and Tether sign non-binding MOU to bring USDT payments to Bhutan merchants",
+      "fact": "On November 28 in Bangkok, Binance Pay, DK Bank and Tether signed a non-binding memorandum of understanding (MOU) to promote stablecoin payments, starting with USDT, on Bhutan's merchant network. Binance said the launch date and rebate terms still need final agreement.",
+      "num": "3,700+",
+      "numLabel": "merchants already on the Binance Pay and DK Bank payment network",
+      "mech": "",
+      "mechanism": "Customers pay in supported digital assets while merchants are paid in Bhutanese ngultrum, so shops never hold the stablecoin. The plan adds a 5% rebate for eligible users, capped at $5 per transaction.",
+      "implication": "It follows a common stablecoin payments design: the token moves on the customer side while the merchant books local currency, here across a national network.",
+      "evidence": [
+        "Signed at Binance Blockchain Week Bangkok by Binance's Thomas Gregory and DK Bank CEO Ugyen Tenzin",
+        "Builds on the network Binance Pay and DK Bank launched in May 2025",
+        "DK Bank, founded in 2021, is the official bank of Gelephu Mindfulness City"
+      ],
+      "source": {
+        "n": "Binance (PR Newswire)",
+        "u": "https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952039.html"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-11-27-001",
       "date": "2026-11-27",
