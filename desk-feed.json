@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-11-28T23:48:26-05:00",
+  "updated": "2026-11-29T23:47:20-05:00",
   "entries": [
+    {
+      "id": "MART-2026-11-29-001",
+      "date": "2026-11-29",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "A",
+      "head": "Tokenized commodities total $7.46B on RWA.xyz as monthly transfers rise 13.46% to $12.02B",
+      "fact": "RWA.xyz's tokenized commodities dashboard, dated November 30, lists $7.46B in distributed value across 102 assets, up 0.45% from 30 days earlier. Holders rose 1.68% to 495.82K, and monthly transfer volume rose 13.46% to $12.02B.",
+      "num": "$7.46B",
+      "numLabel": "distributed tokenized commodity value on RWA.xyz, dated November 30",
+      "mech": "",
+      "mechanism": "These tokens give holders a claim on physical commodities, such as vaulted gold, or on commodity-linked securities and funds. RWA.xyz counts as distributed only tokens that holders can transfer onchain, and reports represented value separately.",
+      "implication": "Commodity tokens edged up while tokenized Treasuries held flat at $14.17B, as banks also start moving gold onto shared ledgers, as in the November 24 file.",
+      "evidence": [
+        "Tether Gold (XAUT) leads at $2.83B, followed by Justoken's JMWH at $2.60B and Paxos Gold (PAXG) at $1.63B",
+        "Monthly active addresses fell 17.94% in 30 days to 137,997",
+        "Represented value shown separately at $955.58M, down 2.44% in 30 days",
+        "Tokenized Treasuries on the same date: $14.17B, down 0.07% in 30 days"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/commodities"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: tokenized Treasury total of $14.17B on the same date",
+          "u": "https://app.rwa.xyz/treasuries"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-11-28-001",
       "date": "2026-11-28",
