@@ -1,7 +1,68 @@
 {
   "schema": 1,
-  "updated": "2026-11-30T23:47:01-05:00",
+  "updated": "2026-12-01T23:47:05-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-01-001",
+      "date": "2026-12-01",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Institutional",
+      "tier": "B",
+      "head": "Uphold buys German broker DLT Finance, adding nine EU investment licenses for tokenized securities",
+      "fact": "On December 1 Uphold said it had completed its purchase of DLT Finance, a German brokerage and trading-infrastructure firm holding nine licenses under the EU's Markets in Financial Instruments Directive (MiFID). A spokesperson told CoinDesk the deal was paid mostly in equity and is worth in the high eight figures.",
+      "num": "9",
+      "numLabel": "MiFID investment-firm licenses DLT Finance brings to Uphold",
+      "mech": "compliance",
+      "mechanism": "DLT Finance runs client onboarding, trade execution, settlement and regulatory reporting for financial firms. Uphold plans to pair that licensed back office with its custody and trading network so banks, brokers and fintechs can offer tokenized investments through one integration.",
+      "implication": "In the EU, licenses gate who can offer tokenized securities; Uphold is buying an existing licensed operator rather than building one.",
+      "evidence": [
+        "DLT Finance unit DLT Securities GmbH holds a Markets in Crypto-Assets (MiCA) authorization from Germany's BaFin",
+        "DLT Finance has facilitated more than $10B in annual trading volume, per The Block and CoinDesk",
+        "Uphold's European subsidiary received its own MiCA authorization from the Bank of Portugal in November",
+        "Architect Partners counted 44 crypto–traditional finance deals through early November, up from 36 in 2025"
+      ],
+      "source": {
+        "n": "CoinDesk",
+        "u": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe"
+      },
+      "links": [
+        {
+          "t": "The Block: deal completion, 24/7 trading and fractional ownership plans, CEO comment",
+          "u": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-01-002",
+      "date": "2026-12-01",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "A",
+      "head": "Tokenized credit totals $8.05B on RWA.xyz, down 6.27% in 30 days, as represented value rises to $43.72B",
+      "fact": "RWA.xyz's tokenized credit dashboard, dated December 2, lists $8.05B in distributed value across 2,741 assets, down 6.27% from 30 days earlier. Represented value rose 3.39% to $43.72B, and holders slipped 0.31% to 205,266.",
+      "num": "$8.05B",
+      "numLabel": "distributed tokenized credit value on RWA.xyz, dated December 2",
+      "mech": "",
+      "mechanism": "Tokenized credit puts loans, notes and credit funds onchain so investors can hold a share of a lending book. RWA.xyz counts as distributed only tokens holders can transfer onchain, and reports assets recorded onchain without free transfer as represented.",
+      "implication": "Most tokenized credit is recorded onchain without being freely tradable, and the transferable share shrank this month while the recorded total grew.",
+      "evidence": [
+        "Figure HELOC Token (FIGR_HELOC) is the largest listed credit asset at about $27.46B",
+        "STOKR leads platforms at $1.2B, followed by Maple Finance at $887.9M and Centrifuge at $673.4M",
+        "Janus Henderson's AAA CLO fund token (JAAA) is listed at $617.7M"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/private-credit"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-11-30-001",
       "date": "2026-11-30",
