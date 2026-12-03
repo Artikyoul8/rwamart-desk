@@ -1,7 +1,78 @@
 {
   "schema": 1,
-  "updated": "2026-12-01T23:47:05-05:00",
+  "updated": "2026-12-02T23:44:40-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-02-001",
+      "date": "2026-12-02",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Infrastructure",
+      "tier": "A",
+      "head": "Alpaca wins FINRA approval to custody and clear tokenized stocks alongside the underlying shares",
+      "fact": "On December 2 Alpaca said FINRA approved Alpaca Clearing's continuing membership application, letting it custody, clear and trade digital asset securities, including tokenized stocks. Its Broker API serves more than 300 partner brokers.",
+      "num": "$4B+",
+      "numLabel": "custody of shares backing tokenized stocks, as of November 2026",
+      "mech": "compliance",
+      "mechanism": "Until now Alpaca held the shares while the tokens sat in wallets run by issuers, exchanges or investors, linked through its Instant Tokenization Network. Now both the token and the share can sit in one regulated brokerage account.",
+      "implication": "The custody layer behind most tokenized stocks now sits inside a FINRA-supervised broker, following Securitize's FINRA approval in May and the SEC's September 17 exemption.",
+      "evidence": [
+        "Alpaca says it handles the underlying shares for more than 90% of tokenized stocks",
+        "Instant Tokenization Network passed $10B in cumulative minting and redemption volume as of November 2026",
+        "Alpaca does not issue tokens itself, except DTC-tokenized entitlements; third parties such as Kraken's xStocks and Ondo do",
+        "Access is subject to regulatory requirements; Alpaca gives no trading launch date"
+      ],
+      "source": {
+        "n": "Alpaca",
+        "u": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/"
+      },
+      "links": [
+        {
+          "t": "The Block: approval context and Securitize precedent",
+          "u": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510"
+        },
+        {
+          "t": "Ledger Insights: how shares and tokens were held before",
+          "u": "https://www.ledgerinsights.com/alpaca-gets-finra-nod-to-custody-tokenized-stocks-alongside-the-underlying-shares/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-02-002",
+      "date": "2026-12-02",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "AMC CEO asks SEC to require issuer consent before venues trade tokenized versions of a company's stock",
+      "fact": "In a December 1 comment letter to SEC Chairman Paul Atkins, AMC Entertainment CEO Adam Aron asked the SEC to change its tokenized stock exemption. He wants issuer opt-in consent, curbs on offshore workarounds and one-to-one backing.",
+      "num": "30 days",
+      "numLabel": "issuer objection window under the SEC order, which Aron wants replaced",
+      "mech": "permissioning",
+      "mechanism": "Under the SEC's September order, a tokenized securities venue may list a third-party token of a company's stock unless the issuer objects within 30 days of notice. Aron wants affirmative written consent instead.",
+      "implication": "Issuers are now formally contesting who decides whether their shares go onchain, following four senators' November 16 letter to SEC Chair Atkins.",
+      "evidence": [
+        "Filed under File No. 4-927, responding to Release No. 34-106402",
+        "Fallback if opt-out stays: proof of receipt, a 90-day window and notice to the general counsel",
+        "Asks that affiliates' offshore trading count toward the order's volume and symbol caps",
+        "Seeks one-to-one backing at a qualified custodian, no synthetic supply and ready exchangeability"
+      ],
+      "source": {
+        "n": "SEC (AMC comment letter)",
+        "u": "https://www.sec.gov/comments/4-927/4927-1169799-4156107.pdf"
+      },
+      "links": [
+        {
+          "t": "The Block: Aron's dispute with Robinhood over AMC tokens",
+          "u": "https://theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-01-001",
       "date": "2026-12-01",
