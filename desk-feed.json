@@ -1,7 +1,110 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T23:44:40-05:00",
+  "updated": "2026-12-03T23:47:50-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-03-001",
+      "date": "2026-12-03",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "SEC Chair Atkins says staff will weigh notice-and-comment rules for tokenized securities in coming months",
+      "fact": "On December 3 SEC Chair Paul Atkins told the Investor Advisory Committee that the September innovation exemption is a first step, not the final destination. He said he expects staff to consider notice-and-comment rulemaking in the coming months to bring onchain trading to more securities and trading models.",
+      "num": "",
+      "numLabel": "",
+      "mech": "compliance",
+      "mechanism": "The exemption took effect without public comment and lets venues trade tokenized shares of U.S. public companies inside a five-year sandbox, after notifying issuers, who get 30 days to opt out. A formal rule would be proposed publicly and opened to comment before adoption.",
+      "implication": "A public rulemaking would move questions such as issuer consent, raised in the OKXICE objections and AMC's letter, from a sandbox into a formal comment record.",
+      "evidence": [
+        "Atkins called modernizing rules for onchain finance one of his top priorities, in pre-recorded remarks",
+        "The Division of Trading and Markets is engaging with market participants and issuers",
+        "No proposal or date was given; the timeline is for staff consideration, not adoption",
+        "Panelist Amanda Fischer of Better Markets: \"issuers, by and large, don't really want this\""
+      ],
+      "source": {
+        "n": "U.S. Securities and Exchange Commission",
+        "u": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326"
+      },
+      "links": [
+        {
+          "t": "The Block: rulemaking signal, exemption terms and panel reaction",
+          "u": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709"
+        },
+        {
+          "t": "SEC: Commissioner Uyeda's remarks on the committee's tokenization panel",
+          "u": "https://www.sec.gov/newsroom/speeches-statements/uyeda-remarks-investor-advisory-committee-meeting-120326"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-03-002",
+      "date": "2026-12-03",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Infrastructure",
+      "tier": "A",
+      "head": "HKEX completes a pilot tokenized carbon credit settlement on its Core Climate marketplace",
+      "fact": "On December 2 Hong Kong Exchanges and Clearing (HKEX) said it completed a pilot settlement of tokenized carbon credits on Core Climate, its carbon marketplace. The over-the-counter trade between two Core Climate users ran on a multi-asset tokenization platform HKEX is still developing.",
+      "num": "2027",
+      "numLabel": "planned start of HKEX's tokenized warehouse-receipt financing pilot",
+      "mech": "",
+      "mechanism": "The credits, issued under Colombia's Cercarbono standard and recorded on the blockchain-based EcoRegistry, were settled as tokens with Core Climate acting as settlement agent. HKEX gave no volume or value for the trade.",
+      "implication": "HKEX is testing on a small carbon trade the platform it plans to extend to commodity collateral, adding the exchange operator to Hong Kong's tokenization work after the HKMA's CMU platform.",
+      "evidence": [
+        "Buyer: China Energy Conservation & Environmental Protection (Hong Kong) Investment; seller: InnoBlock Technology",
+        "HKEX's Paul Chow called it \"an important step in developing HKEX's multi-asset tokenisation platform\"",
+        "Next pilot: warehouse-receipt financing with designated banks, using receipts from London Metal Exchange-approved warehouses"
+      ],
+      "source": {
+        "n": "HKEX",
+        "u": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en"
+      },
+      "links": [
+        {
+          "t": "Ledger Insights: EcoRegistry detail and pilot context",
+          "u": "https://www.ledgerinsights.com/hkex-pilots-tokenized-carbon-credits/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-03-003",
+      "date": "2026-12-03",
+      "fr": "datadesk",
+      "lv": 3,
+      "topic": "Data",
+      "tier": "A",
+      "head": "EBA: 28% of EU and EEA banks expect to offer tokenized deposits, up from 17% two years earlier",
+      "fact": "The European Banking Authority (EBA) published its Innovation Trends Factsheet on December 3. It says 28% of banks in the EU and European Economic Area (EEA) expect to start offering tokenized deposits, and 44% are using, testing or developing distributed ledger technology (DLT).",
+      "num": "28%",
+      "numLabel": "EU/EEA banks expecting to offer tokenized deposits (September 2026)",
+      "mech": "",
+      "mechanism": "The figures come from EBA risk assessment questionnaires answered by about 85 banks. Tokenized deposits are commercial bank money recorded on a ledger, one of three settlement assets the EBA lists with tokenized central bank money and MiCA e-money tokens.",
+      "implication": "Bank interest in tokenized settlement is rising from a low base: only four of the 45 e-money tokens issued under MiCA since 2024 come from banks.",
+      "evidence": [
+        "45 e-money tokens issued under the Markets in Crypto-Assets Regulation (MiCA) since 2024, four by banks",
+        "The 44% DLT figure is from the EBA's autumn 2026 Risk Assessment Questionnaire",
+        "The EBA cites a first corporate treasury transfer by tokenized deposit between an EU bank and a non-EU bank",
+        "Same release: 99% of EU/EEA banks use AI, up 26 points since 2023"
+      ],
+      "source": {
+        "n": "European Banking Authority",
+        "u": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security"
+      },
+      "links": [
+        {
+          "t": "EBA: Innovation Trends Factsheet 2026 with survey figures",
+          "u": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-02-001",
       "date": "2026-12-02",
