@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T23:47:50-05:00",
+  "updated": "2026-12-04T23:46:55-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-04-001",
+      "date": "2026-12-04",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Institutional",
+      "tier": "A",
+      "head": "Allfunds Blockchain admits 29 tokenized funds from 22 managers to its Solana distribution project",
+      "fact": "On December 4 Allfunds Blockchain said it had admitted 29 tokenized funds from 22 asset managers to Project Harmonia, its joint initiative with the Solana Foundation. Named managers include Fidelity International, Franklin Templeton, Schroders, State Street Investment Management and Wellington Management.",
+      "num": "29",
+      "numLabel": "tokenized funds admitted to Project Harmonia's first cohort",
+      "mech": "distribution",
+      "mechanism": "Harmonia links the Allfunds distribution network, which serves more than 3,300 asset managers and institutions, with funds issued on the Solana blockchain. Applicants were screened under Particula's Digital Asset Risk Framework, and an admission committee chaired by the Solana Foundation made the final picks.",
+      "implication": "Tokenized funds have struggled more with distribution than with issuance; a fund platform overseeing €1.9T opening a channel to a public chain targets that gap directly.",
+      "evidence": [
+        "The first request for proposals drew more than 150 responses",
+        "Strategies span money market, fixed income, private credit and multi-asset funds",
+        "A second admission round is due to open in the first quarter of 2027",
+        "Allfunds says admission is not an endorsement or investment advice"
+      ],
+      "source": {
+        "n": "Allfunds",
+        "u": "https://allfunds.com/en/blog/2026/04/12/Allfunds_Harmonia"
+      },
+      "links": [
+        {
+          "t": "Ledger Insights: named managers and context on the Solana venture",
+          "u": "https://www.ledgerinsights.com/fidelity-schroders-state-street-among-22-managers-in-allfunds-solana-tokenized-fund-venture/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-03-001",
       "date": "2026-12-03",
