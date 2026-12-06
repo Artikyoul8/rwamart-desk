@@ -1,7 +1,45 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T23:46:55-05:00",
+  "updated": "2026-12-05T23:47:44-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-05-001",
+      "date": "2026-12-05",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Institutional",
+      "tier": "A",
+      "head": "Kraken parent Payward wins conditional OCC approval for a national trust bank to custody digital assets",
+      "fact": "On December 4 the Office of the Comptroller of the Currency (OCC) conditionally approved Payward's application to charter Payward National Trust Company, a national trust bank for fiduciary custody, primarily of digital assets. Payward says the bank must meet the OCC's remaining conditions before it opens.",
+      "num": "$43B",
+      "numLabel": "Payward's average assets on platform in the third quarter of 2026",
+      "mech": "",
+      "mechanism": "A national trust charter lets a firm hold client assets as a fiduciary under federal OCC supervision instead of a state regime. Kraken says a U.S.-organized bank of this kind meets the Advisers Act definition of a qualified custodian for registered funds.",
+      "implication": "After Payoneer's November 20 approval, federal trust charters keep widening the set of OCC-supervised custodians that institutions can use to hold onchain assets.",
+      "evidence": [
+        "Payward reported 7.1M funded accounts in the third quarter of 2026",
+        "The trust bank would sit alongside Kraken Financial, Payward's Wyoming bank with a Federal Reserve master account",
+        "No launch date set; Kraken Prime clients could choose either entity once it opens",
+        "The Bank Policy Institute filed a letter opposing the application on June 8, The Block reports"
+      ],
+      "source": {
+        "n": "Payward",
+        "u": "https://www.payward.com/press-release/payward-conditional-approval-national-trust-charter"
+      },
+      "links": [
+        {
+          "t": "Kraken: what the charter means for Kraken Prime custody clients",
+          "u": "https://blog.kraken.com/product/kraken-prime/kraken-prime-to-add-federally-chartered-custody-through-payward-national-trust-company"
+        },
+        {
+          "t": "The Block: earlier OCC trust charters and opposition to the application",
+          "u": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-04-001",
       "date": "2026-12-04",
