@@ -1,7 +1,49 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T23:47:44-05:00",
+  "updated": "2026-12-06T23:47:43-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-06-001",
+      "date": "2026-12-06",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Policy",
+      "tier": "B",
+      "head": "UK regulators set mid-2028 target for a permanent regime for tokenized securities",
+      "fact": "On December 7 in London, the Financial Conduct Authority (FCA) and the Bank of England published a joint 18-point roadmap for tokenization in wholesale markets. Reuters and City AM report it targets a permanent regime for issuing and settling tokenized shares, bonds and other assets by mid-2028.",
+      "num": "mid-2028",
+      "numLabel": "target for a permanent UK regime to issue and settle tokenized assets",
+      "mech": "",
+      "mechanism": "UK firms now issue and settle digital securities inside the Bank of England's Digital Securities Sandbox, a temporary regime. The roadmap sets a timetable to make that permanent and to settle how capital, collateral and resilience rules apply to tokens.",
+      "implication": "The UK now has dated milestones for moving tokenized bonds and shares out of a sandbox; the ECB set its own timetable for DLT collateral on November 23.",
+      "evidence": [
+        "Timetable covers operational resilience, tokenized collateral and capital treatment, per Reuters",
+        "The government plans its first digital gilt, DIGIT, in early 2027 inside the sandbox",
+        "Bank of England plans to link tokenized activity to central bank money in 2028",
+        "Regulators cite Barclays and PwC estimates of up to £33B a year in UK GDP by 2035"
+      ],
+      "source": {
+        "n": "City AM",
+        "u": "https://www.cityam.com/uk-watchdogs-set-2028-deadline-for-tokenised-markets-overhaul/"
+      },
+      "links": [
+        {
+          "t": "Reuters (via Global Banking & Finance Review): mid-2028 regime, DIGIT timing, Rathi and Bailey quotes",
+          "u": "https://www.globalbankingandfinance.com/uk-watchdogs-set-out-rules-tokenised-markets-2028/"
+        },
+        {
+          "t": "FF News: 18 initiatives, 2028 Synchronisation Service, £33B estimate",
+          "u": "https://ffnews.com/news/fca-and-bank-of-england-set-out-path-to-transform-uk-wholesale-markets-through-t-00d08a44"
+        },
+        {
+          "t": "FCA: May 18 shared vision the roadmap builds on",
+          "u": "https://www.fca.org.uk/news/press-releases/fca-and-bank-england-set-out-shared-vision-tokenisation-uk-wholesale-markets"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-05-001",
       "date": "2026-12-05",
