@@ -1,7 +1,115 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T23:47:43-05:00",
+  "updated": "2026-12-07T23:46:45-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-07-001",
+      "date": "2026-12-07",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Infrastructure",
+      "tier": "A",
+      "head": "DTCC and Broadridge plan onchain proxy voting for DTC-tokenized stocks in the first half of 2027",
+      "fact": "On December 7 the Depository Trust & Clearing Corporation (DTCC) and Broadridge said they will bring proxy voting onchain for equities tokenized through the DTCC Tokenization Service. Launch is planned for the first half of 2027, subject to any needed regulatory review.",
+      "num": "1H 2027",
+      "numLabel": "planned launch of onchain proxy voting, subject to regulatory review",
+      "mech": "",
+      "mechanism": "DTC's tokens are digital twins of securities it already holds, with the same CUSIPs and rights. Broadridge smart contracts will tie each token to meeting agendas and voting rules, reconcile positions to confirm who may vote, and record results that holders reach through ProxyVote and ProxyEdge.",
+      "implication": "Voting has been a weak point for tokenized stocks. Building it into the central depository's own tokens lets shareholder rights follow the share however it is recorded.",
+      "evidence": [
+        "DTCC Tokenization Service went live October 28, 2026; CoinDesk reports 34 eligible securities at launch",
+        "Broadridge says it has tested its proxy smart contracts in DTCC's Launchpad environment",
+        "The design is chain-agnostic; CoinDesk reports DTCC's service started on Canton and a private Besu chain",
+        "DTCC's Adam Watson: tokenization changes how entitlements are recorded, \"not the rights\""
+      ],
+      "source": {
+        "n": "Broadridge and DTCC (PR Newswire)",
+        "u": "https://www.prnewswire.com/news-releases/dtcc-and-broadridge-to-enable-on-chain-asset-servicing-and-governance-starting-with-proxy-voting-for-dtc-tokenized-equities-302958667.html"
+      },
+      "links": [
+        {
+          "t": "CoinDesk: launch scale and blockchains behind DTCC's service",
+          "u": "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help"
+        },
+        {
+          "t": "The Block: earlier Broadridge onchain votes for Galaxy and xStocks",
+          "u": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-07-002",
+      "date": "2026-12-07",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Infrastructure",
+      "tier": "A",
+      "head": "LCH completes three pilots moving tokenized collateral and central bank money outside settlement hours",
+      "fact": "On December 7 LCH, the London Stock Exchange Group's clearing house, said it completed three pilots moving tokenized collateral and cash outside normal settlement hours. Participants included J.P. Morgan, NatWest, Standard Chartered, BNP Paribas, Euroclear and the European Central Bank's Pontes platform.",
+      "num": "3",
+      "numLabel": "tokenized collateral and cash pilots completed by LCH",
+      "mech": "",
+      "mechanism": "Members moved government bonds into an LCH wallet on Euroclear's Digital Financial Market Infrastructure, and J.P. Morgan delivered tokenized U.S. Treasuries on its Kinexys-powered Tokenised Collateral Network. LCH SA also moved cash from its T2 account into a Pontes wallet, reached through Banque de France, and back.",
+      "implication": "Margin called after settlement systems close usually has to be paid in cash. Bonds that can move overnight as tokens give clearing members another way to meet it.",
+      "evidence": [
+        "Euroclear pilot: J.P. Morgan, NatWest and Standard Chartered posted government bonds; LCH returned them the next day",
+        "J.P. Morgan delivered and took back tokenized U.S. Treasuries on its Tokenised Collateral Network",
+        "LCH SA and BNP Paribas exchanged tokenized central bank money on Pontes",
+        "LCH disclosed no amounts, volumes or rollout dates"
+      ],
+      "source": {
+        "n": "LSEG",
+        "u": "https://www.lseg.com/en/media-centre/press-releases/lch/2026/lch-advances-tokenised-collateral-with-new-cash-and-non-cash-pilots"
+      },
+      "links": [
+        {
+          "t": "Ledger Insights: why after-hours margin calls fall on cash today",
+          "u": "https://www.ledgerinsights.com/lch-tests-out-of-hours-tokenized-collateral-with-euroclear-jp-morgan-and-ecbs-pontes/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-07-003",
+      "date": "2026-12-07",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Institutional",
+      "tier": "A",
+      "head": "Nasdaq Ventures leads funding for Boerse Stuttgart's Seturion settlement platform as SBI joins",
+      "fact": "On December 7 SBI Holdings said it invested in Seturion, a pan-European blockchain settlement platform founded in 2025 by Boerse Stuttgart Group. Nasdaq Ventures led the round, joined by BNP Paribas, BNY, DekaBank, flatexDEGIRO, Lang & Schwarz, Morgan Stanley and Société Générale.",
+      "num": "up to 90%",
+      "numLabel": "cost reduction Seturion targets for market participants",
+      "mech": "",
+      "mechanism": "Seturion aims to replace nationally split post-trade systems with one shared settlement layer that works with public and private blockchains and settles against onchain money or central bank money. Boerse Stuttgart Group holds a DLT Trading and Settlement System license under the EU's DLT Pilot Regime.",
+      "implication": "Europe's tokenization is split less by issuance than by settlement. The banks funding Seturion are also expected to use it, according to SBI.",
+      "evidence": [
+        "SBI invested through SBI Ventures Europe and calls itself Seturion's first Asian investor",
+        "SBI says the funds will support deployment and expansion across Europe",
+        "Seturion declined to disclose financial terms, The Block reports",
+        "Ledger Insights also reports the Nasdaq, BNY, Morgan Stanley and SBI investment"
+      ],
+      "source": {
+        "n": "SBI Holdings",
+        "u": "https://www.sbigroup.co.jp/english/news/pdf/2026/1207_a_en.pdf"
+      },
+      "links": [
+        {
+          "t": "The Block: undisclosed terms and Seturion's 2026 partner history",
+          "u": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877"
+        },
+        {
+          "t": "Ledger Insights: investor list",
+          "u": "https://www.ledgerinsights.com/nasdaq-bny-morgan-stanley-sbi-invest-in-eu-digital-settlement-platform-seturion/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-06-001",
       "date": "2026-12-06",
