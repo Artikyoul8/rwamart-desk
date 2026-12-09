@@ -1,7 +1,80 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T23:46:45-05:00",
+  "updated": "2026-12-08T23:47:10-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-08-001",
+      "date": "2026-12-08",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "SEC proposes broker-dealer custody and capital rules for tokenized securities and crypto assets",
+      "fact": "On December 8 the Securities and Exchange Commission (SEC) proposed amendments to its broker-dealer financial responsibility rules and a new Rule 15c3-6 for custody of non-security crypto assets. Comments are open for 60 days after Federal Register publication.",
+      "num": "2%",
+      "numLabel": "proposed haircut for GENIUS Act-compliant payment stablecoins",
+      "mech": "compliance",
+      "mechanism": "Amended Rule 15c3-3 would set out how a broker-dealer holds customers' tokenized securities, by self-custody or through specified control locations. New Rule 15c3-6 adds parallel possession, control and reserve rules for crypto assets that fall outside the Securities Investor Protection Act.",
+      "implication": "One registered broker-dealer could hold stocks, tokenized securities and crypto assets side by side, five days after Chair Atkins signaled wider tokenized-securities rulemaking.",
+      "evidence": [
+        "Objective test for which non-security crypto assets qualify for the existing 20% spot-commodity haircut",
+        "New record fields include transaction hashes, wallet and smart contract addresses, and block timestamps",
+        "Chair Paul Atkins: \"a clear pathway for broker-dealers to custody non-security crypto assets\""
+      ],
+      "source": {
+        "n": "SEC",
+        "u": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+      },
+      "links": [
+        {
+          "t": "SEC: fact sheet with rule-by-rule changes",
+          "u": "https://www.sec.gov/files/34-107081-fact-sheet.pdf"
+        },
+        {
+          "t": "SEC: Atkins statement with 2% and 20% haircuts",
+          "u": "https://www.sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets"
+        },
+        {
+          "t": "The Block: context on earlier staff custody guidance",
+          "u": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-08-002",
+      "date": "2026-12-08",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Markets",
+      "tier": "A",
+      "head": "Broadridge tokenizes its own common stock in a pilot, issuing tokens 1:1 against registered shares",
+      "fact": "On December 8 Broadridge Financial Solutions said it had tokenized its own common stock in a pilot, calling itself the first S&P 500 company to do so. Its transfer agency, Broadridge Corporate Issuer Solutions, minted the tokens.",
+      "num": "1:1",
+      "numLabel": "tokens issued against registered shares on the shareholder register",
+      "mech": "",
+      "mechanism": "The transfer agent issues each token against a share on the issuer's register and reconciles the two continuously, so the register remains the official record. In this issuer-sponsored model a company can tokenize existing shares or offer new tokenized ones.",
+      "implication": "The issuer's own transfer agent runs the token, a day after Broadridge and DTCC set plans for onchain proxy voting on DTC-tokenized stocks.",
+      "evidence": [
+        "Eligible Broadridge associates can tokenize their holdings first; access for all registered shareholders is planned",
+        "Built on Broadridge's multi-chain DLX platform; the release names no blockchain",
+        "Broadridge's Distributed Ledger Repo tokenizes an average $397B of repo notional per day"
+      ],
+      "source": {
+        "n": "Broadridge",
+        "u": "https://www.broadridge.com/press-release/2026/broadridge-becomes-first-s-and-p-500-company-to-tokenize-its-shares"
+      },
+      "links": [
+        {
+          "t": "PR Newswire: release timestamp and full text",
+          "u": "https://prnewswire.com/news-releases/broadridge-becomes-first-sp-500-company-to-tokenize-its-shares-302960685.html"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-07-001",
       "date": "2026-12-07",
