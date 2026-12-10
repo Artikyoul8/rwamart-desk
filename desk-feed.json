@@ -1,7 +1,64 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T23:47:10-05:00",
+  "updated": "2026-12-09T23:45:41-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-09-001",
+      "date": "2026-12-09",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Markets",
+      "tier": "A",
+      "head": "Cboe and Ondo Finance sign MOU to explore tokenized ETFs, stocks and a U.S. onshore venue",
+      "fact": "On December 9 Cboe Global Markets and Ondo Finance signed a memorandum of understanding (MOU) to explore tokenized markets, including offering Cboe-listed ETFs and equities onchain to eligible non-U.S. investors. Any product needs definitive agreements, regulatory approvals and Cboe admission standards.",
+      "num": "9.9%",
+      "numLabel": "Cboe share of U.S. equities volume, year to date through November 30",
+      "mech": "distribution",
+      "mechanism": "Under the plan being studied, Ondo's platform would issue tokens representing Cboe-listed ETFs and stocks, working with the ETF issuers, for investors outside the U.S. A separate track looks at an onshore U.S. venue for tokenized equities under current rules.",
+      "implication": "An exchange operator with about half of new U.S. ETP listings is weighing token distribution as the SEC's Selway sets out a two-year plan for onchain trading.",
+      "evidence": [
+        "Cboe would also assess licensing its market data and indices for tokenized products",
+        "The firms will study how Cboe derivatives could support risk management in tokenized markets",
+        "No timeline, launch date or financial terms were disclosed",
+        "Cboe cites about 50% of new U.S. exchange-traded product listings year to date"
+      ],
+      "source": {
+        "n": "Cboe Global Markets and Ondo Finance (PR Newswire)",
+        "u": "https://www.prnewswire.com/news-releases/cboe-and-ondo-finance-to-explore-expanding-global-access-to-tokenized-securities-302961674.html"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-09-002",
+      "date": "2026-12-09",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "SEC trading chief Selway sets two-year plan for wallets and onchain trading of tokenized securities",
+      "fact": "On December 9 Jamie Selway, director of the SEC's Division of Trading and Markets, told the Blockchain Association Policy Summit in Washington that staff plan five tokenization initiatives over the next two years. He said his remarks do not necessarily reflect the Commission's views.",
+      "num": "5",
+      "numLabel": "planned Trading and Markets initiatives on tokenization over two years",
+      "mech": "compliance",
+      "mechanism": "The plan targets the rules that decide who must register: separating self-custodial wallet functions from brokerage, and revisiting Regulation ATS (alternative trading systems), the exchange definition and facilities so tokenized securities can trade onchain.",
+      "implication": "Wallet and venue definitions decide where tokenized securities can be held and traded; the plan follows the SEC's December 8 custody and capital proposal.",
+      "evidence": [
+        "Includes possible relief for secondary trading of assets tied to the proposed Regulation Crypto Assets",
+        "Aims to keep core technology and infrastructure out of the regulatory perimeter",
+        "Cites the September Innovation Exemption, Release No. 34-106402",
+        "Selway: \"Innovation without arbitrage\" remains the division's watchword"
+      ],
+      "source": {
+        "n": "U.S. Securities and Exchange Commission",
+        "u": "https://www.sec.gov/newsroom/speeches-statements/selway-remarks-blockchain-association-120926"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-08-001",
       "date": "2026-12-08",
