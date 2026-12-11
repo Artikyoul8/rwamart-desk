@@ -1,7 +1,114 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T23:45:41-05:00",
+  "updated": "2026-12-10T23:47:20-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-10-001",
+      "date": "2026-12-10",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Markets",
+      "tier": "B",
+      "head": "Nasdaq plans Latitude, a venue for issuer-sponsored tokenized stocks, for the second quarter of 2027",
+      "fact": "On December 10 Nasdaq said it plans to launch Latitude ATS, an alternative trading system for issuer-sponsored tokenized stocks run by subsidiary LeveL Markets, in the second quarter of 2027, subject to regulatory approval. BNY and Kraken parent Payward are expected to be the first settlement counterparties.",
+      "num": "Q2 2027",
+      "numLabel": "target launch for Latitude ATS, subject to regulatory approval",
+      "mech": "permissioning",
+      "mechanism": "Latitude will trade Nasdaq Equity Tokens (NETs), tokens that issuers sponsor and that tie onchain records to the company's official share register, so every listed stock needs issuer approval. Trades are designed to settle the same day, with Canton Network as the first blockchain.",
+      "implication": "Nasdaq is building on issuer consent rather than third-party wrappers, the same question AMC's CEO raised with the SEC in the December 2 desk file.",
+      "evidence": [
+        "Built on Nasdaq Eqlipse trading technology; LeveL Markets already serves 300 buy-side firms, per Ledger Insights",
+        "Settlement was tested on Canton, simulating cash moves, token transfers and custodian reconciliation",
+        "Ledger Insights describes a 23-hour-a-day venue with intraday netting between BNY and Payward outside DTC",
+        "Because it runs under existing rules, issuers would not face the innovation exemption's 30-day opt-out window"
+      ],
+      "source": {
+        "n": "CoinDesk",
+        "u": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board"
+      },
+      "links": [
+        {
+          "t": "Ledger Insights: settlement design, 23/7 hours, issuer-only listings",
+          "u": "https://www.ledgerinsights.com/nasdaq-bny-kraken-team-up-for-23-7-tokenized-stock-ats/"
+        },
+        {
+          "t": "CNBC: Nasdaq interview on the issuer-led model",
+          "u": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
+        },
+        {
+          "t": "FX News Group: operator, technology and BNY and Payward roles",
+          "u": "https://fxnewsgroup.com/forex-news/exchanges/nasdaq-to-launch-new-trading-venue-for-issuer-sponsored-tokenized-equities/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-10-002",
+      "date": "2026-12-10",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Markets",
+      "tier": "A",
+      "head": "Figure's $261M HELOC securitization lets AAA-rated Class A holders take their notes onchain",
+      "fact": "Morningstar DBRS finalized a AAA (sf) rating on $193.2M of Class A notes in Figure's FIGRE Trust 2026-HE13 on December 10; holders can take the notes onchain instead of through book entry. Navra told The Block an asset manager and a family office bought and financed the onchain bonds.",
+      "num": "$193.2M",
+      "numLabel": "Class A notes rated AAA (sf) by Morningstar DBRS",
+      "mech": "distribution",
+      "mechanism": "Class A holders choose book-entry notes paid in U.S. dollars or onchain notes paid in YLDS through Figure's blockchain payment system, switching to dollars if an onchain default transition event occurs. DBRS rates the dollar obligation and treats the onchain leg as a payment delivery mechanism.",
+      "implication": "A rating agency is treating onchain delivery as a payment channel rather than a credit change, so a AAA tranche can reach investor wallets under the same rating.",
+      "evidence": [
+        "Collateral: 3,030 HELOC draws with $261,017,853 unpaid principal as of October 31, 2026",
+        "Class A carries 26.00% credit enhancement from subordinate notes",
+        "Navra says buyers held the bonds in its MPC wallets and borrowed against them on Figure's Prime marketplace",
+        "The Block notes Navra CEO Mike Cagney also cofounded and chairs Figure"
+      ],
+      "source": {
+        "n": "Morningstar DBRS",
+        "u": "https://dbrs.morningstar.com/research/495516/morningstar-dbrs-finalizes-provisional-credit-ratings-on-figre-trust-2026-he13"
+      },
+      "links": [
+        {
+          "t": "The Block: Navra on buyers, custody and financing of the onchain bonds",
+          "u": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-10-003",
+      "date": "2026-12-10",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Infrastructure",
+      "tier": "B",
+      "head": "NYSE names Clear Street clearing broker for its planned tokenized stock venue on an Avalanche ledger",
+      "fact": "On December 10 Clear Street was named clearing broker for NYSE Digital ATS, the tokenized stock venue run by NYSE affiliate Archipelago Trading Services, pending regulatory approval. It will handle clearing, settlement and custody on an Avalanche-based ledger, CoinDesk and The Block reported.",
+      "num": "",
+      "numLabel": "",
+      "mech": "",
+      "mechanism": "Once a trade is matched, Clear Street moves the seller's tokenized shares and the buyer's stablecoins in one atomic delivery-versus-payment transaction, so neither leg settles without the other.",
+      "implication": "Nasdaq and NYSE named settlement partners for rival venues on the same day; NYSE also plans to accept third-party tokens, while Nasdaq requires issuer sponsorship.",
+      "evidence": [
+        "Transfer agents Broadridge, Computershare, Equiniti and Superstate joined in November, after Securitize and tZERO",
+        "Users can fund or withdraw from Clear Street custodial wallets at any time, per The Block",
+        "NYSE aims for 24/7 trading with dollar-amount orders; no launch date was given"
+      ],
+      "source": {
+        "n": "The Block",
+        "u": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180"
+      },
+      "links": [
+        {
+          "t": "CoinDesk: Clear Street's role, atomic settlement and NYSE comment",
+          "u": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-09-001",
       "date": "2026-12-09",
