@@ -1,7 +1,82 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T23:47:20-05:00",
+  "updated": "2026-12-11T23:37:11-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-11-001",
+      "date": "2026-12-11",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Stablecoins",
+      "tier": "A",
+      "head": "FDIC finalizes GENIUS Act rule for stablecoins issued by subsidiaries of the banks it supervises",
+      "fact": "On December 10 the Federal Deposit Insurance Corporation (FDIC) board approved its final rule implementing the GENIUS Act. It sets application procedures and reserve, redemption, capital and risk standards for stablecoin subsidiaries of FDIC-supervised banks, effective January 18, 2027.",
+      "num": "$5M",
+      "numLabel": "minimum capital for an FDIC-supervised stablecoin issuer",
+      "mech": "compliance",
+      "mechanism": "A bank's subsidiary applies to the FDIC, then issues dollar tokens backed at least one-to-one by reserve assets and redeems them within two business days. Bank deposits held as reserves are insured as the issuer's own deposits, not passed through to token holders.",
+      "implication": "FDIC-supervised banks now have a final framework alongside the OCC's October rule for national banks, and tokenized deposits keep standard deposit insurance.",
+      "evidence": [
+        "FDIC has 30 days to deem an application complete and 120 days to decide it",
+        "Exposure to any one counterparty capped at 40% of reserves, excluding U.S. government and centrally cleared repo exposures",
+        "Issuers must notify the FDIC when redemption requests exceed 10% of outstanding issuance within 24 hours",
+        "Tokenized deposits that meet the statutory definition of a deposit are insured like other deposits"
+      ],
+      "source": {
+        "n": "FDIC",
+        "u": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act"
+      },
+      "links": [
+        {
+          "t": "FDIC: final rule text with capital, reserve and redemption provisions",
+          "u": "https://www.fdic.gov/board/federal-register-notice-genius-ppsi.pdf"
+        },
+        {
+          "t": "The Block: summary of capital, concentration and reporting requirements",
+          "u": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+        },
+        {
+          "t": "Ledger Insights: comparison with the OCC's final rule",
+          "u": "https://www.ledgerinsights.com/fdic-finalizes-stablecoin-rules-with-lighter-touch-than-occ/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-11-002",
+      "date": "2026-12-11",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Infrastructure",
+      "tier": "A",
+      "head": "Italy's CDP issues a €100M digital green bond on Polygon, settled in central bank money via Pontes",
+      "fact": "On December 9 Cassa Depositi e Prestiti (CDP), Italy's state-backed development bank, issued a digital green bond settled in central bank money through the Eurosystem's Pontes. Ledger Insights reports the €100M, three-year bond pays a 3.627% coupon and runs on Polygon.",
+      "num": "€100M",
+      "numLabel": "nominal amount of CDP's three-year digital green bond",
+      "mech": "",
+      "mechanism": "Under Italy's Fintech Decree, CDP acted as both registrar and market operator, so the bond was issued on a blockchain without a central securities depository. Pontes lets the cash leg settle in euro central bank money.",
+      "implication": "It follows the ESM's €1B and BayernLB's €100M Pontes deals, widening the set of euro issuers that settle onchain bonds in central bank money.",
+      "evidence": [
+        "First digital financial instrument admitted to the Euronext Digital Register run by Borsa Italiana",
+        "Multiple primary investors, versus a single buyer, Intesa Sanpaolo, for CDP's €25M digital bond in 2024",
+        "Rated BBB+ by Fitch, the same as CDP's conventional bonds",
+        "Issued under CDP's updated Green, Social and Sustainability Bond Framework"
+      ],
+      "source": {
+        "n": "Cassa Depositi e Prestiti",
+        "u": "https://www.cdp.it/en/digital_bond.page"
+      },
+      "links": [
+        {
+          "t": "Ledger Insights: amount, coupon, tenor, Polygon and investor details",
+          "u": "https://www.ledgerinsights.com/cdp-issues-e100m-digital-green-bond-on-polygon-settled-via-pontes/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-10-001",
       "date": "2026-12-10",
