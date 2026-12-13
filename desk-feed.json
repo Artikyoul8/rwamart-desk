@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T23:37:11-05:00",
+  "updated": "2026-12-12T23:36:38-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-12-001",
+      "date": "2026-12-12",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "A",
+      "head": "Circle's USYC passes Ondo's USDY to lead tokenized Treasuries at $2.52B on RWA.xyz",
+      "fact": "RWA.xyz's tokenized U.S. Treasuries dashboard, labeled December 13, ranks Circle's USYC first at $2.52B, up 23.36% in 30 days, ahead of Ondo's USDY at $2.37B and BlackRock's BUIDL at $2.08B. The category totals $14.74B across 120 funds, up 5.75%.",
+      "num": "$2.52B",
+      "numLabel": "Circle USYC value on RWA.xyz, the largest tokenized Treasury fund",
+      "mech": "",
+      "mechanism": "Each USYC token is a share in a Cayman Islands fund that holds mainly U.S. Treasury bills maturing within six months, offered to non-U.S. professional investors. Almost all of its supply sits on BNB Chain, with small amounts on Ethereum and Solana.",
+      "implication": "In the November 15 file USDY led and BUIDL ranked fourth; a month later the top three sit within $440M of each other as the category grows again.",
+      "evidence": [
+        "BlackRock's BUIDL is third at $2.08B, up from $1.65B and fourth place in the November 15 file",
+        "USYC's 7-day yield is 3.51%, against 3.75% for the category",
+        "About 2.18B of USYC's 2.2B tokens are on BNB Chain, held across 28 addresses",
+        "Category holders: 86,410, down 1.13% in seven days"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/assets/USYC"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: tokenized Treasury totals, fund count, yield and top-10 ranking",
+          "u": "https://app.rwa.xyz/treasuries"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-11-001",
       "date": "2026-12-11",
