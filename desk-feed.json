@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-12T23:36:38-05:00",
+  "updated": "2026-12-13T23:36:16-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-13-001",
+      "date": "2026-12-13",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "A",
+      "head": "Binance-affiliated bStocks leads tokenized stocks at $1.22B, about a third of RWA.xyz's $3.53B total",
+      "fact": "RWA.xyz data dated December 14 lists $1.22B in bStocks, tokenized securities issued by Binance group affiliate BTech Holdings, down 9.67% in 30 days. The tokenized stock category totals $3.53B, down 5.30%, while its holders rose 6.33% to 5.17M.",
+      "num": "$1.22B",
+      "numLabel": "bStocks distributed value on RWA.xyz, dated December 14",
+      "mech": "",
+      "mechanism": "RWA.xyz describes bStocks as certificates representing an interest in shares held by the issuer, so holders have a claim through the issuer rather than shares registered in their own name. All 125 tracked bStocks tokens are on BNB Chain.",
+      "implication": "The largest slice of onchain stock value sits with a certificate issuer, while U.S. exchanges ready their own venues, as in the December 10 file.",
+      "evidence": [
+        "bStocks holders: 1,728,970, up 8.47% in 30 days; monthly transfer volume $10.16B, down 19.98%",
+        "Platform ranking: bStocks $1.2B, Ondo $901.8M, xStocks $708.1M",
+        "Largest tokens: NVIDIA bStocks (NVDAB) at $192.3M and SpaceX bStocks (SPCXB) at $125.6M",
+        "Category monthly transfer volume: $90.88B, down 6.46% in 30 days"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/platforms/bstocks"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: tokenized stock totals, holders, platform ranking and top tokens",
+          "u": "https://app.rwa.xyz/stocks"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-12-001",
       "date": "2026-12-12",
