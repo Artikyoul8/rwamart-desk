@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T00:51:25-05:00",
+  "updated": "2026-12-15T00:53:06-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-15-001",
+      "date": "2026-12-15",
+      "fr": "tx",
+      "lv": 2,
+      "topic": "TX Network",
+      "tier": "A",
+      "head": "tx sets December 16 launch for its decentralized exchange, opening with a TX/XRP pair",
+      "fact": "tx said on its official X account that its decentralized exchange (DEX) will go live on Wednesday, December 16, with a TX/XRP trading pair available on day one. RLUSD, XAH and EVR will also be live at launch after final testing runs, with more TX and USTX pairs to follow in phases, tx said.",
+      "num": "Dec 16",
+      "numLabel": "scheduled go-live date for the tx DEX and the TX/XRP pair",
+      "mech": "orderbook",
+      "mechanism": "The XRP Ledger has run a built-in order-book exchange since 2012. tx's DEX builds on Sologenic's XRP Ledger trading roots, letting holders trade TX directly against XRP and XRP Ledger assets such as Ripple's RLUSD stablecoin.",
+      "implication": "The launch would give TX a direct market against XRP and link the tx ecosystem to XRP Ledger liquidity; the date and pairs come from tx's own announcement.",
+      "evidence": [
+        "Day-one assets named by tx: TX/XRP, plus RLUSD, XAH and EVR",
+        "Further TX and USTX pairs are to roll out in phases after launch, per tx",
+        "tx said on December 7 that its XRP Ledger bridge was operational again, restoring XRP and USDC withdrawals",
+        "A December 8 tx post said the DEX would start on the XRP Ledger"
+      ],
+      "source": {
+        "n": "tx (official X account)",
+        "u": "https://x.com/txEcosystem"
+      },
+      "links": [
+        {
+          "t": "XRPL.org: how the XRP Ledger's built-in exchange works",
+          "u": "https://xrpl.org/decentralized-exchange.html"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-14-001",
       "date": "2026-12-14",
