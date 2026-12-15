@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T23:36:16-05:00",
+  "updated": "2026-12-14T23:34:16-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-14-001",
+      "date": "2026-12-14",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Policy",
+      "tier": "B",
+      "head": "UK Treasury Committee opens inquiry into stablecoins, tokenization and the digital pound",
+      "fact": "On December 14 the House of Commons Treasury Committee launched an inquiry into stablecoins, tokenization and a possible digital pound, Cointelegraph and Ledger Insights reported. Written evidence is due by January 25, 2027.",
+      "num": "Jan 25, 2027",
+      "numLabel": "deadline for written evidence to the committee",
+      "mech": "",
+      "mechanism": "A Commons select committee inquiry gathers evidence and scrutinizes policymakers rather than writing rules. This one asks whether the Treasury, the Bank of England and the Financial Conduct Authority (FCA) understand the risks and rewards before the cryptoasset regime takes effect in October 2027.",
+      "implication": "Lawmakers will now test the UK's tokenization plans, including the regulators' mid-2028 target for a permanent tokenized securities regime filed here on December 6.",
+      "evidence": [
+        "Follows the government's Project Athena launch and the Bank of England–FCA Tokenisation Roadmap a week earlier",
+        "Topics include cyber resilience, AI, sterling's role in international payments and whether stablecoins change the case for a digital pound",
+        "Committee chair Dame Meg Hillier said it was time to \"get a firm grip\" on where regulators stand",
+        "The Treasury said in October it would announce a digital pound decision by the end of 2026"
+      ],
+      "source": {
+        "n": "Cointelegraph",
+        "u": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization"
+      },
+      "links": [
+        {
+          "t": "Ledger Insights: committee scope, chair's comments and the Tokenisation Roadmap link",
+          "u": "https://www.ledgerinsights.com/uk-commons-committee-to-probe-stablecoins-tokenization-britcoin-ahead-of-2027-regime/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-13-001",
       "date": "2026-12-13",
