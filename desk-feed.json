@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T00:53:06-05:00",
+  "updated": "2026-12-15T18:14:30-05:00",
   "entries": [
     {
       "id": "MART-2026-12-15-001",
@@ -35,6 +35,34 @@
       "record": "Wire only",
       "xUrl": "",
       "lead": true
+    },
+    {
+      "id": "MART-2026-12-15-002",
+      "date": "2026-12-15",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Infrastructure",
+      "tier": "A",
+      "head": "Breaking: Nant Global Finance says FINRA approved NantX, a trading system for exchange-listed stocks as digital securities",
+      "fact": "Nant Global Finance said on December 15 that FINRA approved its subsidiary NantX Global Capital's application to run an alternative trading system (ATS) for National Market System securities on blockchain. NantX plans to trade NYSE, Nasdaq and other U.S. exchange-listed stocks as digital securities, with launch planned for the first quarter of 2027, subject to its Form ATS-N becoming effective with the SEC.",
+      "num": "Q1 2027",
+      "numLabel": "planned NantX launch, pending SEC Form ATS-N",
+      "mech": "",
+      "mechanism": "Nant Global Finance says NantX will trade the actual underlying shares, with the same CUSIP, voting rights and dividends, not synthetic or mirror tokens. Investors can move eligible shares between traditional and digital form through DTCC's Direct Registration System, using SEC-registered transfer agents, and trades settle in real time in U.S. dollars.",
+      "implication": "Until now, digital securities trading in the U.S. has been limited to non-NMS offerings such as Regulation D, S and A securities, the release says; NantX would trade listed stocks on blockchain while issuers keep their exchange listing and transfer agent.",
+      "evidence": [
+        "Nant Global Finance calls NantX expected to be the first NMS ATS purpose-built for digital asset securities; that is the company's own description",
+        "NantX does not allow naked short selling and plans mandatory pre-borrows for short sales once approved, the release says",
+        "Broker-dealers can connect through branded apps or an API; the trading software was built by Nant subsidiary Horizon Fintex",
+        "The release counts 36 NMS Stock ATSs and 81 exempt-market ATSs in the U.S. as of December 2, 2026"
+      ],
+      "source": {
+        "n": "Nant Global Finance (press release)",
+        "u": "https://nantglobalfinance.com/news/nant-global-finance-announces-nantx-first-nms-ats-for-exchange-listed-digital-asset-securities"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
     },
     {
       "id": "MART-2026-12-14-001",
