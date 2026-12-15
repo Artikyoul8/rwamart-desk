@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T23:34:16-05:00",
+  "updated": "2026-12-15T00:51:25-05:00",
   "entries": [
     {
       "id": "MART-2026-12-14-001",
@@ -35,6 +35,80 @@
       "record": "Wire only",
       "xUrl": "",
       "lead": true
+    },
+    {
+      "id": "MART-2026-12-14-002",
+      "date": "2026-12-14",
+      "fr": "datadesk",
+      "lv": 3,
+      "topic": "Data",
+      "tier": "A",
+      "head": "Franklin Templeton's Benji platform leads tokenized Treasuries at $3.2B, just ahead of Ondo on RWA.xyz",
+      "fact": "As of December 15, RWA.xyz ranked Franklin Templeton Benji Investments first among tokenized U.S. Treasury platforms at $3.2B across four products, ahead of Ondo at $3.1B and Circle at $2.5B. Crypto Briefing, citing Token Terminal, reported the same $3.2B figure on December 14.",
+      "num": "$3.2B",
+      "numLabel": "Franklin Templeton Benji tokenized Treasury value on RWA.xyz",
+      "mech": "",
+      "mechanism": "Each BENJI-family token is a fund share recorded on a blockchain at a $1.00 net asset value. RWA.xyz ranks platforms by adding up their products, so Franklin's four funds count together while Circle's USYC is a single product.",
+      "implication": "Product and platform rankings now name different leaders: USYC led single funds in the December 12 file, while Franklin leads when its fund family is counted together.",
+      "evidence": [
+        "iBENJI holds $1.65B, mostly on BNB Chain, and BENJI holds $1.23B (RWA.xyz)",
+        "Circle's USYC remains the largest single product at $2.52B",
+        "Tokenized Treasuries total $14.74B, up 5.73% in 30 days, across 86,312 holders",
+        "Crypto Briefing, citing Token Terminal, said Franklin began 2026 near $900M"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/asset-managers/franklin-templeton"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: iBENJI asset page with chain split",
+          "u": "https://app.rwa.xyz/assets/iBENJI"
+        },
+        {
+          "t": "Crypto Briefing: Token Terminal ranking and year-start figure",
+          "u": "https://cryptobriefing.com/franklin-templeton-largest-tokenized-t-bill-issuer/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-14-003",
+      "date": "2026-12-14",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Stablecoins",
+      "tier": "B",
+      "head": "Kbank and SBI Holdings agree to test yen stablecoin JPYSC for Korea–Japan remittances",
+      "fact": "Korean internet-only bank Kbank and Japan's SBI Holdings signed a memorandum of understanding to explore stablecoin remittances between Korea and Japan, Kbank said on December 14 (Seoul time). SBI Shinsei Bank and Kbank plan a testnet trial using SBI's yen stablecoin JPYSC, Ledger Insights reported.",
+      "num": "",
+      "numLabel": "",
+      "mech": "",
+      "mechanism": "Kbank's Swap Pool holds stablecoins from several countries in one liquidity pool and routes transfers by demand, aiming to settle in seconds or minutes instead of the one to five business days typical of correspondent banking.",
+      "implication": "Banks are testing stablecoin corridors ahead of legislation, pairing a regulated yen token with Korea's still-draft rules for won stablecoins.",
+      "evidence": [
+        "SBI Shinsei Bank and Kbank will run the proof of concept on a testnet, per Ledger Insights",
+        "Kbank signed similar agreements this year with Changer (UAE), Kasikornbank (Thailand) and HashKey Group (Hong Kong)",
+        "Korea has no won stablecoin law yet; the Financial Services Commission published draft proposals in November",
+        "A Kbank official called it a chance to test \"our independently developed stablecoin remittance technology\""
+      ],
+      "source": {
+        "n": "The Korea Times",
+        "u": "https://www.koreatimes.co.kr/business/banking-finance/20261214/kbank-partners-with-japans-sbi-holdings-for-stablecoin-remittance"
+      },
+      "links": [
+        {
+          "t": "Ledger Insights: SBI confirms the deal, testnet trial and JPYSC",
+          "u": "https://www.ledgerinsights.com/sbi-confirms-collaboration-with-koreas-kbank-for-stablecoin-cross-border-payments/"
+        },
+        {
+          "t": "The Block: Swap Pool model and Korea's draft won stablecoin law",
+          "u": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
     },
     {
       "id": "MART-2026-12-13-001",
