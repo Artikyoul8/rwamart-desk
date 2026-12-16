@@ -1,7 +1,44 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T23:36:50-05:00",
+  "updated": "2026-12-16T11:57:31-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-16-001",
+      "date": "2026-12-16",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Stablecoins",
+      "tier": "A",
+      "head": "Brale seeks testers for post-quantum stablecoin signing after proving ML-DSA-87 on a test network",
+      "fact": "Stablecoin issuance platform Brale said on December 16 that it has proven post-quantum signing on a test network using the ML-DSA-87 scheme and is looking for testers, first on testnet pairs and then on mainnet. Brale says it is also building Safe Harbor, where stablecoins can be held and moved under post-quantum keys.",
+      "num": "31",
+      "numLabel": "chains Brale issues on; over half on course for Safe Harbor, it says",
+      "mech": "",
+      "mechanism": "ML-DSA-87 is the strongest level of NIST's final FIPS 204 signature standard; Brale's December benchmarks show it verifying in 55 microseconds, against 34 for today's Ed25519, with a 7.2 KB signature and key. Safe Harbor is meant to let holders keep stablecoins in custodial wallets that sign with post-quantum keys on mainnet while each chain upgrades on its own timeline.",
+      "implication": "Issuers are starting to plan post-quantum signing chain by chain. Brale also issues tx's USTX stablecoin (desk file MART-2026-10-24-001), though it has not said which chains its testers will use first.",
+      "evidence": [
+        "Brale's timeline: picked ML-DSA-87 on December 4, published its position December 5, proved signing on testnet December 9",
+        "Next steps Brale lists: testnet pairs open to testers, then mainnet pairs and an independent audit",
+        "Safe Harbor features, per Brale: post-quantum custody, fiat in and out, payouts to any network, no new integration",
+        "Brale ties the move to the NSA's December 2 advice to switch to post-quantum cryptography immediately"
+      ],
+      "source": {
+        "n": "Brale (post-quantum signing page)",
+        "u": "https://brale.xyz/post-quantum"
+      },
+      "links": [
+        {
+          "t": "Brale on X: December 16 announcement thread",
+          "u": "https://x.com/brale_xyz/status/2133242864113213917"
+        },
+        {
+          "t": "Brale blog: December 5 position on post-quantum cryptography",
+          "u": "https://brale.xyz/blog/post-quantum-cryptography-stablecoins"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-15-001",
       "date": "2026-12-15",
