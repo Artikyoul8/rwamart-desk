@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T16:36:26-05:00",
+  "updated": "2026-12-16T17:23:04-05:00",
   "entries": [
     {
       "id": "MART-2026-12-16-002",
@@ -9,27 +9,35 @@
       "lv": 2,
       "topic": "TX Network",
       "tier": "A",
-      "head": "Breaking: TX DEX goes live in the tx Super App as a Mini App for trading XRP Ledger assets",
-      "fact": "The tx Super App's version 3.2.365 update on the App Store introduces TX DEX, a dedicated Mini App for trading XRP Ledger assets, with live charts, order books and trade history. Pairs include TX/XRP, XRP/RLUSD, SOLO/XRP and XRP/USDC; tx's web app is at app.tx.org.",
-      "num": "3.2.365",
-      "numLabel": "tx Super App version that introduces the TX DEX Mini App",
+      "head": "Breaking: TX DEX goes live with TX/XRP on the XRP Ledger, on the web at app.tx.org/trade and the tx Super App",
+      "fact": "tx said on December 16 that its decentralized exchange is live, with TX/XRP trading on the XRP Ledger through one interface at app.tx.org/trade and in the tx Super App on iOS and Android. Day-one assets include RLUSD, XAH and EVR, with more TX and USTX pairs to follow in phases, tx said.",
+      "num": "Dec 16",
+      "numLabel": "go-live date for TX DEX and TX/XRP trading on the XRP Ledger",
       "mech": "orderbook",
-      "mechanism": "TX DEX runs as a Mini App inside the tx Super App rather than as a separate app. Its markets screen groups XRP Ledger pairs by quote asset (XRP, SOLO, USDC and RLUSD), and the same update improves wallet connectivity and transaction signing for trades.",
-      "implication": "The DEX arrives on the date tx set (desk file MART-2026-12-15-001), as a Mini App in the Super App; no separate tx launch post was readable at filing.",
+      "mechanism": "TX DEX brings XRP Ledger markets into tx's own trading interface, so TX trades directly against XRP and XRP Ledger assets such as Ripple's RLUSD stablecoin. In the tx Super App it runs as a Mini App, added in version 3.2.365, with order books, live charts and trade history.",
+      "implication": "It delivers the launch tx set for December 16 (desk file MART-2026-12-15-001); tx says the XRP Ledger is the first of the chains whose markets it plans to bring into one interface.",
       "evidence": [
-        "On the web: app.tx.org, tx's web app",
-        "App Store notes for tx Super App 3.2.365, as shown in the app on December 16: introduces TX DEX, with improved trading, wallet connectivity and transaction signing",
-        "The app's Explore Apps list shows TX DEX under Finance, published by TX, version 0.1.0",
-        "Pairs on its Markets screen include TX/XRP, SOLO/XRP, CORE/XRP, XRP/USDC, XRP/RLUSD and XRP/EUROP"
+        "Trade on the web at app.tx.org/trade, or in the tx Super App on iOS and Android (latest version required), per tx",
+        "App Store notes for tx Super App 3.2.365, as shown in the app on December 16: introduces TX DEX as a Mini App for XRP Ledger assets",
+        "Pairs on its Markets screen include TX/XRP, SOLO/XRP, XRP/USDC, XRP/RLUSD and XRP/EUROP",
+        "tx says the DEX builds on the former Sologenic DEX on the XRP Ledger"
       ],
       "source": {
-        "n": "tx Super App on the App Store (version 3.2.365 notes)",
-        "u": "https://apps.apple.com/us/app/tx-super-app/id6755601224"
+        "n": "tx (official X post, December 16)",
+        "u": "https://x.com/txecosystem/status/2133311232790987086"
       },
       "links": [
         {
           "t": "tx web app: app.tx.org",
           "u": "https://app.tx.org"
+        },
+        {
+          "t": "Trade on TX DEX: app.tx.org/trade",
+          "u": "https://app.tx.org/trade"
+        },
+        {
+          "t": "tx Super App on the App Store: version 3.2.365 notes",
+          "u": "https://apps.apple.com/us/app/tx-super-app/id6755601224"
         }
       ],
       "record": "Wire only",
