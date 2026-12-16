@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T16:23:03-05:00",
+  "updated": "2026-12-16T16:36:26-05:00",
   "entries": [
     {
       "id": "MART-2026-12-16-002",
@@ -10,17 +10,17 @@
       "topic": "TX Network",
       "tier": "A",
       "head": "Breaking: TX DEX goes live in the tx Super App as a Mini App for trading XRP Ledger assets",
-      "fact": "The tx Super App's version 3.2.365 update on the App Store introduces TX DEX, a dedicated Mini App for trading XRP Ledger assets inside the app. Listed as version 0.1.0, it offers live charts, order books and trade history, with pairs including TX/XRP, XRP/RLUSD, SOLO/XRP and XRP/USDC.",
+      "fact": "The tx Super App's version 3.2.365 update on the App Store introduces TX DEX, a dedicated Mini App for trading XRP Ledger assets, with live charts, order books and trade history. Pairs include TX/XRP, XRP/RLUSD, SOLO/XRP and XRP/USDC; tx's web app is at app.tx.org.",
       "num": "3.2.365",
       "numLabel": "tx Super App version that introduces the TX DEX Mini App",
       "mech": "orderbook",
       "mechanism": "TX DEX runs as a Mini App inside the tx Super App rather than as a separate app. Its markets screen groups XRP Ledger pairs by quote asset (XRP, SOLO, USDC and RLUSD), and the same update improves wallet connectivity and transaction signing for trades.",
       "implication": "The DEX arrives on the date tx set (desk file MART-2026-12-15-001), as a Mini App in the Super App; no separate tx launch post was readable at filing.",
       "evidence": [
-        "App Store notes for tx Super App 3.2.365: introduces TX DEX, with improved trading, wallet connectivity and transaction signing",
+        "On the web: app.tx.org, tx's web app",
+        "App Store notes for tx Super App 3.2.365, as shown in the app on December 16: introduces TX DEX, with improved trading, wallet connectivity and transaction signing",
         "The app's Explore Apps list shows TX DEX under Finance, published by TX, version 0.1.0",
-        "Pairs on its Markets screen include TX/XRP, SOLO/XRP, CORE/XRP, XRP/USDC, XRP/RLUSD and XRP/EUROP",
-        "Notes and screens as shown in the app on December 16"
+        "Pairs on its Markets screen include TX/XRP, SOLO/XRP, CORE/XRP, XRP/USDC, XRP/RLUSD and XRP/EUROP"
       ],
       "source": {
         "n": "tx Super App on the App Store (version 3.2.365 notes)",
@@ -28,7 +28,7 @@
       },
       "links": [
         {
-          "t": "tx web app",
+          "t": "tx web app: app.tx.org",
           "u": "https://app.tx.org"
         }
       ],
