@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T18:14:30-05:00",
+  "updated": "2026-12-15T23:36:50-05:00",
   "entries": [
     {
       "id": "MART-2026-12-15-001",
@@ -61,6 +61,76 @@
         "u": "https://nantglobalfinance.com/news/nant-global-finance-announces-nantx-first-nms-ats-for-exchange-listed-digital-asset-securities"
       },
       "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-15-003",
+      "date": "2026-12-15",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "SEC staff lets WisdomTree run one ETF with both tokenized and DTC-held shares",
+      "fact": "On December 15 SEC staff issued a no-action letter allowing WisdomTree's planned 500 Digital ETF to issue tokenized shares alongside shares held at the Depository Trust Company (DTC) as one class. Dealers may trade the tokens off-exchange, including on venues using the SEC's September 17 innovation exemption.",
+      "num": "1:1",
+      "numLabel": "tokens to outstanding tokenized fund shares, per the request letter",
+      "mech": "whitelist",
+      "mechanism": "Each tokenized share is a token on a public blockchain that only wallets permissioned by WisdomTree Transfers, after identity and sanctions checks, can receive or hold; BNY is expected to keep the DTC-side records. Holders can switch a share between token and DTC form, and the switch extinguishes the old position.",
+      "implication": "It places tokenized and traditional shares inside one registered ETF, the issuer-sponsored model SEC staff described in January, rather than in a separate token product.",
+      "evidence": [
+        "Signed December 15 by Branch Chief Christopher D. Carlson, Division of Investment Management",
+        "Tokenized shares will not trade on the fund's listing exchange; trades run through broker-dealers, tokenized securities venues or permissioned wallets",
+        "Relief covers Rule 6c-11 conditions and Sections 18(f)(1), 18(i) and 17(d) of the Investment Company Act of 1940",
+        "WisdomTree's tokenized fund business reached $1.2B in assets in October, CoinDesk reported"
+      ],
+      "source": {
+        "n": "SEC Division of Investment Management",
+        "u": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526"
+      },
+      "links": [
+        {
+          "t": "SEC: WisdomTree incoming request letter with the fund's structure",
+          "u": "https://www.sec.gov/files/investment/no-action/wisdomtree-digital-management-inc-tokenized-exchange-traded-funds-incoming-letter-121526.pdf"
+        },
+        {
+          "t": "CoinDesk: reporting and WisdomTree comment",
+          "u": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-15-004",
+      "date": "2026-12-15",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Infrastructure",
+      "tier": "A",
+      "head": "Banque de France and Euroclear launch tokenized issuance in the €300B French commercial paper market",
+      "fact": "On December 15 Banque de France and Euroclear launched the operational infrastructure for tokenized Negotiable European Commercial Paper (NEU CP), with first issuances due that week. Eight issuers form the first wave, including Crédit Agricole S.A., BPI France, Caisse des Dépôts and SFIL.",
+      "num": "€300B",
+      "numLabel": "approximate NEU CP outstanding, largest euro short-term debt market",
+      "mech": "",
+      "mechanism": "Euroclear's distributed ledger handles the paper from issuance to redemption, while Pontes, the Eurosystem's link to central bank money, settles each trade delivery-versus-payment against tokenized central bank money. Project Pythagore is the first use of Pontes' tokenization features.",
+      "implication": "Tokenized paper is issued inside the existing NEU CP market rather than a separate one; Italy's CDP bond on December 11 also settled through Pontes.",
+      "evidence": [
+        "First-wave issuers: Crédit Agricole S.A., Crédit Agricole CIB, BRED Banque Populaire, BPI France, Caisse des Dépôts, Crédit Mutuel Arkéa, SFIL and LMA",
+        "Ten investors and intermediaries for the first issuances include Amundi, Ostrum, the European Investment Bank and CACEIS",
+        "The launch follows 14 months of work since Pythagore was announced in October 2025",
+        "Ledger Insights reports cash tokens become final only when swept back to TARGET2 at day's end"
+      ],
+      "source": {
+        "n": "Banque de France (press release)",
+        "u": "https://www.banque-france.fr/en/press-release/banque-de-france-and-euroclear-bring-tokenised-commercial-paper-market"
+      },
+      "links": [
+        {
+          "t": "Ledger Insights: settlement finality detail and issuer context",
+          "u": "https://www.ledgerinsights.com/banque-de-france-euroclear-go-live-with-tokenized-commercial-paper-platform/"
+        }
+      ],
       "record": "Wire only",
       "xUrl": ""
     },
