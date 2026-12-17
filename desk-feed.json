@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T17:23:04-05:00",
+  "updated": "2026-12-16T19:58:52-05:00",
   "entries": [
     {
       "id": "MART-2026-12-16-002",
@@ -38,6 +38,43 @@
         {
           "t": "tx Super App on the App Store: version 3.2.365 notes",
           "u": "https://apps.apple.com/us/app/tx-super-app/id6755601224"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-16-003",
+      "date": "2026-12-16",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "A",
+      "head": "Coinbase adds tokens tied to 11 BlackRock iShares ETFs to its tokenized stock lineup on Base",
+      "fact": "Coinbase said on December 16 that it now offers tokens referencing 11 BlackRock iShares ETFs on Base, each backed by an ETF share held in trust with a regulated custodian. Coinbase says its tokenized stocks have passed $11 billion in cumulative volume on Base DEXs since launch.",
+      "num": "11",
+      "numLabel": "BlackRock iShares ETFs referenced by Coinbase tokens on Base",
+      "mech": "distribution",
+      "mechanism": "Coinbase Onchain SPV issues each token and holds one underlying ETF share in trust for it; once minted, the tokens can be held in self-custody and traded on Base apps such as Aerodrome, 0x, LiFi and KyberSwap. Coinbase says the tokens are separate products and not shares of the ETFs.",
+      "implication": "ETF exposure can now move around the clock in crypto wallets on Base, though only for customers in eligible jurisdictions, which exclude U.S. persons per press coverage.",
+      "evidence": [
+        "Coinbase blog, Dec 16: each token is backed by an ETF share in regulated custody",
+        "Coinbase: more than 200 stocks on Base and weekly volume above $1 billion",
+        "BeInCrypto names IBIT, IVV, SOXX and IAU among the 11 funds",
+        "BlackRock did not issue the tokens, per BeInCrypto"
+      ],
+      "source": {
+        "n": "Coinbase blog",
+        "u": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base"
+      },
+      "links": [
+        {
+          "t": "BeInCrypto: Coinbase's tokenized stock bet meets BlackRock ETFs",
+          "u": "https://beincrypto.com/coinbase-blackrock-etf-tokens-base"
+        },
+        {
+          "t": "The Crypto Times: Coinbase adds 11 BlackRock ETF-backed tokens to Base",
+          "u": "https://www.cryptotimes.io/2026/12/16/coinbase-adds-11-blackrock-etf-backed-tokens-to-base-as-tokenization-grows/"
         }
       ],
       "record": "Wire only",
