@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T08:14:01-05:00",
+  "updated": "2026-12-17T10:42:52-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-17-002",
+      "date": "2026-12-17",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "A",
+      "head": "Alpaca opens London Stock Exchange stocks and UCITS ETFs to its broker partners, with tokenization for issuers",
+      "fact": "Alpaca said on December 2 that partners on its Broker API can now offer UK stocks and UCITS ETFs listed on the London Stock Exchange, with hundreds of UK symbols at launch. Alpaca says digital asset issuers can tokenize all of the supported UK stocks.",
+      "num": "4",
+      "numLabel": "stock markets on Alpaca's Broker API: US, Germany, Hong Kong and UK",
+      "mech": "distribution",
+      "mechanism": "Alpaca Securities holds the underlying UK shares and handles brokerage, custody, clearing and settlement, while third-party issuers create the tokens. Its Instant Tokenization Network lets market makers hedge between the London market and onchain venues.",
+      "implication": "Tokenized equity supply can now draw on London-listed shares as well as US, German and Hong Kong stocks; Alpaca notes tokens generally give economic exposure, not direct ownership.",
+      "evidence": [
+        "The London session runs 08:00 to 16:30 UK time, overlapping the first hours of US trading",
+        "Alpaca is also a licensed redistributor of real-time London Stock Exchange and TRADEcho market data",
+        "Next venues Alpaca plans in the coming months: Euronext Amsterdam, Paris and Milan, the Saudi Exchange and the Korea Exchange",
+        "Same day as Alpaca's FINRA custody approval (desk file MART-2026-12-02-001)"
+      ],
+      "source": {
+        "n": "Alpaca (blog)",
+        "u": "https://alpaca.markets/blog/alpaca-launches-uk-stocks-and-ucits-etfs/"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-17-001",
       "date": "2026-12-17",
