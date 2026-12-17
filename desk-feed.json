@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T11:03:45-05:00",
+  "updated": "2026-12-17T15:07:33-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-17-004",
+      "date": "2026-12-17",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Distributed tokenized asset value rose 65% this year to $41.2B as bitcoin fell about 32%, The Block reports",
+      "fact": "The Block's Tokenization Briefing said on December 17 that distributed tokenized asset value reached $41.2B on November 30, up 65% from $25.0B at the end of 2025, while bitcoin fell about 32%. The Block says about $16B was added this year, more than in all of 2025.",
+      "num": "+65%",
+      "numLabel": "distributed tokenized asset value, end of 2025 to Nov 30, 2026",
+      "mech": "distribution",
+      "mechanism": "The Block measures tokenized assets distributed onchain and compares the year's change with bitcoin's price. Tokenized stocks are a growing part, with bStocks and Ondo holding 60% of that segment's value, it says.",
+      "implication": "Tokenized asset value grew this year while bitcoin's price fell, a sign the two did not move together in 2026.",
+      "evidence": [
+        "$25.0B at the end of 2025 to $41.2B on Nov 30, 2026, per The Block",
+        "Bitcoin down about 32% over the same period, per The Block",
+        "Tokenized stock holders 5.17M, up 6.5% in a month (RWA.xyz chart dated Dec 13)",
+        "bStocks largest tokenized stock platform at $1.2B; Ondo Global Markets $901.8M"
+      ],
+      "source": {
+        "n": "The Block, Tokenization Briefing",
+        "u": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-17-003",
       "date": "2026-12-17",
