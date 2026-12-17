@@ -1,7 +1,44 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T23:36:20-05:00",
+  "updated": "2026-12-17T08:14:01-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-17-001",
+      "date": "2026-12-17",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "B",
+      "head": "Kraken parent Payward adds 88 Hong Kong-listed stocks to xStocks and names South Korea as next",
+      "fact": "Payward has tokenized 88 Hong Kong-listed equities, including Tencent, Xiaomi and Pop Mart, through its xStocks framework, The Block reported on December 17. The Block says each token is backed 1:1 by the underlying shares and that more Hong Kong names will follow in the coming weeks.",
+      "num": "88",
+      "numLabel": "Hong Kong-listed equities tokenized through xStocks",
+      "mech": "distribution",
+      "mechanism": "Each xStock tracks a share held by a regulated custodian, with GTN providing execution and custody and Payward the token infrastructure. The tokens are offered to eligible customers on Kraken and xStocks Alliance platforms across chains including Ethereum and Solana, subject to jurisdictional limits.",
+      "implication": "Tokenized equity access is extending beyond US and European listings into Asian markets, though the tokens give exposure without direct ownership of the stock.",
+      "evidence": [
+        "The Block, Dec 17: 88 Hong Kong-listed equities, South Korea targeted next with no date",
+        "Payward figures via The Block: over $51B total volume, 668,000+ holders, $1.1B+ AUM",
+        "Ledger Insights: tokens track a real share but do not give direct ownership",
+        "Second expansion beyond US stocks in five weeks, after 200+ UK and EU names in November"
+      ],
+      "source": {
+        "n": "The Block",
+        "u": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896"
+      },
+      "links": [
+        {
+          "t": "Ledger Insights: Kraken's xStocks expands to Hong Kong, Korea next",
+          "u": "https://www.ledgerinsights.com/krakens-xstocks-expands-to-hong-kong-korea-next/"
+        },
+        {
+          "t": "FX News Group: Payward's xStocks expands in Asia bringing 88 HK listed companies onchain",
+          "u": "https://fxnewsgroup.com/forex-news/cryptocurrency/paywards-xstocks-expands-in-asia-bringing-88-hk-listed-companies-onchain/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-16-004",
       "date": "2026-12-16",
