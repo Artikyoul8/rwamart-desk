@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T10:42:52-05:00",
+  "updated": "2026-12-17T11:03:45-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-17-003",
+      "date": "2026-12-17",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "SEC staff says certain onchain lending pools for non-security crypto do not involve offers of securities",
+      "fact": "The SEC's Division of Corporation Finance said on December 16 that lending and borrowing non-security crypto through certain permissionless onchain lending pools does not involve offers of securities. It covers pools whose contracts no one can use to materially change returns, and excludes tokenized securities.",
+      "num": "",
+      "numLabel": "",
+      "mech": "acl",
+      "mechanism": "Depositors get a pro rata share of a pool, often as a transferable pool token, while borrowers post over-collateralized crypto and pay utilization-based interest. The staff applied the Howey investment-contract test and found returns come from programmatic execution, not from anyone's managerial efforts.",
+      "implication": "Tokenized securities are outside the statement, so RWA collateral in DeFi lending, like the Securitize funds on Injective (MART-2026-12-16-004), still needs its own securities analysis.",
+      "evidence": [
+        "A staff statement with no legal force; the Commission neither approved nor disapproved it",
+        "Covers pools with no control after deployment, or with admin controls that cannot materially affect returns, such as changes to interest rates or loan-to-value ratios",
+        "Not covered: tokenized securities, pool tokens with other rights, marketing, and Investment Company Act questions, which go to the Division of Investment Management",
+        "Contrasts the pools with yield programs in the BlockFi and TradeStation cases, where users handed control to a counterparty"
+      ],
+      "source": {
+        "n": "SEC Division of Corporation Finance (staff statement)",
+        "u": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-17-002",
       "date": "2026-12-17",
