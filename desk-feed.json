@@ -1,7 +1,45 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T21:17:20-05:00",
+  "updated": "2026-12-17T23:36:18-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-17-006",
+      "date": "2026-12-17",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Markets",
+      "tier": "B",
+      "head": "Kraken parent Payward launches xPO to sell tokens backed by private company shares, targeting $1B",
+      "fact": "On December 17 Payward launched xPO, a platform for private companies to raise capital by selling tokens backed 1:1 by their shares, The Block and CoinDesk reported. Three unnamed companies are expected to issue in January 2027, with a combined target above $1B.",
+      "num": "$1B",
+      "numLabel": "combined target for the first three xPO offerings, per Payward",
+      "mech": "distribution",
+      "mechanism": "Shares sit in a ring-fenced account of a Bermuda special purpose vehicle (SPV), and tokens are minted 1:1 against them on Solana, Ethereum, Ink and X Layer. Holders get economic exposure without voting rights, cannot redeem while the company stays private, and may exchange into xStocks after a listing or acquisition.",
+      "implication": "Tokenization is moving into primary fundraising for private companies, not only wrapping listed shares; holders carry the liquidity risk until a listing or sale.",
+      "evidence": [
+        "Offered to eligible Kraken customers through a Bermuda Monetary Authority-licensed Payward unit; not available to U.S. persons",
+        "Investors submit indications of interest in a set window; oversubscribed orders may get partial or no allocation",
+        "Companies commit to public disclosures of varying scope, and Payward shows whether they are met",
+        "Payward co-CEO Arjun Sethi: “one of our first steps toward a global capital market”"
+      ],
+      "source": {
+        "n": "The Block",
+        "u": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937"
+      },
+      "links": [
+        {
+          "t": "CoinDesk: Bermuda SPV structure, chains, executive quote",
+          "u": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public"
+        },
+        {
+          "t": "Crypto Reporter: Payward's Business Wire release with eligibility and restrictions",
+          "u": "https://www.crypto-reporter.com/newsfeed/payward-launches-xpo-bringing-private-company-capital-raising-and-trading-onchain-134530/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-17-005",
       "date": "2026-12-17",
