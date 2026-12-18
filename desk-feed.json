@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T15:07:33-05:00",
+  "updated": "2026-12-17T21:17:20-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-17-005",
+      "date": "2026-12-17",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Tokenized stocks traded $89.8B on DEXs in 2026, with memecoin pairs driving much of it, Birdeye data shows",
+      "fact": "Cointelegraph reported on December 17 that tokenized stock spot volume on DEXs reached $89.8B in 2026, citing Birdeye data. Birdeye's head of research called much of the memecoin-paired trading a volume farming technique.",
+      "num": "$89.8B",
+      "numLabel": "tokenized stock spot volume on DEXs in 2026, per Birdeye",
+      "mech": "orderbook",
+      "mechanism": "Memecoin launchpads began using tokenized stocks as quote assets, so new tokens trade against stock tokens instead of SOL or stablecoins. Positions are often bought and sold within minutes, which lifts reported volume.",
+      "implication": "Reported DEX volume for tokenized stocks may overstate lasting demand for the underlying shares, by Birdeye's own reading.",
+      "evidence": [
+        "Tokenized stock supply $3.71B on Dec 5, up from $538M at end-2025, per Birdeye",
+        "Median tokenized stock holding period on Robinhood Chain 18.3 minutes, per Birdeye",
+        "Robinhood stock tokens about 4% of supply but 23% of DEX spot volume this year",
+        "Tokenized RWAs ex stablecoins $50.4B, up from $35.4B at end-2025, per Birdeye"
+      ],
+      "source": {
+        "n": "Cointelegraph (Birdeye data)",
+        "u": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-17-004",
       "date": "2026-12-17",
