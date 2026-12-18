@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T13:16:01-05:00",
+  "updated": "2026-12-18T17:24:18-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-18-003",
+      "date": "2026-12-18",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Tokenized Stocks",
+      "tier": "B",
+      "head": "Bullish and Equiniti get SEC no-action relief to convert stocks into digital shares around the clock",
+      "fact": "Bullish and transfer agent Equiniti received SEC no-action relief for a program that lets investors move shares between traditional and blockchain formats in real time, around the clock, CoinDesk reported on December 18. CoinDesk says the Digital Share Bridge is expected to be operational in early 2027.",
+      "num": "24/7",
+      "numLabel": "conversion window between traditional and digital shares, per CoinDesk",
+      "mech": "compliance",
+      "mechanism": "Equiniti, as transfer agent, changes only the format of an existing share; no new shares are created. CoinDesk says a digital share holder is a shareholder of record with voting, dividend and corporate action rights.",
+      "implication": "Issuer-backed digital shares through a transfer agent are a different route from third-party tokenized stocks, whose holders may not have shareholder rights.",
+      "evidence": [
+        "Conversions described as taking seconds, per CoinDesk",
+        "Bullish agreed in May to buy Equiniti for $4.2B; closing expected Jan 6, 2027, per CoinDesk",
+        "Equiniti serves nearly 3,000 issuers and more than 20 million shareholders, per CoinDesk",
+        "CoinDesk's article notes Bullish is CoinDesk's parent company"
+      ],
+      "source": {
+        "n": "CoinDesk",
+        "u": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-18-001",
       "date": "2026-12-18",
