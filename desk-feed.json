@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T23:36:18-05:00",
+  "updated": "2026-12-18T07:50:22-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-18-001",
+      "date": "2026-12-18",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Institutional",
+      "tier": "B",
+      "head": "UBS launches a stablecoin reserve fund and plans a tokenized share class for early 2027",
+      "fact": "UBS Asset Management launched the UBS Liquid Reserves Fund for institutional investors, including stablecoin issuers preparing for the GENIUS Act, CoinDesk reported on December 17. A tokenized share class is planned for early 2027; no blockchain was named.",
+      "num": "Early 2027",
+      "numLabel": "planned start of the fund's tokenized share class, per UBS",
+      "mech": "distribution",
+      "mechanism": "The fund opens with traditional share classes. A later tokenized share class would let investors hold and transfer fund shares on blockchain rails, so issuers could hold reserves onchain or off.",
+      "implication": "Large asset managers are building reserve products for stablecoin issuers ahead of the GENIUS Act taking effect on January 18, 2027.",
+      "evidence": [
+        "UBS Asset Management oversaw $2.23 trillion globally as of June 30, per CoinDesk",
+        "A June 2026 filing says the fund primarily intends to serve as a reserve asset for stablecoin issuers (Crane Data)",
+        "UBS launched uMINT, its first tokenized money market fund, on Ethereum in November 2024",
+        "JPMorgan, BlackRock, BNY, State Street and Invesco have also expanded reserve-focused money market funds, per CoinDesk"
+      ],
+      "source": {
+        "n": "CoinDesk",
+        "u": "https://coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027"
+      },
+      "links": [
+        {
+          "t": "Crane Data: UBS Liquid Reserves Fund filing (June 2026)",
+          "u": "https://cranedata.com/archives/all-articles/11365/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-17-006",
       "date": "2026-12-17",
