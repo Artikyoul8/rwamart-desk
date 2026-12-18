@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T07:50:22-05:00",
+  "updated": "2026-12-18T13:16:01-05:00",
   "entries": [
     {
       "id": "MART-2026-12-18-001",
@@ -30,6 +30,39 @@
         {
           "t": "Crane Data: UBS Liquid Reserves Fund filing (June 2026)",
           "u": "https://cranedata.com/archives/all-articles/11365/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-18-002",
+      "date": "2026-12-18",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Infrastructure",
+      "tier": "A",
+      "head": "Pantera call with Justin Drake and Charles Guillemet weighs how AI is testing the cryptography under digital assets",
+      "fact": "Pantera Capital posted “Cybersecurity in the Age of AI,” a call recorded on December 17 in which general partner Cosmo Jiang hosts Ethereum Foundation researcher Justin Drake and former Ledger CTO Charles Guillemet. Pantera says it covers what frontier AI labs have found, how serious the threat is and how blockchains are responding.",
+      "num": "",
+      "numLabel": "",
+      "mech": "",
+      "mechanism": "Pantera describes cryptography as the security layer beneath banks, payment systems, the internet and every digital asset. Tokenized assets sit on that same layer: ownership and transfers rest on keys and signatures, so any weakening of it reaches every asset recorded onchain.",
+      "implication": "The security of the signing layer is now a topic for crypto investors as well as builders, alongside issuer work such as Brale's post-quantum stablecoin signing (desk file MART-2026-12-16-001).",
+      "evidence": [
+        "Pantera frames AI's pressure on cryptography as a national security question as well as a technology one",
+        "Speakers: Cosmo Jiang (Pantera general partner, host), Justin Drake (Ethereum Foundation researcher), Charles Guillemet (former Ledger CTO)",
+        "Pantera's page gives no transcript or written findings; what was said is in the recording",
+        "Brale tied its December post-quantum testing to the NSA's December 2 advice to switch to post-quantum cryptography (desk file MART-2026-12-16-001)"
+      ],
+      "source": {
+        "n": "Pantera Capital (conference call page)",
+        "u": "https://panteracapital.com/conference-call/cybersecurity-in-the-age-of-ai/"
+      },
+      "links": [
+        {
+          "t": "Vimeo: full recording of the call",
+          "u": "https://vimeo.com/1256286986"
         }
       ],
       "record": "Wire only",
