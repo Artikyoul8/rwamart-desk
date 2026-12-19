@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T22:41:14-05:00",
+  "updated": "2026-12-18T23:03:12-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-18-005",
+      "date": "2026-12-18",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "Breaking: SEC rescinds Regulation NMS Rule 611, the trade-through rule, and Rule 610(e) on locked and crossed quotes",
+      "fact": "The SEC said on December 18 that it adopted amendments rescinding Rule 611 of Regulation NMS, which since 2005 has restricted trade-throughs in national market system stocks, and Rule 610(e), which restricts locking and crossing quotations. The SEC says Rule 611 is no longer necessary given changes in market structure since 2005. The amendments take effect 180 days after publication in the Federal Register.",
+      "num": "180 days",
+      "numLabel": "until the amendments take effect, counted from Federal Register publication",
+      "mech": "",
+      "mechanism": "A trade-through happens when a trading center fills an order at a worse price than a protected quote shown on another venue. Rule 611 required trading centers to keep policies to prevent that, and Rule 610(e) required exchanges and FINRA to make members avoid locking or crossing protected quotes. With both gone, the SEC says broker-dealers get more flexibility in meeting their best execution duty to customers.",
+      "implication": "The SEC expects more choice in how orders are routed and displayed, better execution for large institutional orders and lower costs, with retail execution quality about the same; the release and fact sheet do not mention tokenized securities or ATSs.",
+      "evidence": [
+        "The amendments also revise the NBBO definition so only immediately and automatically executable quotes count, and change the order size benchmark definition (SEC fact sheet)",
+        "Chairman Paul S. Atkins said the trade-through restriction impeded investor choice",
+        "Public input included two roundtables and requests for comment on the proposal, the release says",
+        "Final rule is File No. 34-107265"
+      ],
+      "source": {
+        "n": "SEC (press release 2026-136)",
+        "u": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-18-004",
       "date": "2026-12-18",
