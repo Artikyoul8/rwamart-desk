@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T23:03:12-05:00",
+  "updated": "2026-12-18T23:34:19-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-18-006",
+      "date": "2026-12-18",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "A",
+      "head": "BlackRock's BUIDL grows 45.44% in 30 days to $2.32B, third among tokenized Treasury funds on RWA.xyz",
+      "fact": "RWA.xyz showed BlackRock's USD Institutional Digital Liquidity Fund (BUIDL) at $2.32B late on December 18, up 45.44% from 30 days earlier, with 106 holders. It ranked third among tokenized U.S. Treasury funds behind Circle's USYC at $2.52B and Ondo's USDY at $2.38B.",
+      "num": "+45.44%",
+      "numLabel": "30-day change in BUIDL's total asset value, per RWA.xyz",
+      "mech": "",
+      "mechanism": "BUIDL is managed by BlackRock and issued as tokens through Securitize, with each share held at a $1.00 net asset value. Holders can move the tokens on the networks RWA.xyz lists, led by Ethereum, Solana, Avalanche and BNB Chain.",
+      "implication": "The gap at the top of tokenized Treasuries has narrowed to about $200M, after USYC took first place in the December 12 desk file; the category totals $15.23B.",
+      "evidence": [
+        "Largest network listings: Ethereum at 1.07B tokens, Solana at 366M and Avalanche at 319M",
+        "7-day yield of 3.95%; fund inception March 20, 2024",
+        "$1.0B of transfer volume over 30 days across 163 transfers",
+        "Tokenized Treasury funds total $15.23B across 122 assets, up 7.42% in 30 days"
+      ],
+      "source": {
+        "n": "RWA.xyz (BUIDL asset page)",
+        "u": "https://app.rwa.xyz/assets/BUIDL"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: tokenized Treasuries total and USYC and USDY values",
+          "u": "https://app.rwa.xyz/treasuries"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-18-005",
       "date": "2026-12-18",
