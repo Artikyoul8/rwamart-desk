@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T23:34:19-05:00",
+  "updated": "2026-12-19T08:24:05-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-19-001",
+      "date": "2026-12-19",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Tokenized Treasuries take in about $639M in a week, leading all tokenized assets for a third straight week",
+      "fact": "Crypto Briefing reported on December 18 that tokenized U.S. Treasuries drew about $639M in net inflows in the week ending December 18, citing Centrifuge data. That follows roughly $443M and $164M in the two prior weeks, more than $1.2B in total.",
+      "num": "$639M",
+      "numLabel": "Net inflows to tokenized U.S. Treasuries, week to Dec 18 (Centrifuge)",
+      "mech": "",
+      "mechanism": "Tokenized Treasury funds hold U.S. government debt and issue tokens that pass the yield to holders and settle onchain. Weekly net inflows count new money in minus redemptions.",
+      "implication": "Each of the three weekly figures was larger than the one before, so demand for onchain Treasury exposure has risen through December.",
+      "evidence": [
+        "Week ending Dec 18: about $639M net inflows (Centrifuge via Crypto Briefing)",
+        "Prior weeks: roughly $443M and about $164M",
+        "Tokenized Treasuries led all tokenized asset classes in inflows for three weeks",
+        "TokenPost (Dec 18) reported the same three weekly figures"
+      ],
+      "source": {
+        "n": "Crypto Briefing (Centrifuge data)",
+        "u": "https://cryptobriefing.com/tokenized-treasuries-lead-inflows-third-week/"
+      },
+      "links": [
+        {
+          "t": "TokenPost: tokenized Treasury inflows top $1.2B over three weeks",
+          "u": "https://www.tokenpost.com/news/investing/78457"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-18-006",
       "date": "2026-12-18",
