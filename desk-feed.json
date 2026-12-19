@@ -1,7 +1,34 @@
 {
   "schema": 1,
-  "updated": "2026-12-18T17:24:18-05:00",
+  "updated": "2026-12-18T22:41:14-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-18-004",
+      "date": "2026-12-18",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Arbitrum was the first blockchain to pass 7,000 real-world asset deployments in 2026, per RWA.xyz",
+      "fact": "Arbitrum ranked first among blockchains by number of real-world asset deployments in 2026 and was the first to pass 7,000, according to RWA.xyz data cited by The Block on December 18. The Block says tokenized stocks on Arbitrum grew from about $25 million in January to $207 million in November, per Token Terminal.",
+      "num": "7,000+",
+      "numLabel": "RWA deployments on Arbitrum in 2026, per RWA.xyz via The Block",
+      "mech": "",
+      "mechanism": "A deployment count tracks how many separate tokenized asset contracts are issued on a chain, not how much value they hold. Value and holders are measured separately.",
+      "implication": "Deployment counts show where issuers choose to launch, while value totals show where the money sits; the two rankings can differ.",
+      "evidence": [
+        "Figures appeared in the Arbitrum Foundation's first Institutional Adoption Report, per The Block",
+        "Tokenized stocks on Arbitrum about $25M in January and $207M in November, Token Terminal via The Block",
+        "Robinhood Chain, built with Arbitrum technology, went live on mainnet July 1, per The Block"
+      ],
+      "source": {
+        "n": "The Block",
+        "u": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-18-003",
       "date": "2026-12-18",
