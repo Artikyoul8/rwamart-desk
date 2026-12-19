@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T08:24:05-05:00",
+  "updated": "2026-12-19T15:13:05-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-19-002",
+      "date": "2026-12-19",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Franklin's BENJI sheds about $409M on Stellar in 30 days as Spiko's euro fund grows there",
+      "fact": "BSC News reported on December 19, citing DefiLlama, that Franklin Templeton's BENJI fell about $409M on Stellar over 30 days to $1.03B. Stellar's active RWA total fell $108.4M to $4.25B, while Spiko's funds there grew $286.6M to $2.44B.",
+      "num": "-$409M",
+      "numLabel": "30-day change in BENJI's value on Stellar, per DefiLlama via BSC News",
+      "mech": "",
+      "mechanism": "Tokenized fund shares can be issued and redeemed on more than one chain. A chain's RWA total moves when holders redeem, buy or move shares between networks.",
+      "implication": "Spiko's eurSAFO, at $1.96B, is now the largest RWA on Stellar, per the report, while Franklin's Stellar funds fell to $1.10B.",
+      "evidence": [
+        "BENJI on Stellar: $1.44B to $1.03B over 30 days (DefiLlama via BSC News)",
+        "Stellar active RWAs: $4.25B on Dec 19, down $108.4M from Nov 19",
+        "Spiko funds on Stellar: +$286.6M to $2.44B; eurSAFO $1.96B",
+        "RWA.xyz shows Stellar at $4.92B distributed assets, down 0.67% in 30 days"
+      ],
+      "source": {
+        "n": "BSC News (DefiLlama data)",
+        "u": "https://cryptonews.net/news/altcoins/33923732"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-19-001",
       "date": "2026-12-19",
