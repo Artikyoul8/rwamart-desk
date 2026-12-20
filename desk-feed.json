@@ -1,7 +1,44 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T15:13:05-05:00",
+  "updated": "2026-12-19T19:20:15-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-19-003",
+      "date": "2026-12-19",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Institutional",
+      "tier": "A",
+      "head": "DWS gets Luxembourg approval for its first tokenized money market fund, to be issued on Canton and Stellar",
+      "fact": "Deutsche Asset Management said it received approval in Luxembourg for DWS Tokenized, a UCITS SICAV that issues shares in tokenized form. Crypto Economy reported on December 18 that the first sub-fund targets a stable €1.00 share value and will issue shares on Canton and Stellar.",
+      "num": "€1.00",
+      "numLabel": "Target stable value per share of the first sub-fund (Crypto Economy)",
+      "mech": "permissioning",
+      "mechanism": "The fund's shares are issued and their ownership recorded as tokens on Canton and Stellar, for eligible institutional investors only. State Street handles tokenization, the digital transfer agency and investor wallets, as well as fund accounting and depositary services.",
+      "implication": "Investors cannot subscribe yet: the reports say the fund is still in operational preparation and no launch date has been given.",
+      "evidence": [
+        "Deutsche AM release: Luxembourg approval for DWS Tokenized, a UCITS SICAV issuing tokenized shares",
+        "First sub-fund: DWS Tokenized Euro Short-Term Money Market Fund, institutional investors only (Crypto Economy, Dec 18)",
+        "Shares on Canton and Stellar; State Street provides tokenization and fund services",
+        "No launch date; same-day subscriptions and redemptions planned (ad-hoc-news, Dec 19)"
+      ],
+      "source": {
+        "n": "Deutsche Asset Management",
+        "u": "https://www.deutsche-am.com/en-lu/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/"
+      },
+      "links": [
+        {
+          "t": "Crypto Economy: DWS wins Luxembourg approval for tokenized euro money market fund",
+          "u": "https://crypto-economy.com/dws-wins-luxembourg-approval-for-tokenized-euro-money-market-fund/"
+        },
+        {
+          "t": "ad-hoc-news: DWS wins Luxembourg green light for tokenized UCITS fund",
+          "u": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/dws-wins-luxembourg-green-light-for-tokenized-ucits-fund-as-state-street-handles-back-end/70687926"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-19-002",
       "date": "2026-12-19",
