@@ -1,7 +1,82 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T19:20:15-05:00",
+  "updated": "2026-12-20T00:08:58-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-20-001",
+      "date": "2026-12-20",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Infrastructure",
+      "tier": "B",
+      "head": "Canton Network turns on post-quantum ML-DSA-65 signatures on mainnet, 11 days after fast-tracking the plan",
+      "fact": "On Saturday, December 19, Canton Network made ML-DSA-65 post-quantum signatures available for production use on its mainnet, The Block reported. Super validators approved the change 13-0, according to the CCTools governance tracker.",
+      "num": "13-0",
+      "numLabel": "super validator vote to enable ML-DSA-65 signing, per CCTools",
+      "mech": "",
+      "mechanism": "ML-DSA-65 is a NIST-standardized signature scheme built to resist future quantum computers. On Canton it is optional: users move assets to a compatible wallet or validator, while encryption of private transaction data stays on current algorithms until 2027.",
+      "implication": "Canton hosts tokenized funds such as the DWS money market fund filed December 19, so signing keys on that network now have a quantum-resistant option ahead of 2027 encryption changes.",
+      "evidence": [
+        "Canton Foundation moved activation up to December 19 in a December 8 post that cited an NSA advisory",
+        "Operators can switch existing wallets and validators to post-quantum keys in the first quarter of 2027",
+        "ML-DSA-87, SLH-DSA and post-quantum encryption are due in the first half of 2027, with the full set by July 2027",
+        "Ledger Insights notes Canton publishes every party's signing key on the network, which made signatures the first priority"
+      ],
+      "source": {
+        "n": "The Block",
+        "u": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+      },
+      "links": [
+        {
+          "t": "Canton Foundation: December 8 accelerated roadmap and activation schedule",
+          "u": "https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/"
+        },
+        {
+          "t": "Ledger Insights: signatures now, encryption in 2027, validator data retention",
+          "u": "https://www.ledgerinsights.com/cantons-post-quantum-upgrade-covers-signatures-encryption-waits-until-2027/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-20-002",
+      "date": "2026-12-20",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Institutional",
+      "tier": "A",
+      "head": "U.S. Bank completes its first USDC-funded subscription into Victory Park's tokenized private credit fund",
+      "fact": "On December 17 U.S. Bank said an institutional investor paid in USDC to subscribe to Victory Park Capital's AltsABF Tokenized Feeder Fund (VALTS), which the bank services. The bank converted the USDC to dollars and processed the order through the fund's existing subscription process.",
+      "num": "",
+      "numLabel": "",
+      "mech": "distribution",
+      "mechanism": "The stablecoin is only the payment route: the fund's books stay in U.S. dollars, and U.S. Bank, as administrator, transfer agent and custodian, converts USDC to dollars on the way in and can send distributions back as USDC to approved wallets.",
+      "implication": "A large custodian bank is acting as the stablecoin on- and off-ramp, so a tokenized fund can take and pay USDC without holding stablecoins itself.",
+      "evidence": [
+        "Victory Park, majority-owned by Janus Henderson since 2024, launched VALTS with tokenization firm Tradable in October",
+        "Eligible investors can receive fund distributions in USDC at approved wallet addresses",
+        "The bank did not disclose the subscription amount or name the investor",
+        "\"Stablecoins provide another way for institutional investors to move value,\" said U.S. Bank's Jamie Walker"
+      ],
+      "source": {
+        "n": "U.S. Bank",
+        "u": "https://www.usbank.com/about-us-bank/news-and-stories/article-library/us-bank-completes-its-first-stablecoin-enabled-fund-subscription.html"
+      },
+      "links": [
+        {
+          "t": "Ledger Insights: bank as stablecoin on- and off-ramp for asset managers",
+          "u": "https://www.ledgerinsights.com/us-bank-enables-stablecoin-subscription-for-valts-tokenized-fund/"
+        },
+        {
+          "t": "Financial Regulation News: quotes from U.S. Bank and Victory Park",
+          "u": "https://financialregnews.com/u-s-bank-completes-first-stablecoin-enabled-fund-subscription/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-19-003",
       "date": "2026-12-19",
