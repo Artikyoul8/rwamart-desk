@@ -1,7 +1,36 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T00:08:58-05:00",
+  "updated": "2026-12-20T14:55:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-20-003",
+      "date": "2026-12-20",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "Senate confirms two SEC and two CFTC commissioners, with tokenization rules on the SEC's agenda",
+      "fact": "The full Senate confirmed Kristin Johnson and Steven Levine as SEC commissioners and Matthew Rowland and Nathan Anonick as CFTC commissioners in a vote on Sunday morning, December 20, The Block reported. Each agency gets one Democratic and one Republican pick.",
+      "num": "4",
+      "numLabel": "commissioners confirmed, two at the SEC and two at the CFTC",
+      "mech": "",
+      "mechanism": "Each agency is meant to have five commissioners, with no more than three from one party. Before the vote, Michael Selig was the only CFTC commissioner, and Chair Paul Atkins and Commissioner Mark Uyeda led the SEC.",
+      "implication": "The Block says Johnson and Levine are slated to focus on the SEC's crypto work, including rules to bolster tokenization, so the two new SEC votes bear directly on how tokenized securities get regulated.",
+      "evidence": [
+        "At their November hearing, both SEC nominees were asked about the innovation exemption, which would give five years of regulatory relief for tokenized securities trading",
+        "Johnson agreed regulation is \"made better through the notice and comment period\"",
+        "Levine said exemptions \"should adhere to those high standards that Congress imposed\"",
+        "Both CFTC nominees were asked at their Senate Agriculture Committee hearing how they would handle sports betting on prediction markets"
+      ],
+      "source": {
+        "n": "The Block",
+        "u": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-20-001",
       "date": "2026-12-20",
@@ -37,8 +66,7 @@
         }
       ],
       "record": "Wire only",
-      "xUrl": "",
-      "lead": true
+      "xUrl": ""
     },
     {
       "id": "MART-2026-12-20-002",
