@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T14:55:00-05:00",
+  "updated": "2026-12-20T19:15:26-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-20-004",
+      "date": "2026-12-20",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "B",
+      "head": "Tokenized stock deposits on Aave V4's Equities Hub reach $27.1M, third among DeFi venues",
+      "fact": "Aave V4 has taken in $27.1M in tokenized stock deposits in under three months, up from $1.8M when its Equities Hub launched on September 25, Crypto Briefing reported on December 20, citing Token Terminal data. That ranks Aave third among DeFi venues for tokenized equities.",
+      "num": "$27.1M",
+      "numLabel": "tokenized stock deposits on Aave V4, per Token Terminal",
+      "mech": "",
+      "mechanism": "Coinbase issues the stock tokens through its Onchain SPV structures. On the Equities Hub, eligible non-U.S. users deposit them as collateral and borrow against them; Crypto Briefing reported in November that the hub runs on Base, with Chainlink pricing and LlamaRisk setting risk parameters.",
+      "implication": "Deposits keep climbing, but Aave held 56% of tokenized stock deposits across 14 DeFi venues in late November and now ranks third, which points to faster growth at other venues for the same collateral.",
+      "evidence": [
+        "About $4.7M in early October and $17.1M in late November, per Crypto Briefing",
+        "Net inflows of $4.9M in the 30 days to mid-December",
+        "Seven tokenized equities at launch: AAPLc, AMZNc, GOOGLc, METAc, MSFTc, NVDAc and TSLAc",
+        "Crypto Briefing does not name the two venues ranked above Aave"
+      ],
+      "source": {
+        "n": "Crypto Briefing (Token Terminal data)",
+        "u": "https://cryptobriefing.com/aave-v4-tokenized-stock-deposits-27-million/"
+      },
+      "links": [
+        {
+          "t": "Crypto Briefing, Nov 23: Aave V4 on Base held 56% of tokenized stock deposits across 14 venues",
+          "u": "https://cryptobriefing.com/aave-v4-leads-tokenized-stock-deposits/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-20-003",
       "date": "2026-12-20",
