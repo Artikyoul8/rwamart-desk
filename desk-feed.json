@@ -3,6 +3,34 @@
   "updated": "2026-12-21T00:06:42-05:00",
   "entries": [
     {
+      "id": "MART-2026-12-21-003",
+      "date": "2026-12-21",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "A",
+      "head": "Alpaca says it holds more than $4.4B in tokenized shares, about eight times a year earlier",
+      "fact": "Fortune reported on December 21 that the total value of tokenized shares in Alpaca's custody now exceeds $4.4 billion, more than eight times the level a year earlier. CEO Yoshi Yokokawa told Fortune: \"The zero-to-one phase of tokenization is done. Next year, it will be all about scaling.\"",
+      "num": "$4.4B+",
+      "numLabel": "value of tokenized shares in Alpaca's custody, up more than eightfold in a year (Fortune)",
+      "mech": "",
+      "mechanism": "Alpaca buys shares on the open market, holds them in custody and issues tokens that give holders a contractual right to those shares. It runs this backend tokenization work for exchanges including Coinbase and Binance.",
+      "implication": "Fortune says Alpaca's overseas growth sits in markets like Brazil and South Africa, where buying U.S. stocks still costs more and takes more steps, and expects most tokenized stock trading to stay outside the U.S. for now.",
+      "evidence": [
+        "Yokokawa expects market maker Wintermute's move into tokenized stocks to help Alpaca scale",
+        "On U.S. adoption, Yokokawa said: \"what pain point are we solving? Until we show that, this will take time\"",
+        "Fortune notes the NYSE and OKX plan to tokenize popular stocks mostly fizzled after nearly all companies opted out",
+        "Earlier Alpaca desk files: MART-2026-12-02-001 (FINRA approval) and MART-2026-12-17-002 (UK stocks and UCITS ETFs)"
+      ],
+      "source": {
+        "n": "Fortune",
+        "u": "https://fortune.com/2026/12/21/tokenized-stocks-alpaca-yoshi-yokokawa-scaling-payward-xpo-nyse-global-markets/"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
       "id": "MART-2026-12-21-002",
       "date": "2026-12-21",
       "fr": "datadesk",
