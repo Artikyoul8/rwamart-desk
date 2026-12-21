@@ -1,33 +1,98 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T04:10:00-05:00",
+  "updated": "2026-12-21T00:06:42-05:00",
   "asOf": "2026-12-21",
   "rwaxyz": {
-    "distributed": {"v": 41.59, "chg": 3.07},
-    "represented": {"v": 454.34, "chg": 0.62},
-    "holders": {"v": 6141816, "chg": 4.5},
-    "stablecoins": {"v": 272.76, "chg": -0.64},
+    "distributed": {
+      "v": 41.59,
+      "chg": 3.07
+    },
+    "represented": {
+      "v": 454.34,
+      "chg": 0.62
+    },
+    "holders": {
+      "v": 6141816,
+      "chg": 4.5
+    },
+    "stablecoins": {
+      "v": 272.76,
+      "chg": -0.64
+    },
     "segments": [
-      {"k": "U.S. Treasury funds", "v": 15.23, "chg": 8.09, "page": "https://app.rwa.xyz/treasuries"},
-      {"k": "Credit", "v": 7.69, "chg": -6.39, "page": "https://app.rwa.xyz/credit"},
-      {"k": "Commodities", "v": 7.19, "chg": 4.81, "page": "https://app.rwa.xyz/commodities"},
-      {"k": "Stocks", "v": 3.74, "chg": 10.11, "page": "https://app.rwa.xyz/stocks"}
+      {
+        "k": "U.S. Treasury funds",
+        "v": 15.23,
+        "chg": 8.09,
+        "page": "https://app.rwa.xyz/treasuries"
+      },
+      {
+        "k": "Credit",
+        "v": 7.69,
+        "chg": -6.39,
+        "page": "https://app.rwa.xyz/credit"
+      },
+      {
+        "k": "Commodities",
+        "v": 7.19,
+        "chg": 4.81,
+        "page": "https://app.rwa.xyz/commodities"
+      },
+      {
+        "k": "Stocks",
+        "v": 3.74,
+        "chg": 10.11,
+        "page": "https://app.rwa.xyz/stocks"
+      }
     ],
     "networks": [
-      {"k": "Ethereum", "v": 14.7},
-      {"k": "BNB Chain", "v": 6.73},
-      {"k": "Stellar", "v": 4.92},
-      {"k": "Solana", "v": 4.74},
-      {"k": "XRP Ledger", "v": 3.04}
+      {
+        "k": "Ethereum",
+        "v": 14.7
+      },
+      {
+        "k": "BNB Chain",
+        "v": 6.73
+      },
+      {
+        "k": "Stellar",
+        "v": 4.92
+      },
+      {
+        "k": "Solana",
+        "v": 4.74
+      },
+      {
+        "k": "XRP Ledger",
+        "v": 3.04
+      }
     ],
     "treasuryTop": [
-      {"k": "USYC", "v": 2.5},
-      {"k": "USDY", "v": 2.4},
-      {"k": "BUIDL", "v": 2.4},
-      {"k": "iBENJI", "v": 2.0},
-      {"k": "BENJI", "v": 1.1}
+      {
+        "k": "USYC",
+        "v": 2.5
+      },
+      {
+        "k": "USDY",
+        "v": 2.4
+      },
+      {
+        "k": "BUIDL",
+        "v": 2.4
+      },
+      {
+        "k": "iBENJI",
+        "v": 2.0
+      },
+      {
+        "k": "BENJI",
+        "v": 1.1
+      }
     ],
-    "stocks": {"v": 3.74, "holders": 5220000, "holdersChg": 5.29}
-  },
-  "defillama": {"activeAum": 38.565, "onchainAum": 42.969, "defiTvl": 4.124, "perpsOi": 13.347}
+    "stocks": {
+      "v": 3.74,
+      "holders": 5220000,
+      "holdersChg": 5.29
+    }
+  }
 }

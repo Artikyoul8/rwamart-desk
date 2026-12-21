@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T19:15:26-05:00",
+  "updated": "2026-12-21T00:06:42-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-21-001",
+      "date": "2026-12-21",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "A",
+      "head": "Tokenized credit falls 6.39% in 30 days to $7.69B on RWA.xyz as Treasury funds rise 8.09%",
+      "fact": "RWA.xyz showed $7.69B of distributed tokenized credit on December 21, down 6.39% from 30 days earlier. Over the same period, tokenized U.S. Treasury funds rose 8.09% to $15.23B on the same dashboard.",
+      "num": "$7.69B",
+      "numLabel": "distributed tokenized credit on RWA.xyz, December 21",
+      "mech": "",
+      "mechanism": "RWA.xyz separates distributed value, tokens holders can move between wallets, from represented value, assets whose ownership is recorded onchain by the issuer. Represented credit, led by Figure's $28.52B HELOC token, rose 3.20% to $44.98B over the month.",
+      "implication": "Transferable onchain credit keeps shrinking while issuer-recorded credit grows, and the monthly gains in tokenized assets are coming from Treasury funds.",
+      "evidence": [
+        "Credit holders: 206,510, up 0.59% in 30 days, across 2,750 assets",
+        "Largest credit platforms by total value: STOKR $1.1B, Maple Finance $922.3M, Centrifuge $684.7M",
+        "On December 1 the desk recorded $8.05B of distributed credit, down 6.27% in 30 days"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/credit"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: Treasury fund total and 30-day change",
+          "u": "https://app.rwa.xyz/treasuries"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-20-004",
       "date": "2026-12-20",
