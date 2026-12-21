@@ -3,6 +3,42 @@
   "updated": "2026-12-21T00:06:42-05:00",
   "entries": [
     {
+      "id": "MART-2026-12-21-002",
+      "date": "2026-12-21",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Ethereum holds $347.1M in tokenized ETFs, just ahead of BNB Chain at $338.7M",
+      "fact": "CoinGabbar reported on December 21, citing a Token Terminal chart, that tokenized ETFs hold about $1B in total, with Ethereum at $347.1M and BNB Chain at $338.7M. Crypto Briefing reported the same two figures from Token Terminal on December 20.",
+      "num": "$347.1M",
+      "numLabel": "tokenized ETF market cap on Ethereum, per Token Terminal",
+      "mech": "",
+      "mechanism": "Token Terminal adds up the market value of tokenized ETF products by the blockchain each is issued on. Ethereum and BNB Chain together hold $685.8M, about two-thirds of the roughly $1B total, and every other chain splits the rest.",
+      "implication": "Ethereum's lead is narrow: Crypto Briefing reported on December 9, from Token Terminal data, that BNB Chain posted the largest tokenized ETF gain of the past year at $339.7M, against $143M for Ethereum.",
+      "evidence": [
+        "Next chains per the chart: Solana $154.7M, X Layer $77.4M, Arbitrum One $65.7M, Robinhood Chain $38.5M",
+        "Smaller chains: Ink $12.9M, OP Mainnet $11M, Monad $5.8M, HyperEVM $2.2M",
+        "CoinGabbar says six more networks appear in the chart without readable values"
+      ],
+      "source": {
+        "n": "CoinGabbar (Token Terminal data)",
+        "u": "https://www.coingabbar.com/en/tokenized-etfs-1-billion-ethereum-bnb-chain"
+      },
+      "links": [
+        {
+          "t": "Crypto Briefing, Dec 20: Ethereum narrowly leads tokenized ETF market cap at $347.1M",
+          "u": "https://cryptobriefing.com/ethereum-leads-tokenized-etf-market-cap/"
+        },
+        {
+          "t": "Crypto Briefing, Dec 9: BNB Chain posts the largest tokenized ETF gain of the year",
+          "u": "https://cryptobriefing.com/bnb-chain-leads-tokenized-etf-growth/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
       "id": "MART-2026-12-21-001",
       "date": "2026-12-21",
       "fr": "datadesk",
