@@ -28,7 +28,8 @@
       },
       "links": [],
       "record": "Wire only",
-      "xUrl": ""
+      "xUrl": "",
+      "lead": true
     },
     {
       "id": "MART-2026-12-21-002",
@@ -96,8 +97,7 @@
         }
       ],
       "record": "Wire only",
-      "xUrl": "",
-      "lead": true
+      "xUrl": ""
     },
     {
       "id": "MART-2026-12-20-004",
