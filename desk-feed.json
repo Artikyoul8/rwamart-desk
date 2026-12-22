@@ -1,7 +1,78 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T19:20:22-05:00",
+  "updated": "2026-12-22T00:08:58-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-22-001",
+      "date": "2026-12-22",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Infrastructure",
+      "tier": "A",
+      "head": "Bloomberg and Tradeweb will support trading in DIGIT, the UK's first digital government bond",
+      "fact": "On December 21 HM Treasury said Bloomberg and Tradeweb will facilitate trading in the Digital Gilt Instrument (DIGIT) on their electronic platforms. Trades will settle on HSBC Orion or on the London Stock Exchange Group's (LSEG) digital securities depository.",
+      "num": "Q1 2027",
+      "numLabel": "by when the UK government says DIGIT will be issued",
+      "mech": "",
+      "mechanism": "DIGIT will be issued on HSBC Orion, which keeps the legal ownership record. Investors can hold it there or through LSEG's depository, which mints tokens for their beneficial interest; the two private, permissioned ledgers are linked by SWIFT messages, not a blockchain bridge.",
+      "implication": "The pilot tests whether a government bond issued on a ledger can use the trading venues and price screens gilt investors already rely on.",
+      "evidence": [
+        "Bloomberg and Tradeweb intend to show DIGIT prices from the day of issue, supporting end-of-day reference prices",
+        "DIGIT is short-dated, settles onchain and sits outside the government's main debt management program",
+        "It will also be listed on the London Stock Exchange's main market, as confirmed in July 2026",
+        "An investor event with the joint lead managers is planned for early next year; no date is set"
+      ],
+      "source": {
+        "n": "HM Treasury",
+        "u": "https://www.gov.uk/government/news/bloomberg-lseg-and-tradeweb-to-support-trading-in-uk-digital-instrument"
+      },
+      "links": [
+        {
+          "t": "LSEG: how DIGIT is held and settled across the two depositories",
+          "u": "https://www.lseg.com/content/dam/lseg/en_us/documents/faq/lseg-dsd-understanding-digit-access-and-settlement.pdf"
+        },
+        {
+          "t": "HM Treasury: July update on the platform, the depository link and the planned listing",
+          "u": "https://www.gov.uk/government/publications/update-on-the-digital-gilt-instrument-digit-pilot-issuance/update-on-the-digital-gilt-instrument-digit-pilot-issuance"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-22-002",
+      "date": "2026-12-22",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Stablecoins",
+      "tier": "A",
+      "head": "Kakao Pay and Coinbase agree to explore a Korean won stablecoin business",
+      "fact": "On December 21 South Korea's Kakao Pay said it will work with Coinbase on a won stablecoin business. The companies will review strategy and ways to widen the coin's access to global markets, and Coinbase will share its experience with use cases and infrastructure.",
+      "num": "",
+      "numLabel": "",
+      "mech": "",
+      "mechanism": "A won stablecoin is a token meant to hold the value of one Korean won. Base, Coinbase's blockchain, says the goal is a coin that is available around the clock, settles in seconds and connects the won to onchain markets.",
+      "implication": "If it is built, a won coin would give onchain payments a Korean-currency option; for now this is an agreement to explore, not a product.",
+      "evidence": [
+        "Kakao Pay's statement names no issuer, blockchain or launch date for the coin",
+        "Kakao Pay CEO Shin Won-keun also co-leads Kakao Group's stablecoin task force",
+        "The Block reports Kakao also partnered with Circle and Toss Bank in July to explore blockchain payments",
+        "A draft Korean law released in November would have bank-majority consortia issue won stablecoins, The Block reports"
+      ],
+      "source": {
+        "n": "Kakao Pay",
+        "u": "https://www.kakaopay.com/news/pr_detail?id=872&page=1"
+      },
+      "links": [
+        {
+          "t": "The Block: Kakao's earlier stablecoin deals and the draft Korean law",
+          "u": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-21-004",
       "date": "2026-12-21",
