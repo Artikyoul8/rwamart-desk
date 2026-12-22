@@ -1,7 +1,49 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T00:08:58-05:00",
+  "updated": "2026-12-22T15:38:30-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-22-004",
+      "date": "2026-12-22",
+      "fr": "mechanism",
+      "lv": 2,
+      "topic": "Institutional",
+      "tier": "A",
+      "lead": false,
+      "head": "VanEck launches VLTXX, a tokenized government money market fund aimed at stablecoin reserves, with shares recorded on Ethereum",
+      "fact": "On December 22 VanEck said investors can now get VAULT tokens, the onchain shares of the VanEck Automated U.S. Government Liquidity Trust (VLTXX), through Superstate's platform. The fund's SEC prospectus, filed December 21, says the shares are expected to be recorded on Ethereum.",
+      "num": "0.20%",
+      "numLabel": "Unitary management fee on average daily net assets, per the prospectus",
+      "mech": "whitelist",
+      "mechanism": "State Street is transfer agent and custodian, and Superstate is co-transfer agent, keeping the ownership record onchain. The prospectus says shares may only be held in wallets the co-transfer agent has verified and approved, and it can reject or suspend transfers.",
+      "implication": "The fund holds only cash, Treasuries of 93 days or less and Treasury-backed overnight repo, the reserve assets TokenPost says the GENIUS Act allows stablecoin issuers.",
+      "evidence": [
+        "VanEck release, December 22: investors can access VAULT today through Superstate",
+        "Prospectus: $1,000 minimum initial purchase, no minimum for later purchases",
+        "Prospectus: shares expected on Ethereum; CoinDesk says other networks may follow",
+        "TokenPost and CoinDesk: subscriptions and redemptions in U.S. dollars or USDC"
+      ],
+      "source": {
+        "n": "VanEck",
+        "u": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/"
+      },
+      "links": [
+        {
+          "t": "VanEck SEC prospectus for VLTXX",
+          "u": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001164/ck0001137360-20261221.htm"
+        },
+        {
+          "t": "CoinDesk: VanEck unveils tokenized money market fund on Ethereum",
+          "u": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund"
+        },
+        {
+          "t": "TokenPost: VanEck files for tokenized fund aimed at stablecoin reserves",
+          "u": "https://www.tokenpost.com/news/investing/80406"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-22-003",
       "date": "2026-12-22",
