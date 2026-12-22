@@ -3,6 +3,34 @@
   "updated": "2026-12-22T00:08:58-05:00",
   "entries": [
     {
+      "id": "MART-2026-12-22-003",
+      "date": "2026-12-22",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "lead": false,
+      "head": "57% of banks have discussed tokenized deposits at board or executive level, PYMNTS report says",
+      "fact": "PYMNTS reported on December 22 that 57% of banks have discussed tokenized deposits at the board or executive-team level. The figure comes from a PYMNTS Intelligence and The Clearing House report, \"Tokenized Deposits: Bridging On-Chain Money and Existing Payment Rails.\"",
+      "num": "57%",
+      "numLabel": "Banks that discussed tokenized deposits at board or executive level",
+      "mech": "",
+      "mechanism": "A tokenized deposit is a bank deposit recorded as a token on a ledger, so it stays a claim on the issuing bank. PYMNTS argues its value depends on how many other banks can receive it without the money leaving the tokenized network.",
+      "implication": "PYMNTS points to The Clearing House's On-Chain Money Initiative as an effort to link onchain transfers with existing payment rails, so reach across banks is the open question.",
+      "evidence": [
+        "Report: PYMNTS Intelligence and The Clearing House Real-Time Payments Tracker",
+        "Report title: Tokenized Deposits: Bridging On-Chain Money and Existing Payment Rails",
+        "PYMNTS article does not give the survey's sample size"
+      ],
+      "source": {
+        "n": "PYMNTS",
+        "u": "https://www.pymnts.com/news/banking/2026/tokenized-deposits-are-only-as-valuable-as-the-banks-they-can-reach/"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
       "id": "MART-2026-12-22-001",
       "date": "2026-12-22",
       "fr": "tape",
