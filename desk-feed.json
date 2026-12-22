@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T00:06:42-05:00",
+  "updated": "2026-12-21T19:20:22-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-21-004",
+      "date": "2026-12-21",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "XRP Ledger RWA transfers reach $2.30B in 30 days, with one Argentine energy token behind 99%",
+      "fact": "BSC News reported on December 21, citing rwa.xyz, that RWA transfers on the XRP Ledger reached $2.30B in the 30 days to December 21, up from about $187M the prior 30 days. JMWH, an energy token issued by YPF Luz through Justoken, accounted for $2.28B of that total.",
+      "num": "$2.30B",
+      "numLabel": "XRP Ledger RWA transfers in 30 days to Dec 21 (rwa.xyz via BSC News)",
+      "mech": "distribution",
+      "mechanism": "Each JMWH token stands for one megawatt-hour of electricity. BSC News says tokens are created under signed energy supply contracts and burned once the power is delivered and used.",
+      "implication": "BSC News calls the jump a rebound rather than a record, since transfers topped $8.5B in the 30 days to late September, so the monthly figure rises and falls with one product.",
+      "evidence": [
+        "Prior 30 days: about $187M in XRP Ledger RWA transfers, a rise of about 1,130%",
+        "JMWH supply 44,126,989 tokens valued at $2.42B, held by 176 addresses",
+        "Distributed tokenized assets on XRP Ledger $3.04B, up 8.9% in 30 days",
+        "Late September: transfers topped $8.5B, with JMWH at $7.45B"
+      ],
+      "source": {
+        "n": "BSC News (via CryptoNews)",
+        "u": "https://cryptonews.net/news/altcoins/33930297/"
+      },
+      "links": [
+        {
+          "t": "BSCN Debrief: XRP Ledger tokenized asset volume surges twelvefold",
+          "u": "https://paragraph.com/@bscnalpha/xrp-ledger-tokenized-asset-volume-surges-twelvefold-in-a"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-21-003",
       "date": "2026-12-21",
