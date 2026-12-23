@@ -1,7 +1,117 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T15:38:30-05:00",
+  "updated": "2026-12-23T00:06:38-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-23-001",
+      "date": "2026-12-23",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Institutional",
+      "tier": "A",
+      "head": "Vantage Bank and Custodia open Hazel Network for tokenized dollar deposits to all U.S. banks",
+      "fact": "On December 21 Vantage Bank and Custodia said Hazel Network, which lets member banks send tokenized U.S. dollar deposits to one another, is live and open to any domestic bank. Onboarding can begin now, subject to membership approval.",
+      "num": "3",
+      "numLabel": "pilot banks that exchanged tokenized deposits on November 19",
+      "mech": "permissioning",
+      "mechanism": "Each token is a deposit of the member bank that issued it, recorded on Ethereum, and only approved banks can join. Hazel runs alongside a bank’s existing core system and also gives access to the ACH and wire payment rails.",
+      "implication": "Tokenized deposits keep the money on a bank’s balance sheet. An open network gives smaller banks a way to use them without building their own chain.",
+      "evidence": [
+        "Rio Bank, Amarillo National Bank and The First National Bank of Mertzon made the November 19 transfers; Extraco Banks joined the pilot later",
+        "In October a loan payment from Vantage reached Rio Bank in under three minutes, with loan records updated in the same workflow",
+        "FedNow access is listed as “coming soon”; stablecoin features are planned for a later phase, with no date given",
+        "The release names no live member banks beyond the pilot group and gives no transfer values"
+      ],
+      "source": {
+        "n": "Vantage Bank and Custodia (PR Newswire)",
+        "u": "https://www.prnewswire.com/news-releases/hazel-network-is-now-open-pilot-banks-proved-it-now-any-domestic-bank-can-use-tokenized-deposits-302972373.html"
+      },
+      "links": [
+        {
+          "t": "PR Newswire: June white paper release on the Ethereum design",
+          "u": "https://www.prnewswire.com/news-releases/vantage-bank-and-custodia-release-white-paper-unveiling-hazel-network-302804851.html"
+        },
+        {
+          "t": "Ledger Insights: launch status and focus on community banks",
+          "u": "https://www.ledgerinsights.com/hazel-network-for-tokenized-deposits-goes-into-production/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-23-002",
+      "date": "2026-12-23",
+      "fr": "datadesk",
+      "lv": 3,
+      "topic": "Data",
+      "tier": "A",
+      "head": "Represented asset value on RWA.xyz falls 39.73% in 30 days to $272.42B, led by Canton",
+      "fact": "RWA.xyz showed $272.42B in represented asset value early on December 23, down 39.73% from 30 days earlier. Canton, which holds $224.08B of that total, fell 44.68% over the same period.",
+      "num": "$272.42B",
+      "numLabel": "represented asset value on RWA.xyz, December 23",
+      "mech": "",
+      "mechanism": "RWA.xyz calls an asset represented when its token cannot move to wallets outside the issuing platform, so the chain serves as a recordkeeping layer. Distributed assets, which can move between wallets, are counted separately.",
+      "implication": "One platform can move the represented total by a wide margin, so it is best read apart from the distributed figure, which barely changed.",
+      "evidence": [
+        "The desk’s December 22 reading of the same page was $454.36B, so most of the drop appeared within a day",
+        "Broadridge’s Distributed Ledger Repo platform is listed at $224.08B, the same figure as Canton",
+        "Distributed asset value was $41.43B, up 1.24% in 30 days",
+        "The RWA.xyz pages the desk opened give no reason for the drop, and it may reflect a data update"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/networks/canton"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: represented value by platform",
+          "u": "https://app.rwa.xyz/platforms"
+        },
+        {
+          "t": "RWA.xyz docs: definitions of distributed and represented",
+          "u": "https://docs.rwa.xyz/frameworks/tokenization-type"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-23-003",
+      "date": "2026-12-23",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Markets",
+      "tier": "A",
+      "head": "Kraken names Virgo and Abra as first xPO issuers, with Virgo’s sale expected January 4",
+      "fact": "On December 22 Kraken said crypto firms Virgo and Abra will be the first two companies to sell share-backed tokens through xPO, parent Payward’s fundraising platform. Virgo’s sale is expected to open January 4, 2027, and Abra’s later that month.",
+      "num": "2 of 3",
+      "numLabel": "issuers named for the xPO sales planned in January 2027",
+      "mech": "distribution",
+      "mechanism": "Each token is backed by one share held in a separate account by a Bermuda company. Holders are not shareholders, have no vote and cannot swap tokens for shares while the company is private.",
+      "implication": "The first named issuers turn the platform in the desk’s December 17 file into dated offerings, with terms and limits that can be checked.",
+      "evidence": [
+        "Virgo, founded in 2019, will use the token VRGOxpo; Abra, founded in 2014, will use ABRXxpo",
+        "Payward is aiming for more than $1B in total across three sales; CoinDesk says it gave no target for either company",
+        "Tokens start on Solana, with Ethereum, Ink and X Layer expected to follow",
+        "Not available in the U.S. or to U.S. persons; Kraken says xPO tokens carry more risk than xStocks"
+      ],
+      "source": {
+        "n": "Kraken",
+        "u": "https://blog.kraken.com/product/xstocks/first-xpos-coming-soon-virgo-and-abra"
+      },
+      "links": [
+        {
+          "t": "CoinDesk: undisclosed targets and the unnamed third issuer",
+          "u": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "deadline": "2027-01-04",
+      "deadlineLabel": "Launch"
+    },
     {
       "id": "MART-2026-12-22-004",
       "date": "2026-12-22",

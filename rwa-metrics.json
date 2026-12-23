@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T00:08:58-05:00",
-  "asOf": "2026-12-22",
+  "updated": "2026-12-23T00:06:38-05:00",
+  "asOf": "2026-12-23",
   "rwaxyz": {
     "distributed": {
-      "v": 41.59,
-      "chg": 2.94
+      "v": 41.43,
+      "chg": 1.24
     },
     "represented": {
-      "v": 454.36,
-      "chg": 0.62
+      "v": 272.42,
+      "chg": -39.73
     },
     "holders": {
-      "v": 6147624,
-      "chg": 4.4
+      "v": 6157564,
+      "chg": 4.16
     },
     "stablecoins": {
-      "v": 272.9,
-      "chg": -0.7
+      "v": 271.65,
+      "chg": -1.13
     },
     "segments": [
       {
         "k": "U.S. Treasury funds",
-        "v": 15.23,
-        "chg": 8.1,
+        "v": 15.2,
+        "chg": 7.93,
         "page": "https://app.rwa.xyz/treasuries"
       },
       {
         "k": "Credit",
-        "v": 7.68,
-        "chg": -6.61,
+        "v": 7.66,
+        "chg": -6.74,
         "page": "https://app.rwa.xyz/credit"
       },
       {
         "k": "Commodities",
-        "v": 7.21,
-        "chg": 4.18,
+        "v": 7.15,
+        "chg": 2.4,
         "page": "https://app.rwa.xyz/commodities"
       },
       {
         "k": "Stocks",
-        "v": 3.73,
-        "chg": 10.35,
+        "v": 3.66,
+        "chg": -3.33,
         "page": "https://app.rwa.xyz/stocks"
       }
     ],
     "networks": [
       {
         "k": "Ethereum",
-        "v": 14.73
+        "v": 14.76
       },
       {
         "k": "BNB Chain",
@@ -56,11 +56,11 @@
       },
       {
         "k": "Stellar",
-        "v": 4.92
+        "v": 4.96
       },
       {
         "k": "Solana",
-        "v": 4.73
+        "v": 4.57
       },
       {
         "k": "XRP Ledger",
@@ -78,7 +78,7 @@
       },
       {
         "k": "BUIDL",
-        "v": 2.4
+        "v": 2.3
       },
       {
         "k": "iBENJI",
@@ -90,9 +90,9 @@
       }
     ],
     "stocks": {
-      "v": 3.73,
+      "v": 3.66,
       "holders": 5230000,
-      "holdersChg": 5.18
+      "holdersChg": 4.88
     }
   }
 }
