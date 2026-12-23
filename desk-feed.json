@@ -3,6 +3,40 @@
   "updated": "2026-12-23T00:06:38-05:00",
   "entries": [
     {
+      "id": "MART-2026-12-22-005",
+      "date": "2026-12-22",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "B",
+      "head": "Tokenized equity products with more than $1M onchain reach a record 423, Crypto Briefing reports",
+      "fact": "Crypto Briefing reported on December 22 that 423 tokenized equity products now hold more than $1 million in onchain supply, a record. It compares that with more than 360 in October and does not name a data provider.",
+      "num": "423",
+      "numLabel": "Tokenized equity products with over $1M onchain supply",
+      "mech": "",
+      "mechanism": "The count only includes products with at least $1 million of tokens issued onchain. Crypto Briefing says this filters out listings with little or no money behind them.",
+      "implication": "The count tracks how many tokenized stock products have real supply behind them, not only how many have been listed.",
+      "evidence": [
+        "Crypto Briefing, Dec 22: 423 products above $1M onchain supply, a record",
+        "Crypto Briefing: more than 360 such products in October",
+        "Crypto Briefing: 1.9 million tokenized equity holders, up 73% month on month",
+        "Bitget via crypto.news, Dec 22: rToken passed $10B cumulative trading volume"
+      ],
+      "source": {
+        "n": "Crypto Briefing",
+        "u": "https://cryptobriefing.com/tokenized-equity-products-record-423/"
+      },
+      "links": [
+        {
+          "t": "crypto.news: Bitget's tokenized stock trading volume surpasses $10 billion",
+          "u": "https://crypto.news/bitgets-tokenized-stock-trading-volume-surpasses-10-billion/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
+    {
       "id": "MART-2026-12-23-001",
       "date": "2026-12-23",
       "fr": "tape",
