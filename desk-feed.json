@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T05:41:00-05:00",
+  "updated": "2026-12-23T05:42:00-05:00",
   "entries": [
     {
       "id": "MART-2026-12-23-004",
@@ -34,7 +34,7 @@
       ],
       "record": "Wire only",
       "xUrl": "",
-      "lead": false
+      "lead": true
     },
     {
       "id": "MART-2026-12-22-005",
@@ -106,7 +106,7 @@
       ],
       "record": "Wire only",
       "xUrl": "",
-      "lead": true
+      "lead": false
     },
     {
       "id": "MART-2026-12-23-002",
