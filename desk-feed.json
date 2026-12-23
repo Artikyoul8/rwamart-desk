@@ -1,7 +1,36 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T05:42:00-05:00",
+  "updated": "2026-12-23T08:25:37-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-23-005",
+      "date": "2026-12-23",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Ondo and Securitize are $193,124 apart at the top of rwa.xyz's tokenization platform table",
+      "fact": "BSC News reports that rwa.xyz data for Dec 21 shows Ondo at $4,185,813,776 and Securitize at $4,185,620,652, a gap under 0.01%. Securitize grew 18.88% in 30 days and Ondo 3.22%, BSC News says.",
+      "num": "$193,124",
+      "numLabel": "gap between Ondo and Securitize on rwa.xyz, Dec 21",
+      "mech": "",
+      "mechanism": "rwa.xyz ranks tokenization platforms by the value of assets investors can hold in their own wallets, excluding stablecoins. Securitize's rise came mostly from tokenized Treasuries, led by BlackRock's BUIDL.",
+      "implication": "The two largest issuers by this measure are now even, with Securitize's growth coming from Treasury funds and Ondo's from tokenized stocks.",
+      "evidence": [
+        "Securitize tokenized Treasuries rose from about $1.66B to $2.45B, BUIDL $2.33B (+50.64%)",
+        "Ondo tokenized stocks rose from about $853M to $956.5M; its Treasury products flat near $3.16B",
+        "Ondo: 492 assets, 630,149 holders; Securitize: 75 assets, 1,650 holders",
+        "Spiko third at $3.72B, Franklin Templeton's Benji fourth at $3.44B, of 222 platforms tracked"
+      ],
+      "source": {
+        "n": "BSC News",
+        "u": "https://bsc.news/news/ondo-securitize-tokenized-assets-tied"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-23-004",
       "date": "2026-12-23",
