@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T00:06:38-05:00",
+  "updated": "2026-12-23T05:41:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-23-004",
+      "date": "2026-12-23",
+      "fr": "tx",
+      "lv": 2,
+      "topic": "TX Network",
+      "tier": "A",
+      "head": "Breaking: MartSwap, the MART swap and farm app, now connects with the tx Super App by QR code",
+      "fact": "MartSwap, the MART swap and farm app at smartmemetoken.com/swap, now supports sign-in with the tx Super App through a QR code. Users can swap, add liquidity, stake LP tokens and claim rewards, approving each step on their phone. The feature is live on TX mainnet, where swaps and liquidity deposits have already been completed through it.",
+      "num": "3 steps",
+      "numLabel": "to sign in: tap Connect wallet, scan the QR code in the tx Super App, approve on the phone",
+      "mech": "",
+      "mechanism": "The connection uses WalletConnect, the open standard that links mobile wallets to web apps, with the Cosmos signing methods TX supports. After the user approves the connection, every transaction MartSwap prepares appears in the tx Super App for approval. Keplr is still supported for desktop users.",
+      "implication": "Until now, using MartSwap meant installing a desktop browser extension; with tx Super App sign-in, anyone holding TX on their phone can reach Cruise Control liquidity for MART in a few taps while still approving every transaction themselves.",
+      "evidence": [
+        "Network: TX mainnet (coreum-mainnet-1)",
+        "Pools: Cruise Control MART/TX and MART/USTX; staked MART-TX LP earns CCD and MART rewards",
+        "Non-custodial: private keys stay on the user's phone and MartSwap never holds funds",
+        "A pre-launch security audit added a SHA-384 check on the wallet-connection library, capped gas and slippage, and a WalletConnect project locked to the MartSwap site"
+      ],
+      "source": {
+        "n": "MART on X (@smartmemetoken)",
+        "u": "https://x.com/smartmemetoken/status/2135579563690442784"
+      },
+      "links": [
+        {
+          "t": "MartSwap",
+          "u": "https://smartmemetoken.com/swap"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-22-005",
       "date": "2026-12-22",
