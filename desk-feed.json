@@ -1,7 +1,57 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T08:25:37-05:00",
+  "updated": "2026-12-23T13:23:39-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-23-006",
+      "date": "2026-12-23",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Tokenized Stocks",
+      "tier": "A",
+      "head": "NantX explained: how Nant Global Finance plans to trade real NYSE and Nasdaq shares on a blockchain ATS from Q1 2027",
+      "fact": "Nant Global Finance says NantX, the alternative trading system run by its broker-dealer NantX Global Capital, will trade NYSE- and Nasdaq-listed shares as digital securities from the first quarter of 2027, once its Form ATS-N is effective with the SEC. Crowdfund Insider reports trading will start at 9:30 a.m. to 4 p.m. ET on weekdays, with a 0.15% fee on each executed buy or sell. Issuer applications are open; no listed company has announced it will join.",
+      "num": "0.15%",
+      "numLabel": "fee per executed buy or sell on NantX, before any broker charges (Crowdfund Insider)",
+      "mech": "orderbook",
+      "mechanism": "Shares never leave the issuer's books. Nant's transfer agent BlockAgent records the digital positions on a subledger of the issuer's shareholder register, so the CUSIP, votes and dividends stay the same, and holders move shares in and out through DTCC's Direct Registration System. Trades are pre-funded and settle instantly in U.S. dollars by smart contract. The release names no blockchain; Crowdfund Insider says it runs on Horizon Globex's ERC-20 securities system on Raneum, an Ethereum layer 2.",
+      "implication": "NantX takes the regulated route: the same listed share, reached through ordinary brokers, rather than a wrapper token or a venue under the SEC's September Innovation Exemption. Its Limit-Reprice order type was built for Regulation NMS, and on Dec 18 the SEC rescinded the trade-through and locked-quote rules, effective 180 days after Federal Register publication.",
+      "evidence": [
+        "Status: Nant says FINRA approved NantX Global Capital (formerly Arkonis Capital) to run the ATS; EconoTimes notes FINRA's public BrokerCheck record shows only a July 10 common-control link with Digital Offering",
+        "Group: Nant fully bought Horizon Globex's parent, BlockAgent and Equity Stock Transfer on Jan 2, 2026; TokenPost reported Dec 15 that it holds 24% of AOS (TradingBlock), Digital Offering and Arkonis, with full purchases awaiting FINRA",
+        "Short selling: naked shorts are barred, with a mandatory pre-borrow once regulators approve it; Soon-Shiong told The Wall Street Journal his own experience with naked shorting drove the project, per Stocktwits",
+        "Access: any U.S. or international broker-dealer can connect through branded apps or APIs and keep its clients, and may add its own fees; team includes CEO Mark Elenowitz, President Vincent Molinari and co-founder Patrick Soon-Shiong"
+      ],
+      "source": {
+        "n": "Nant Global Finance (Business Wire)",
+        "u": "https://www.businesswire.com/news/home/20261215640214/en/Nant-Global-Finance-Announces-NantX-the-First-Ever-NMS-ATS-for-Exchange-Listed-Digital-Asset-Securities"
+      },
+      "links": [
+        {
+          "t": "Crowdfund Insider: fees, trading hours and the Ethereum layer-2 platform",
+          "u": "https://www.crowdfundinsider.com/2026/12/330116-nantx-global-capital-gains-finra-approval-for-tokenized-shares-traded-on-ats/"
+        },
+        {
+          "t": "EconoTimes: what FINRA's BrokerCheck record shows",
+          "u": "https://econotimes.com/NantX-Plans-Blockchain-Settled-U-S-Equity-Trading-FINRA-Record-Shows-Common-Control-Link-1786657"
+        },
+        {
+          "t": "TokenPost: Nant's acquisitions and pending FINRA approvals",
+          "u": "https://www.tokenpost.com/news/business/75189"
+        },
+        {
+          "t": "Stocktwits: Soon-Shiong on short selling, and no ImmunityBio listing announced",
+          "u": "https://stocktwits.com/news-articles/markets/equity/ibrx-bulls-blockchain-trading-potential-game-changer-patrick-soon-shiong-nantx-finra-approval/cNdGGM4RaRZ"
+        },
+        {
+          "t": "Markets Media: SEC rescinds Regulation NMS Rules 611 and 610(e)",
+          "u": "https://www.marketsmedia.com/sec-rescinds-regulation-nms-rules-611-and-610e/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-23-005",
       "date": "2026-12-23",
