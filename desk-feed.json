@@ -1,7 +1,36 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T13:23:39-05:00",
+  "updated": "2026-12-23T14:55:16-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-23-007",
+      "date": "2026-12-23",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Ten wallets hold 97.2% of Solana's tokenized Treasuries as that market nearly tripled",
+      "fact": "CryptoSlate reports, using Birdeye data, that the top 10 wallets held 97.2% of Solana's tokenized Treasuries on Dec 22, up from 80.6% on Jan 1. The market grew from $560 million to $1.55 billion over the same period.",
+      "num": "97.2%",
+      "numLabel": "Share of Solana's tokenized Treasuries in the top 10 wallets, Dec 22",
+      "mech": "",
+      "mechanism": "Birdeye counts the tokenized Treasury balances held by each Solana wallet. Most of the growth came from a few large holders, while the balance outside the top 10 shrank.",
+      "implication": "On Solana, tokenized Treasury growth this year came almost entirely from a small number of large wallets rather than a wider holder base.",
+      "evidence": [
+        "Top 10 wallets: $1.51B of $1.55B on Dec 22, vs $451M of $560M on Jan 1",
+        "Balance outside the top 10 fell from about $109M to $43M",
+        "Largest single wallet held $579M of JPMorgan's JLTXX, 37% of the market",
+        "Four funds (JLTXX, BRSRV, SAFO, SWEEP) made up 82% of the Dec 22 market"
+      ],
+      "source": {
+        "n": "CryptoSlate (Birdeye data)",
+        "u": "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-23-006",
       "date": "2026-12-23",
