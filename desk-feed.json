@@ -1,7 +1,45 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T14:55:16-05:00",
+  "updated": "2026-12-23T18:57:08-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-23-008",
+      "date": "2026-12-23",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Institutional",
+      "tier": "A",
+      "head": "Asset Management One and Ondo sign an MoU to explore tokenizing Japanese ETFs",
+      "fact": "Asset Management One, the Mizuho and Dai-ichi Life backed manager, says it signed an MoU with Ondo Finance to explore tokenizing its ETFs and other funds on public blockchains. Ondo says AMO managed about $500 billion as of March 2026; no product or launch date has been chosen.",
+      "num": "$500B",
+      "numLabel": "Asset Management One assets under management, March 2026 (Ondo)",
+      "mech": "permissioning",
+      "mechanism": "The tokens would give exposure to AMO's existing fund products through Ondo's technology. AMO's release limits them to eligible investors who live outside the U.S. and Japan.",
+      "implication": "A large Japanese fund manager is testing token versions of its ETFs for foreign investors, with the selection and timing still open.",
+      "evidence": [
+        "AMO release dated Dec 23, 2026 confirms the MoU with Ondo Finance Inc.",
+        "Target investors: eligible residents outside the U.S. and Japan (AMO release)",
+        "Ondo says it already offers 460+ tokenized stocks and ETFs",
+        "No timeline given by either firm"
+      ],
+      "source": {
+        "n": "Asset Management One",
+        "u": "https://www.am-one.co.jp/pdf/english/197/20261223_AMOne_newsrelease.pdf"
+      },
+      "links": [
+        {
+          "t": "Ondo Finance blog",
+          "u": "https://ondo.finance/blog/ondo-finance-and-asset-management-one"
+        },
+        {
+          "t": "crypto.news",
+          "u": "https://crypto.news/ondo-japan-etf-tokenization/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-23-007",
       "date": "2026-12-23",
