@@ -1,7 +1,36 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T00:09:30-05:00",
+  "updated": "2026-12-24T07:12:34-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-24-003",
+      "date": "2026-12-24",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "B",
+      "head": "Tokenized stock listings grew 24x in 2026, but 15 tickers took 69.9% of spot volume",
+      "fact": "BeInCrypto, citing CoinGecko's 2026 tokenized equities report, says listings rose from 194 at the start of the year to 4,656 by December 13. The top 15 tickers drew $77.07B, or 69.9% of spot volume, in that period.",
+      "num": "69.9%",
+      "numLabel": "Share of tokenized stock spot volume in the top 15 tickers (CoinGecko)",
+      "mech": "orderbook",
+      "mechanism": "Each tokenized stock trades in its own onchain market, so liquidity builds ticker by ticker. Most new listings arrived after early September and drew little of the volume.",
+      "implication": "The number of tokenized stocks grew much faster than the trading spread across them, which stayed concentrated in a few names.",
+      "evidence": [
+        "Listings: 194 at the start of 2026, 4,656 by Dec 13 (CoinGecko via BeInCrypto)",
+        "Top 15 tickers: $77.07B spot volume, 69.9% of the total",
+        "NVDA, SNDK, MU, SOXL and SKHY: $29.81B, 38.7%",
+        "Monthly volume near $28B in November, a record"
+      ],
+      "source": {
+        "n": "BeInCrypto",
+        "u": "https://beincrypto.com/tokenized-stock-trading-15-tickers/"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-24-001",
       "date": "2026-12-24",
