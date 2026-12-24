@@ -1,7 +1,87 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T18:57:08-05:00",
+  "updated": "2026-12-24T00:09:30-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-24-001",
+      "date": "2026-12-24",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "French industry group sets out 17 steps to make Paris a leading European hub for tokenized stocks by 2030",
+      "fact": "On December 22 a strategic group led by France's markets regulator (AMF), the Banque de France and the French Treasury published 17 recommendations on tokenized finance. They include making Paris a leading European hub for tokenized equities by 2030 and building a pan-European clearing system for tokenized deposits.",
+      "num": "2030",
+      "numLabel": "target year for Paris as a leading European tokenized equities hub",
+      "mech": "",
+      "mechanism": "The stock proposal covers both existing shares converted into tokens and new shares issued directly on a distributed ledger. For payments, banks would run a clearing system that lets tokenized deposits move between them, with final settlement in tokenized central bank money.",
+      "implication": "The plan treats tokenized stocks, repo and bank money as parts of one market. It builds on the French commercial paper platform filed here on December 15, but its proposals are not yet rules.",
+      "evidence": [
+        "High-adoption scenario for 2035: about $2.3 trillion of tokenized equities in Europe, against $21.9 trillion in the United States",
+        "Tokenized repo is named a flagship project for Paris, with up to €8.1 trillion outstanding by 2035 in the same scenario",
+        "The group backs making the EU's DLT Pilot Regime permanent, with higher thresholds",
+        "The report says it does not represent the views of the French Treasury, the Banque de France or the AMF"
+      ],
+      "source": {
+        "n": "Banque de France",
+        "u": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+      },
+      "links": [
+        {
+          "t": "Strategic Group report: the 17 recommendations and 2035 scenarios",
+          "u": "https://www.banque-france.fr/system/files/2026-12/Groupe-Strategique-Innovation-et-Tokenisation_EN_0.pdf"
+        },
+        {
+          "t": "Cointelegraph: summary and links to related French projects",
+          "u": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-24-002",
+      "date": "2026-12-24",
+      "fr": "datadesk",
+      "lv": 3,
+      "topic": "Data",
+      "tier": "A",
+      "head": "RWA.xyz's represented asset total returns to $456.88B, a day after showing $272.42B",
+      "fact": "RWA.xyz showed $456.88B in represented asset value early on December 24, up 1.06% from 30 days earlier. The desk's reading a day earlier was $272.42B, down 39.73%. Canton accounts for most of the change, at $400.73B on its own page against $224.08B.",
+      "num": "$456.88B",
+      "numLabel": "represented asset value on RWA.xyz, read December 24",
+      "mech": "",
+      "mechanism": "RWA.xyz counts an asset as represented when its token cannot move to wallets outside the issuing platform. Nearly all of Canton's figure is one entry, Broadridge's repo platform, so a change in that single entry moves the whole total.",
+      "implication": "The 39.73% fall filed here on December 23 no longer appears in the data. One day's represented total says little without checking the largest platform behind it.",
+      "evidence": [
+        "Canton's represented value is now shown down 1.06% in 30 days; a day earlier the page showed a 44.68% fall",
+        "On Canton's page, Broadridge's repo entry is listed at $400.73B, the same figure as the network's represented total",
+        "Distributed asset value was $41.63B, up 1.67% in 30 days",
+        "Readings vary by page: the networks table lists Canton at $408.46B, and the platforms page, dated December 23, shows a $449.22B total",
+        "The pages the desk opened give no reason for the drop or the return"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/networks"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: global market overview with the 30-day changes",
+          "u": "https://app.rwa.xyz/"
+        },
+        {
+          "t": "RWA.xyz: Canton network page",
+          "u": "https://app.rwa.xyz/networks/canton"
+        },
+        {
+          "t": "RWA.xyz: represented value by platform",
+          "u": "https://app.rwa.xyz/platforms"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-23-008",
       "date": "2026-12-23",
