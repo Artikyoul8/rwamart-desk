@@ -1,7 +1,36 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T07:12:34-05:00",
+  "updated": "2026-12-24T17:06:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-24-004",
+      "date": "2026-12-24",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Tokenized Commodities",
+      "tier": "B",
+      "head": "Tokenized commodities near $7.2B, almost double this year, with one energy token holding 34%",
+      "fact": "The Block's Tokenization Briefing, citing RWA.xyz data, says tokenized commodities reached about $7.2B, nearly double the start of 2026. The JMWH energy token from Argentina's Justoken added $2.4B, about two-thirds of the growth, and now holds 34% of the value.",
+      "num": "$7.2B",
+      "numLabel": "Tokenized commodities value (RWA.xyz via The Block)",
+      "mech": "",
+      "mechanism": "Each JMWH token stands for one megawatt-hour of contracted electricity and is destroyed when the power is delivered. Gold tokens are backed by metal held in custody.",
+      "implication": "Most of this year's growth in tokenized commodities came from one energy product rather than from gold or other metals.",
+      "evidence": [
+        "Tokenized commodities: about $7.2B, nearly double the start of 2026 (RWA.xyz via The Block)",
+        "JMWH: $2.4B added this year, 34% of tokenized commodity value",
+        "Gold tokens: $1.1B added, up 31%",
+        "Silver, oil and other commodities: under 1% combined"
+      ],
+      "source": {
+        "n": "The Block",
+        "u": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-24-003",
       "date": "2026-12-24",
