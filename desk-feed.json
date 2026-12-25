@@ -1,7 +1,45 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T16:31:29-05:00",
+  "updated": "2026-12-25T18:50:03-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-25-004",
+      "date": "2026-12-25",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Stablecoins",
+      "tier": "A",
+      "head": "SBI's yen stablecoin JPYSC, at ¥32.5B issued, is set to circulate on Ethereum from Jan 6",
+      "fact": "Startale says JPYSC, issued by SBI Shinsei Trust Bank, will begin circulating on public chains on January 6, 2027, with ¥32.5B issued as of Dec 24 including lending balances. CoinGape reports that SBI VC Trade transfers will run on Ethereum mainnet only at first.",
+      "num": "¥32.5B",
+      "numLabel": "JPYSC issued as of Dec 24, 2026, including lending balances",
+      "mech": "distribution",
+      "mechanism": "SBI Shinsei Trust Bank issues JPYSC as a trust-type yen stablecoin, with the backing assets managed in trust. Since June 2026 it has been offered only inside SBI VC Trade accounts; from Jan 6 holders can withdraw it to outside wallets.",
+      "implication": "A bank-issued yen stablecoin that was held inside one exchange becomes transferable between wallets on a public chain.",
+      "evidence": [
+        "Public-chain circulation from Jan 6, 2027 (Startale announcement, Dec 25)",
+        "¥32.5B issued as of Dec 24, 2026, including lending balances (Startale)",
+        "Ethereum mainnet only at first; no Layer 2 or sidechains (CoinGape, Dec 25)",
+        "Yen tokenized MMF JYM with DigiFT planned for Jan 15, 2027 (Startale)"
+      ],
+      "source": {
+        "n": "Startale",
+        "u": "https://startale.com/ja/news/jpysc-public"
+      },
+      "links": [
+        {
+          "t": "CoinGape: SBI and Startale to launch JPYSC on Ethereum from January 6",
+          "u": "https://coingape.com/sbi-and-startale-to-launch-jpysc-stablecoin-on-ethereum-on-january-6/"
+        },
+        {
+          "t": "TokenPost: SBI and Startale set Jan. 6 for JPYSC circulation on Ethereum",
+          "u": "https://www.tokenpost.com/news/business/82205"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-25-003",
       "date": "2026-12-25",
