@@ -1,7 +1,47 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T19:58:00-05:00",
+  "updated": "2026-12-25T00:09:12-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-25-001",
+      "date": "2026-12-25",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "Treasury gives existing state-licensed stablecoin issuers up to 12 months under the GENIUS Act",
+      "fact": "On December 23 the U.S. Treasury published a final rule letting stablecoin issuers that were state-approved and already issuing before December 1, 2026 keep operating for up to 12 months from January 18, 2027. It also sets the principles for judging if state rules are similar enough to the federal framework.",
+      "num": "200%",
+      "numLabel": "cap on new issuance versus the 12 months to November 30, 2026",
+      "mech": "compliance",
+      "mechanism": "From January 18, the GENIUS Act, the federal stablecoin law, restricts who may issue payment stablecoins in the U.S. A state can certify that its regime is substantially similar to the federal one, and a federal review committee then approves or denies it; the safe harbor covers existing issuers while that process runs.",
+      "implication": "Stablecoins are a common settlement asset for tokenized funds and stocks, so the rule clarifies which state-supervised issuers can keep minting during the transition.",
+      "evidence": [
+        "New issuance must fit the issuer's ordinary business and stay within 200% of what it issued from December 1, 2025 to November 30, 2026",
+        "Issuers with up to $10B outstanding may opt for state regulation if the state regime qualifies",
+        "Relief ends early if the state is approved or finally denied, or if the issuer loses state approval or exceeds the cap",
+        "The review committee is not yet accepting state certifications; Treasury will announce the start"
+      ],
+      "source": {
+        "n": "U.S. Department of the Treasury",
+        "u": "https://home.treasury.gov/news/press-releases/sb0721"
+      },
+      "links": [
+        {
+          "t": "U.S. Treasury: full text of the final rule, with the safe harbor terms",
+          "u": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf"
+        },
+        {
+          "t": "Unchained via Yahoo Finance: who qualifies and what ends the relief",
+          "u": "https://finance.yahoo.com/markets/crypto/articles/treasury-limits-genius-act-safe-104552963.html"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true,
+      "deadline": "2027-01-18",
+      "deadlineLabel": "Rule takes effect"
+    },
     {
       "id": "MART-2026-12-24-005",
       "date": "2026-12-24",
