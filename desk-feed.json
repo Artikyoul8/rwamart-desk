@@ -1,7 +1,36 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T09:24:00-05:00",
+  "updated": "2026-12-25T16:31:29-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-25-003",
+      "date": "2026-12-25",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Stellar passes Solana in distributed tokenized RWAs at $5.06B, per rwa.xyz data",
+      "fact": "BSC News reports that rwa.xyz data for Dec 24 puts distributed RWA value on Stellar at $5.06B, about $317M ahead of Solana at $4.74B. Stellar holds 86 RWAs across 24,796 wallets, while Solana has 3,888 RWAs held by more than 1.15M wallets.",
+      "num": "$5.06B",
+      "numLabel": "Distributed RWA value on Stellar, excluding stablecoins (Dec 24)",
+      "mech": "",
+      "mechanism": "rwa.xyz counts distributed assets, tokens that can move between wallets, and leaves stablecoins out. Stellar's total rests on a few large fund issuers, while Solana's is spread across thousands of smaller assets and wallets.",
+      "implication": "The chain ranking depends on the measure: with stablecoins included, Solana's total is about $17.23B against Stellar's $5.68B.",
+      "evidence": [
+        "Stellar $5.06B vs Solana $4.74B distributed RWA value, Dec 24 (rwa.xyz)",
+        "Spiko $2.5B across nine funds and Franklin Templeton Benji $1.2B are Stellar's largest issuers",
+        "Sep 5 rwa.xyz archive: Solana $4.23B, Stellar $3.28B",
+        "Ethereum $14.88B and BNB Chain $6.73B rank first and second"
+      ],
+      "source": {
+        "n": "BSC News via cryptonews.net",
+        "u": "https://cryptonews.net/news/altcoins/33947356/"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-25-002",
       "date": "2026-12-25",
