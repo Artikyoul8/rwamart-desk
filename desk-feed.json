@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T00:09:12-05:00",
+  "updated": "2026-12-25T09:24:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-25-002",
+      "date": "2026-12-25",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Stablecoins",
+      "tier": "B",
+      "head": "Bank of Korea survey: 71% of 31 banks and brokers plan to enter stablecoins through partners",
+      "fact": "Cointelegraph reports that a Bank of Korea survey of 18 banks and 13 major securities firms, run in November, found 71% plan to enter the stablecoin business through partnerships or equity stakes, against 16.1% involved now. The bank said the largest share plan to pursue tokenized securities on their own.",
+      "num": "71%",
+      "numLabel": "Share planning stablecoin entry via partnerships or equity stakes",
+      "mech": "",
+      "mechanism": "The central bank asked lenders and brokers how they plan to enter or expand crypto businesses, covering custody, exchange stakes, tokenized securities and stablecoins. Respondents lean on partners for stablecoins but on in-house builds for tokenized securities.",
+      "implication": "Korean banks and brokers describe two different routes: partnerships for stablecoins and their own builds for tokenized securities.",
+      "evidence": [
+        "Survey of 18 banks and 13 major securities firms, run in November",
+        "71% plan stablecoin entry via partnerships or equity stakes; 16.1% involved now",
+        "About 40% plan to raise equity holdings in crypto exchanges (Cryptonomist)",
+        "Findings in a Bank of Korea financial stability report issued Dec 23 (Cryptonomist)"
+      ],
+      "source": {
+        "n": "Cointelegraph",
+        "u": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
+      },
+      "links": [
+        {
+          "t": "The Cryptonomist: 71% of surveyed banks, brokers eye stablecoin partnerships",
+          "u": "https://en.cryptonomist.ch/2026/12/25/south-korean-stablecoin-partnerships/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-25-001",
       "date": "2026-12-25",
