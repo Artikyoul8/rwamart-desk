@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T17:06:00-05:00",
+  "updated": "2026-12-24T19:58:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-24-005",
+      "date": "2026-12-24",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Tokenized Real Estate",
+      "tier": "B",
+      "head": "Stake opens a $500-minimum tokenized US healthcare real estate offer on Solana",
+      "fact": "BSC News reports that Dubai-based Stake opened its first tokenized offer on Solana on Dec 24, with a $500 minimum, a $2 million floor and a $5 million cap. The token is a share of a note backed by units in GFH's Investment Grade Healthcare Fund V, not direct ownership of a building, and is not open to US persons.",
+      "num": "$500",
+      "numLabel": "Minimum investment, five tokens at $100 each (Stake whitepaper)",
+      "mech": "whitelist",
+      "mechanism": "Buyers pass a suitability check and pay in UAE dirhams from a Stake wallet. Tokens use Solana's Token-2022 program and stay in custodial wallets run through Fireblocks, with no withdrawal to outside wallets and no secondary market at launch.",
+      "implication": "Access and transfer limits for this offer sit with the platform's custody and onboarding, so holders can't trade the tokens elsewhere at launch.",
+      "evidence": [
+        "Minimum $500, five tokens at $100 each",
+        "Raise floor $2M, cap $5M, closes by Feb 28, 2027",
+        "GFH targets about 8% yearly payouts, not guaranteed",
+        "Not open to US persons; issuer licensed by Dubai's VARA"
+      ],
+      "source": {
+        "n": "BSC News",
+        "u": "https://bsc.news/news/solana-sol-stake-tokenized-us-real-estate"
+      },
+      "links": [
+        {
+          "t": "All About RWA: GetStake story page (Coinfomania, BSC News, TronWeekly)",
+          "u": "https://aboutrwa.com/story/getstake-launches-real-estate-investing-on-solana-for-2m-users-1747742"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-24-004",
       "date": "2026-12-24",
