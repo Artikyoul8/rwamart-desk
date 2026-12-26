@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T00:06:36-05:00",
+  "updated": "2026-12-26T07:04:26-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-26-003",
+      "date": "2026-12-26",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Policy",
+      "tier": "B",
+      "head": "SEC's repeal of Rule 611 is set to take effect June 21, 2027, after Federal Register publication",
+      "fact": "Cryptonews reports that the SEC's final rule rescinding Rule 611 of Regulation NMS was published in the Federal Register on December 23, so the repeal takes effect June 21, 2027. The published text says the rule may limit trading protocols for tokenized NMS stocks.",
+      "num": "Jun 21, 2027",
+      "numLabel": "date the Rule 611 and Rule 610(e) repeal takes effect",
+      "mech": "",
+      "mechanism": "Rule 611 stops trading venues from filling orders at worse prices than protected quotes shown on other venues. Once it is gone, a venue such as an automated market maker could fill an order at a price set by its own design without routing to a better quote elsewhere.",
+      "implication": "It sets a firm date for the change the desk filed on December 18; the SEC calls any benefit to tokenized stock trading incidental, and a court challenge is underway.",
+      "evidence": [
+        "FINRA expects to issue revised guidance at least 90 days before the change, by March 23 (Cryptonews)",
+        "Five entities told the SEC by December 8 that they plan to run tokenized stock venues under a separate exemption (Cryptonews)",
+        "Citadel Securities called the proposal poorly considered and fatally flawed in a December 16 letter (Cryptonews)",
+        "The SEC voted to rescind Rules 611 and 610(e) on December 18 (SEC press release 2026-136)"
+      ],
+      "source": {
+        "n": "Cryptonews",
+        "u": "https://cryptonews.com/news/sec-rule-611-tokenized-stocks-ends-june-21-2027"
+      },
+      "links": [
+        {
+          "t": "SEC press release 2026-136: Rules 611 and 610(e) rescinded",
+          "u": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-26-001",
       "date": "2026-12-26",
