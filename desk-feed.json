@@ -1,7 +1,78 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T18:50:03-05:00",
+  "updated": "2026-12-26T00:06:36-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-26-001",
+      "date": "2026-12-26",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Infrastructure",
+      "tier": "A",
+      "head": "Bank of Japan reports two blockchain settlement tests and weighs two models for onchain central bank money",
+      "fact": "On December 24 the Bank of Japan (BOJ) published a progress report on its distributed ledger (DLT) sandbox. It covers two tests that used dummy tokenized central bank money, one for a cross-border stock transfer and one for payments between customers of different Japanese banks.",
+      "num": "2",
+      "numLabel": "models under review for bringing central bank money onchain",
+      "mech": "conditional",
+      "mechanism": "In one model the BOJ would run its own ledger carrying tokenized central bank money; in the other, its existing settlement system would connect directly to outside ledgers. In the stock test, a hashlock contract tied the payments and the share transfer together so that they settled as a single unit.",
+      "implication": "Tokenized securities need a safe settlement asset. The report sets out the trade-off: a new ledger suits 24/7 payments, while linking existing systems keeps bank liquidity in one place.",
+      "evidence": [
+        "Main collaborators: MUFG Bank, Mizuho Bank, SMBC, Nomura Securities, Nomura Research Institute and BOOSTRY",
+        "The second test linked the sandbox to an outside ledger with different technical specifications, with the asset leg simplified",
+        "The BOJ says the tests are not a judgment on whether the schemes are feasible, and banks gave no converged view on design or timing",
+        "Rollout would be phased, starting with institutions ready to use DLT; the report gives no launch date"
+      ],
+      "source": {
+        "n": "Bank of Japan",
+        "u": "https://www.boj.or.jp/paym/digital/dig261224a.pdf"
+      },
+      "links": [
+        {
+          "t": "Bank of Japan: publication list showing the December 24 release",
+          "u": "https://www.boj.or.jp/paym/digital/index.htm"
+        },
+        {
+          "t": "crypto.news: English-language summary of the report",
+          "u": "https://crypto.news/bank-of-japan-blockchain-settlement-tokenized-central-bank-money/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-26-002",
+      "date": "2026-12-26",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Institutional",
+      "tier": "B",
+      "head": "SBI plans a tokenized yen money market fund for overseas investors, starting January 15 in Singapore",
+      "fact": "SBI Global Asset Management said on December 25 that it will offer JYM, a tokenized yen money market fund, from January 15, 2027, CoinPost and NADA NEWS report. Eligible overseas investors will be able to trade it around the clock on DigiFT, a Singapore digital asset exchange.",
+      "num": "Jan 15, 2027",
+      "numLabel": "planned start date for JYM in Singapore",
+      "mech": "",
+      "mechanism": "JYM is the token form of a Cayman Islands fund that holds short-term yen government bonds, corporate bonds and deposits. Purchases and redemptions settle in USDC at launch; support for the yen stablecoin JPYSC is under consideration.",
+      "implication": "It would add a yen-denominated cash product to a tokenized fund market led by dollar Treasury funds. SBI's JPYSC stablecoin, in the December 25 desk file, is a possible settlement leg.",
+      "evidence": [
+        "The underlying fund is due to be set up on January 13, 2027",
+        "SBI Asset Management will manage it, with SBI Okasan Asset Management as sub-adviser",
+        "U.S. persons and European Economic Area residents are excluded, and the offer is not aimed at investors in Japan (CoinPost)",
+        "Principal is not guaranteed, and the announcement does not name the blockchain (CoinPost)"
+      ],
+      "source": {
+        "n": "CoinPost",
+        "u": "https://coinpost.jp/?p=753901"
+      },
+      "links": [
+        {
+          "t": "NADA NEWS: USDC settlement at launch and fund holdings",
+          "u": "https://www.nadanews.com/398283/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-25-004",
       "date": "2026-12-25",

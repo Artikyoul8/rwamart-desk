@@ -1,66 +1,66 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T00:09:12-05:00",
-  "asOf": "2026-12-25",
+  "updated": "2026-12-26T00:06:36-05:00",
+  "asOf": "2026-12-26",
   "rwaxyz": {
     "distributed": {
-      "v": 41.76,
-      "chg": 1.78
+      "v": 41.9,
+      "chg": 2.19
     },
     "represented": {
-      "v": 449.22,
-      "chg": -0.66
+      "v": 455.74,
+      "chg": 0.76
     },
     "holders": {
-      "v": 6170997,
+      "v": 6178730,
       "chg": 3.97
     },
     "stablecoins": {
-      "v": 270.74,
-      "chg": -1.18
+      "v": 271.32,
+      "chg": -0.85
     },
     "segments": [
       {
         "k": "U.S. Treasury funds",
-        "v": 15.41,
-        "chg": 9.27,
+        "v": 15.45,
+        "chg": 9.52,
         "page": "https://app.rwa.xyz/treasuries"
       },
       {
         "k": "Credit",
-        "v": 7.75,
-        "chg": -4.3,
+        "v": 7.78,
+        "chg": -4.1,
         "page": "https://app.rwa.xyz/credit"
       },
       {
         "k": "Commodities",
         "v": 7.15,
-        "chg": -2.65,
+        "chg": -2.26,
         "page": "https://app.rwa.xyz/commodities"
       },
       {
         "k": "Stocks",
         "v": 3.65,
-        "chg": 0.64,
+        "chg": 0.67,
         "page": "https://app.rwa.xyz/stocks"
       }
     ],
     "networks": [
       {
         "k": "Ethereum",
-        "v": 14.8
+        "v": 14.88
       },
       {
         "k": "BNB Chain",
-        "v": 6.72
+        "v": 6.73
       },
       {
         "k": "Stellar",
-        "v": 5.07
+        "v": 5.06
       },
       {
         "k": "Solana",
-        "v": 4.73
+        "v": 4.74
       },
       {
         "k": "XRP Ledger",
@@ -92,7 +92,7 @@
     "stocks": {
       "v": 3.65,
       "holders": 5260000,
-      "holdersChg": 4.87
+      "holdersChg": 4.7
     }
   }
 }
