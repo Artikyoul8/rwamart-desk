@@ -1,7 +1,36 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T07:04:26-05:00",
+  "updated": "2026-12-26T16:45:11-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-26-004",
+      "date": "2026-12-26",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "B",
+      "head": "Binance VIP Loans now accept 105 bStocks tokenized stocks as collateral",
+      "fact": "BSC News reports that Binance's VIP Loan desk now takes 105 bStocks tokenized stocks as collateral, so eligible users can borrow against them without selling. Binance announced the change on December 24.",
+      "num": "105",
+      "numLabel": "bStocks tokenized stocks accepted as VIP Loan collateral",
+      "mech": "conditional",
+      "mechanism": "A borrower pledges bStocks and borrows against them in an over-collateralized loan, valued with the same index price method Binance uses in Margin. Binance tells borrowers to watch their loan-to-value ratio closely.",
+      "implication": "Tokenized stocks are starting to work as collateral inside a large exchange, not only as something to trade.",
+      "evidence": [
+        "Only VIP 3 and above users can use it, and not in restricted regions (BSC News)",
+        "bStocks are offered under an approved prospectus in Abu Dhabi Global Market, are not shares and are not available to US persons (BSC News, citing Binance)",
+        "A December 23 notice added three more bStocks as collateral in Cross Margin and Portfolio Margin (BSC News)",
+        "CoinGecko's December 23 tokenized equities report ranks bStocks the largest issuer at $1.12B (BSC News)"
+      ],
+      "source": {
+        "n": "BSC News",
+        "u": "https://bsc.news/news/binance-bstocks-vip-loans-105-tokenized-stocks"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-26-003",
       "date": "2026-12-26",
