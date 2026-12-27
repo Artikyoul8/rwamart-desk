@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T00:06:28-05:00",
+  "updated": "2026-12-27T12:23:00-05:00",
   "entries": [
     {
       "id": "MART-2026-12-27-001",
@@ -39,6 +39,43 @@
       "record": "Wire only",
       "xUrl": "",
       "lead": true
+    },
+    {
+      "id": "MART-2026-12-27-002",
+      "date": "2026-12-27",
+      "fr": "datadesk",
+      "lv": 3,
+      "topic": "Data",
+      "tier": "A",
+      "head": "RWA.xyz shows represented assets up 48.91% in 30 days while the total itself stayed flat",
+      "fact": "RWA.xyz showed $455.85B in represented asset value early on December 27, up 48.91% from 30 days earlier. A day before, the desk read $455.74B and a 0.76% change, so the total barely moved.",
+      "num": "48.91%",
+      "numLabel": "30-day change RWA.xyz showed for represented assets, December 27",
+      "mech": "",
+      "mechanism": "RWA.xyz compares today's total with its own reading from 30 days earlier. A 48.91% rise implies a reading of about $306B a month ago, yet Canton alone shows $407.22B now and only a 0.54% change over the same 30 days.",
+      "implication": "The jump comes from RWA.xyz's comparison point, not from new assets. Until RWA.xyz explains it, the desk reads the represented total as flat.",
+      "evidence": [
+        "Represented value read by the desk: $454.36B on Dec 22, $455.74B on Dec 26, $455.85B on Dec 27",
+        "RWA.xyz's Canton page shows $407.22B represented, up 0.54% in 30 days",
+        "Distributed asset value was $41.90B, up 1.42% in 30 days",
+        "The RWA.xyz pages the desk opened give no reason for the change"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/platforms"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: global market overview with the 30-day changes",
+          "u": "https://app.rwa.xyz/"
+        },
+        {
+          "t": "RWA.xyz: Canton network page",
+          "u": "https://app.rwa.xyz/networks/canton"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
     },
     {
       "id": "MART-2026-12-26-005",
