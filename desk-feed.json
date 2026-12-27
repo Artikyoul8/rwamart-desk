@@ -1,7 +1,36 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T12:23:00-05:00",
+  "updated": "2026-12-27T15:21:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-27-003",
+      "date": "2026-12-27",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Commodities",
+      "tier": "B",
+      "head": "Tether Gold traded above PAX Gold on Binance in every matched five-minute interval over Christmas",
+      "fact": "TokenPost found XAUT closed above PAXG in all 702 five-minute intervals where both traded against the same quote token on Binance from Dec. 24 to Dec. 26. The median gap was 9.2 units, about 61% higher than the 5.72 units in a comparable period a week earlier.",
+      "num": "+61%",
+      "numLabel": "median XAUT-PAXG closing price gap, Christmas sample vs a week earlier",
+      "mech": "orderbook",
+      "mechanism": "Each token represents an ounce of gold, but each trades in its own Binance market, so its price comes from its own order book. TokenPost compared the last trade in each five-minute interval where both tokens traded against the same quote token.",
+      "implication": "Two tokens for the same ounce held a steady price difference on one exchange over the holiday; TokenPost says the data do not show the holiday caused it.",
+      "evidence": [
+        "Christmas sample ran 5:30 a.m. ET Dec. 24 to 5 p.m. ET Dec. 26",
+        "702 matched five-minute intervals, XAUT above PAXG in all of them",
+        "Median gap 9.2 units vs 5.72 units a week earlier",
+        "TokenPost says closing prices alone do not show an executable profit after fees"
+      ],
+      "source": {
+        "n": "TokenPost",
+        "u": "https://tokenpost.com/news/investing/82686"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-27-001",
       "date": "2026-12-27",
