@@ -1,7 +1,41 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T15:21:00-05:00",
+  "updated": "2026-12-27T18:56:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-27-004",
+      "date": "2026-12-27",
+      "fr": "mechanism",
+      "lv": 2,
+      "topic": "Institutional",
+      "tier": "B",
+      "head": "Bank of Korea plans to open its deposit token test to up to 500,000 people at nine banks in February",
+      "fact": "BSC News reports the Bank of Korea's 2027 policy plan, released Dec. 27, puts the next Project Hangang deposit token test in February 2027 for up to 500,000 people at nine banks. That is five times the 100,000 cap of the first live test, which used seven banks.",
+      "num": "500,000",
+      "numLabel": "maximum participants in the February 2027 deposit token test",
+      "mech": "distribution",
+      "mechanism": "Deposit tokens are bank deposits issued on a blockchain, and they settle in a digital currency the central bank supplies to institutions. The test widens who can hold and use them, from seven banks to nine.",
+      "implication": "Korea's central bank is moving its tokenized bank money test from a small pilot toward a wider group of users.",
+      "evidence": [
+        "Bank of Korea 2027 Monetary and Credit Policy Operation Direction, release dated Dec. 27, 2026",
+        "Monetary Policy Board adopted the plan Dec. 23, 2026",
+        "Up to 500,000 people at nine banks, from 100,000 at seven banks",
+        "Plan also keeps government bond tokenization and Project Agora on its list"
+      ],
+      "source": {
+        "n": "BSC News",
+        "u": "https://bsc.news/news/bank-of-korea-deposit-tokens-500000-test"
+      },
+      "links": [
+        {
+          "t": "Decrypt: Bank of Korea pilot phase 2 details (Jul 20)",
+          "u": "https://decrypt.co/373905/bank-of-korea-cbdc-pilot-500000-users"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-27-003",
       "date": "2026-12-27",
