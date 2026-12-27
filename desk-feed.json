@@ -1,7 +1,36 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T16:45:11-05:00",
+  "updated": "2026-12-26T19:34:50-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-26-005",
+      "date": "2026-12-26",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "A",
+      "head": "HTX adds spot trading for a tokenized Tron Inc. stock issued by Backed",
+      "fact": "HTX announced on December 25 that it launched spot trading for a tokenized stock tracking Tron Inc., which trades on Nasdaq as TRON. HTX says Backed issues the token and each one is backed 1:1 by Tron Inc. shares held by regulated custodians.",
+      "num": "1:1",
+      "numLabel": "tokens to underlying Tron Inc. shares, per HTX",
+      "mech": "",
+      "mechanism": "Backed holds real Tron Inc. shares with regulated custodians and issues one token for each share held. HTX users then trade the token on the exchange's existing spot market.",
+      "implication": "It adds a TRON-linked public company to the tokenized stocks an exchange offers, using the same backed-by-shares model as its other listings.",
+      "evidence": [
+        "HTX's tokenized stock spot trading began November 9, 2026 (HTX release)",
+        "HTX offered 41 tokenized assets, 31 stocks and 10 ETFs, by the end of November (HTX release)",
+        "HTX reports 609 million USDT in cumulative volume in the first 22 days (HTX release)",
+        "The release names no trading pair, start time or eligibility rules for this token"
+      ],
+      "source": {
+        "n": "HTX via GlobeNewswire",
+        "u": "https://www.globenewswire.com/news-release/2026/12/25/3427398/0/en/htx-launches-spot-trading-for-tokenized-tron-inc-stock-strengthening-ties-between-the-tron-ecosystem-and-us-capital-markets.html"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-26-004",
       "date": "2026-12-26",
