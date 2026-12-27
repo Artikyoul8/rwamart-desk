@@ -1,7 +1,45 @@
 {
   "schema": 1,
-  "updated": "2026-12-26T19:34:50-05:00",
+  "updated": "2026-12-27T00:06:28-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-27-001",
+      "date": "2026-12-27",
+      "fr": "datadesk",
+      "lv": 3,
+      "topic": "Stablecoins",
+      "tier": "A",
+      "head": "BlackRock's stablecoin-reserve fund BRSRV reaches $483.84M, up 856% in 30 days, with two holders",
+      "fact": "RWA.xyz showed BlackRock's Daily Reinvestment Stablecoin Reserve Vehicle (BRSRV) at $483.84M early on December 27, up 856.46% from 30 days earlier. The tokenized money market fund, launched August 3, had two holders, up from one.",
+      "num": "$483.84M",
+      "numLabel": "total asset value of BRSRV on RWA.xyz, read December 27, 2026",
+      "mech": "whitelist",
+      "mechanism": "Each token represents a share in a government money market fund. Securitize Transfer Agent keeps the official ownership record, and tokens can move only between wallets it has approved, on Ethereum, Solana or Tempo.",
+      "implication": "The fund is built to qualify as a reserve asset for U.S. payment stablecoin issuers. With two holders, its growth so far reflects very few accounts, not broad adoption.",
+      "evidence": [
+        "RWA.xyz lists $433.27M of net inflows to the fund over 30 days",
+        "Holdings are limited to cash, Treasury instruments of 93 days or less and overnight repos secured by them",
+        "Minimum initial investment is generally $3 million, per the July 31 prospectus",
+        "RWA.xyz shows a 7-day yield of 4.03% and a net asset value of $1.00"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/assets/BRSRV"
+      },
+      "links": [
+        {
+          "t": "BlackRock: fund prospectus with holdings, blockchains, wallet rules and minimum",
+          "u": "https://www.blackrock.com/cash/literature/prospectus/pro-brsrv.pdf"
+        },
+        {
+          "t": "The Block: August 3 launch of BRSRV and its companion fund",
+          "u": "https://www.theblock.co/news/business/2026-08-03-blackrock-launches-two-tokenized-money-market-funds-stablecoin-reserves-410469"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
     {
       "id": "MART-2026-12-26-005",
       "date": "2026-12-26",
