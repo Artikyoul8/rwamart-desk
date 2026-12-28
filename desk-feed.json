@@ -1,7 +1,86 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T18:56:00-05:00",
+  "updated": "2026-12-28T00:06:30-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-28-001",
+      "date": "2026-12-28",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "Japan's draft fiscal 2027 budget includes onchain finance in a ¥2.1B growth investment line",
+      "fact": "Japan's Financial Services Agency (FSA) lists onchain finance and digital payment links in a ¥2.1B growth investment line of its draft fiscal 2027 budget, approved by the Cabinet on December 25. NADA News reports a separate Cabinet plan expects ¥1.8B over three years for onchain finance projects.",
+      "num": "¥2.1B",
+      "numLabel": "FSA growth line that includes onchain finance, fiscal 2027 draft",
+      "mech": "",
+      "mechanism": "The FSA uses “onchain finance” for financial services built on blockchains that run around the clock and can link payment to trade and delivery data. The money would support specific use cases, which NADA News says the plan does not yet name.",
+      "implication": "Japan is moving from supporting onchain payment trials with legal guidance to setting aside public money for them. The budget is still a draft.",
+      "evidence": [
+        "The FSA's draft budget totals ¥36.4B, up ¥9.5B from the year before",
+        "NADA News: ¥600M in fiscal 2027, with about four use cases to start that year and rollout targeted by fiscal 2029",
+        "The FSA's onchain finance forum plans a second meeting and a public-private roadmap in early 2027",
+        "The FSA document gives no separate amount for onchain finance within the ¥2.1B"
+      ],
+      "source": {
+        "n": "Financial Services Agency of Japan",
+        "u": "https://www.fsa.go.jp/common/budget/yosan/9youkyuu-4/01.pdf"
+      },
+      "links": [
+        {
+          "t": "NADA News: the Cabinet plan's ¥1.8B three-year estimate and project targets",
+          "u": "https://www.nadanews.com/398570/"
+        },
+        {
+          "t": "FSA: onchain finance forum aims and early-2027 roadmap",
+          "u": "https://www.fsa.go.jp/singi/ai_onchain/shiryou/20260930/02.pdf"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-28-002",
+      "date": "2026-12-28",
+      "fr": "datadesk",
+      "lv": 3,
+      "topic": "Data",
+      "tier": "A",
+      "head": "Stellar accounts for $13.85T of the $25.34T in monthly stablecoin transfers shown on RWA.xyz",
+      "fact": "RWA.xyz showed $25.34T in stablecoin transfers over 30 days early on December 28, up 454.67% from 30 days earlier. Its Stellar page showed $13.85T, about 55% of that total, on a network holding $615.88M in stablecoins.",
+      "num": "$13.85T",
+      "numLabel": "30-day stablecoin transfers on Stellar, RWA.xyz, read Dec 28, 2026",
+      "mech": "",
+      "mechanism": "Transfer volume counts every movement of a token, so the same dollars can be counted many times. At these figures, each stablecoin dollar on Stellar would have moved more than 22,000 times in 30 days.",
+      "implication": "The jump should not be read as payment demand without an explanation. Supply and holder counts, which moved far less, are the steadier measures of stablecoin use.",
+      "evidence": [
+        "BSC News read Stellar's 30-day stablecoin transfers at $17.99B on RWA.xyz on December 17",
+        "Ethereum, with $135.85B in stablecoins, showed $1.58T in transfers, down 15.45%",
+        "Total stablecoin value was $271.63B, down 0.76% in 30 days, and holders rose 4.09% to 305.05M",
+        "The RWA.xyz pages the desk opened give no reason for the change"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/networks/stellar"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: stablecoin totals and monthly transfer volume",
+          "u": "https://app.rwa.xyz/stablecoins"
+        },
+        {
+          "t": "RWA.xyz: Ethereum network page for comparison",
+          "u": "https://app.rwa.xyz/networks/ethereum"
+        },
+        {
+          "t": "BSC News via CryptoNews.net: Stellar's December 17 reading",
+          "u": "https://cryptonews.net/news/altcoins/33914401/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-27-004",
       "date": "2026-12-27",

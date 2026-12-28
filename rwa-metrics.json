@@ -1,47 +1,47 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T00:06:28-05:00",
-  "asOf": "2026-12-27",
+  "updated": "2026-12-28T00:06:30-05:00",
+  "asOf": "2026-12-28",
   "rwaxyz": {
     "distributed": {
       "v": 41.9,
-      "chg": 1.42
+      "chg": 1.45
     },
     "represented": {
-      "v": 455.85,
-      "chg": 48.91
+      "v": 455.71,
+      "chg": 49.37
     },
     "holders": {
-      "v": 6181104,
-      "chg": 3.8
+      "v": 6185931,
+      "chg": 3.76
     },
     "stablecoins": {
-      "v": 271.42,
-      "chg": -0.95
+      "v": 271.63,
+      "chg": -0.76
     },
     "segments": [
       {
         "k": "U.S. Treasury funds",
         "v": 15.45,
-        "chg": 9.21,
+        "chg": 9.08,
         "page": "https://app.rwa.xyz/treasuries"
       },
       {
         "k": "Credit",
         "v": 7.79,
-        "chg": -3.94,
+        "chg": -3.86,
         "page": "https://app.rwa.xyz/credit"
       },
       {
         "k": "Commodities",
         "v": 7.16,
-        "chg": -3.87,
+        "chg": -3.88,
         "page": "https://app.rwa.xyz/commodities"
       },
       {
         "k": "Stocks",
         "v": 3.64,
-        "chg": -3.93,
+        "chg": -3.91,
         "page": "https://app.rwa.xyz/stocks"
       }
     ],
@@ -60,7 +60,7 @@
       },
       {
         "k": "Solana",
-        "v": 4.74
+        "v": 4.75
       },
       {
         "k": "XRP Ledger",
@@ -92,7 +92,7 @@
     "stocks": {
       "v": 3.64,
       "holders": 5260000,
-      "holdersChg": 4.52
+      "holdersChg": 4.48
     }
   }
 }
