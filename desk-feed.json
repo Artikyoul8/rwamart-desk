@@ -3,6 +3,35 @@
   "updated": "2026-12-28T00:06:30-05:00",
   "entries": [
     {
+      "id": "MART-2026-12-28-003",
+      "date": "2026-12-28",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "B",
+      "head": "Solana holds 40.1% of a $6.2B tokenized stock market on Token Terminal's dashboard",
+      "fact": "CoinGabbar reports that Token Terminal's tokenized stocks dashboard showed Solana at about $2.5B, or 40.1% of a $6.2B market, on December 28. BNB Chain held $1.6B (25.8%) and Ethereum $809.3M (13.1%).",
+      "num": "40.1%",
+      "numLabel": "Solana's share of tokenized stock market value, Token Terminal",
+      "mech": "",
+      "mechanism": "Token Terminal adds up the market value of tokenized stocks issued on each chain. It measures value held onchain, not trading volume.",
+      "implication": "Tokenized stock value is spread across several chains, and Solana's lead over BNB Chain and Ethereum combined is about 1.2 points.",
+      "evidence": [
+        "Dashboard totals: 15,530 stocks, 41 issuers, 21 chains, 6.7M holders",
+        "Total value up 9.6% in 30 days and 55.3% in 90 days",
+        "X Layer $417.1M (6.8%), Arbitrum One $333.0M (5.4%)",
+        "Solana's own Dec 22 post cited $670M in tokenized stock supply, a different method"
+      ],
+      "source": {
+        "n": "CoinGabbar",
+        "u": "https://www.coingabbar.com/en/solana-tokenized-stocks-2-5-billion-market-share"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
+    {
       "id": "MART-2026-12-28-001",
       "date": "2026-12-28",
       "fr": "tape",
