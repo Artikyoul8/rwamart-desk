@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T00:09:04-05:00",
+  "updated": "2026-12-29T07:05:25-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-29-003",
+      "date": "2026-12-29",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "B",
+      "head": "Stock Tokens have traded $18.8B on Uniswap on Robinhood Chain since its July launch",
+      "fact": "Crypto.news reports that Uniswap said on December 29 that Stock Tokens have traded $18.8B on Robinhood Chain since its July launch, out of $119.5B in total Uniswap volume there. Crypto.news puts the Stock Token share at about 15.7%.",
+      "num": "$18.8B",
+      "numLabel": "Stock Token volume on Uniswap on Robinhood Chain since July",
+      "mech": "",
+      "mechanism": "Stock Tokens are tokens that track US stocks and trade on a blockchain instead of a stock exchange. On Uniswap they trade against other tokens in pools that are open around the clock.",
+      "implication": "Stock Tokens are a sizable but minority share of trading on the chain, where most Uniswap volume is in other tokens.",
+      "evidence": [
+        "Uniswap's December 29 post also counted 34,900 hooks initialized on Robinhood Chain",
+        "Stock Token volume first passed $1B by August 21, per Uniswap founder Hayden Adams",
+        "Eligible investors in 120+ countries can trade 200+ Stock Tokens around the clock, per crypto.news",
+        "Memecoins made up over 80% of early DEX activity on the chain, per FalconX research cited by crypto.news"
+      ],
+      "source": {
+        "n": "crypto.news",
+        "u": "https://crypto.news/robinhood-chain-records-119-5-billion-in-uniswap-volume-in-under-six-months/"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-29-001",
       "date": "2026-12-29",
