@@ -1,7 +1,86 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T19:11:20-05:00",
+  "updated": "2026-12-29T00:09:04-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-29-001",
+      "date": "2026-12-29",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Policy",
+      "tier": "B",
+      "head": "Vietnam licenses its first crypto-asset exchange, SCEX, under a pilot that requires real-asset backing",
+      "fact": "Vietnam’s Ministry of Finance granted its first crypto-asset market license to Sacom Crypto Asset Exchange (SCEX), The Block and Tuoi Tre reported on December 28. License 01/GP-BTC, signed December 24, covers a trading market, proprietary trading, custody and an issuance platform.",
+      "num": "VND 10T",
+      "numLabel": "SCEX charter capital, equal to the minimum set for a license",
+      "mech": "permissioning",
+      "mechanism": "Under Resolution 05/2025, tokens issued in Vietnam must be backed by real assets, not securities or fiat currency, and may be offered only to foreign investors. Trades run through licensed providers and settle in Vietnamese dong.",
+      "implication": "The pilot now has a licensed venue. Its issuance rules make real-world assets the only permitted backing for new tokens, so tokenization is part of the framework from the start.",
+      "evidence": [
+        "The five-year pilot began in September 2025; foreign ownership of a licensed provider is capped at 49%",
+        "Six months after the first license, domestic investors must trade through licensed providers",
+        "SCEX told Tuoi Tre it plans tokenization services for owners of real-world assets, with those tokens aimed at foreign investors",
+        "SCEX has not announced a trading start date or a list of assets"
+      ],
+      "source": {
+        "n": "The Block",
+        "u": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936"
+      },
+      "links": [
+        {
+          "t": "Tuoi Tre: SCEX’s tokenization plans, capital and launch status",
+          "u": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm"
+        },
+        {
+          "t": "Vietnam Financial Times: license number, signing date and scope",
+          "u": "https://thoibaotaichinhvietnam.vn/viet-nam-chinh-thuc-co-san-giao-dich-tai-san-ma-hoa-duoc-cap-phep-209193.html"
+        },
+        {
+          "t": "Vietnam Law Magazine: Resolution 05 rules and the six-month provision",
+          "u": "https://vietnamlawmagazine.vn/government-resolves-to-facilitate-crypto-asset-market-operation-75266.html"
+        },
+        {
+          "t": "Allen & Gledhill: real-asset backing, foreign-investor and dong settlement rules",
+          "u": "https://www.allenandgledhill.com/vn/publication/articles/31333/establishes-digital-technology-framework-and-launches-crypto-asset-market-pilot-program"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2026-12-29-002",
+      "date": "2026-12-29",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "South Korea plans to add quantum-security checks to crypto listings and stablecoin issuance reviews",
+      "fact": "South Korea’s Financial Services Commission (FSC) set out a plan on December 28 to move the financial sector to post-quantum cryptography. Crypto-asset operators would begin converting priority systems in the fourth quarter of 2027 and extend the work to all related systems in 2028–2030.",
+      "num": "Q4 2027",
+      "numLabel": "when crypto-asset operators are due to start converting key systems",
+      "mech": "compliance",
+      "mechanism": "Post-quantum cryptography replaces the math behind today’s keys and signatures with methods designed to resist quantum computers. Until systems convert, the FSC wants wallets to limit how often public keys are exposed, since an exposed key is what such an attack would target.",
+      "implication": "Stablecoins and other onchain assets rely on the signatures that control them. The FSC’s plan makes that cryptography a matter for listing and issuance reviews.",
+      "evidence": [
+        "Exchanges would weigh an asset’s cryptographic weaknesses in listing reviews, with guidelines due for revision in the second half of 2027",
+        "Wallet guidance, targeted for the second quarter of 2027, would limit hot wallet balances and rotate addresses",
+        "Large financial firms must submit transition plans to the Financial Supervisory Service and report progress",
+        "Stablecoin issuance checks would come through rules written after digital asset legislation is enacted"
+      ],
+      "source": {
+        "n": "Financial Services Commission (Korea)",
+        "u": "https://www.fsc.go.kr/no010101/88474"
+      },
+      "links": [
+        {
+          "t": "The Block: English summary of the FSC plan and its crypto measures",
+          "u": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-28-005",
       "date": "2026-12-28",
