@@ -1,7 +1,39 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T14:31:00-05:00",
+  "updated": "2026-12-29T15:05:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-29-005",
+      "date": "2026-12-29",
+      "fr": "mechanism",
+      "lv": 2,
+      "topic": "Tokenized Stocks",
+      "tier": "A",
+      "head": "Binance will reinvest any year-end ETF distributions on 13 tokenized ETFs instead of paying cash",
+      "fact": "Binance said on December 29 that eligible holders of 13 bStocks tracking ETFs, including SPY, IWM and SOXX, will receive any year-end distribution as more of the same bStock. Binance says the net amount is reinvested after withholding taxes and fees, and the distribution is not guaranteed.",
+      "num": "13",
+      "numLabel": "ETF bStocks covered by Binance's year-end distribution notice",
+      "mech": "distribution",
+      "mechanism": "Binance reinvests any net payout into more units of the same underlying fund and passes it on as the matching bStock (EWYB for EWY, for example). Holders who keep the tokens onchain get it through a multiplier adjustment to their bStocks, and holdings in Savings or Margin are credited to the Spot Account.",
+      "implication": "Holders of these tokens get fund payouts as extra units rather than cash, and the issuer sets the final amount for each fund.",
+      "evidence": [
+        "Record dates are Dec 30 01:00 UTC for nine bStocks and Dec 31 01:00 UTC for four (SQQQB, TQQQB, UVXYB, SPYB)",
+        "Deposits, withdrawals and 1:1 conversions pause from 00:00 UTC on those dates; trading of the USDT pairs is not affected",
+        "If the issuer confirms a zero distribution, no multiplier adjustment is applied"
+      ],
+      "source": {
+        "n": "Binance",
+        "u": "https://www.binance.com/en/support/announcement/detail/3f7de2456e69446da2d40a470b86956b"
+      },
+      "links": [
+        {
+          "t": "TronWeekly",
+          "u": "https://www.tronweekly.com/binance-tokenized-etfs-prepare-for-potential/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-29-004",
       "date": "2026-12-29",
