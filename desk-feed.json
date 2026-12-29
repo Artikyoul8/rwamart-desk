@@ -1,7 +1,35 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T07:05:25-05:00",
+  "updated": "2026-12-29T14:31:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-29-004",
+      "date": "2026-12-29",
+      "fr": "tape",
+      "lv": 1,
+      "topic": "TX Network",
+      "tier": "A",
+      "head": "Breaking: TX, the tx ecosystem's native token, is now supported in Xaman, the XRP Ledger wallet",
+      "fact": "tx said on X on December 29 that TX is now in Xaman. Users can hold TX next to their XRP in Xaman and connect it to the tx DEX to trade the TX/XRP pair in a few taps, the post says. It points users to app.tx.org.",
+      "num": "TX/XRP",
+      "numLabel": "the trading pair named in tx's announcement",
+      "mech": "",
+      "mechanism": "Xaman is a self-custody wallet for the XRP Ledger. Holding a token there means adding it to the account, which sets up a trust line to its issuer, and tokens can then be traded against XRP. tx says Xaman users can connect to the tx DEX to trade TX against XRP.",
+      "implication": "What it means for both ecosystems. For tx: TX can now sit in a wallet XRP holders already use, and tx points those holders to its own DEX for TX/XRP trades, a pair already listed in the tx DEX Mini App in the tx Super App since Dec 16. For the XRP Ledger and Xaman: Xaman users get one more token they can hold beside XRP from the same app, and XRP gains a trading pair against TX on the tx DEX. How much trading follows is not known yet; the announcement gives no volumes or user numbers.",
+      "evidence": [
+        "Source: tx's announcement on X (@txEcosystem), with a tx and Xaman graphic reading \"Hold TX in Xaman\" and \"TX/XRP\"",
+        "The tx DEX is also in the tx Super App as a Mini App for XRPL assets, where TX/XRP was listed on Dec 16",
+        "Xaman's help center says holding a token there is not an endorsement of it",
+        "No news coverage or Xaman post on the listing was found on Dec 29"
+      ],
+      "source": {
+        "n": "tx on X (@txEcosystem)",
+        "u": "https://x.com/txEcosystem/status/2137961659671216554"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-29-003",
       "date": "2026-12-29",
