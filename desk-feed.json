@@ -1,7 +1,65 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T00:06:30-05:00",
+  "updated": "2026-12-28T19:11:20-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-28-005",
+      "date": "2026-12-28",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Tokenized Commodities",
+      "tier": "B",
+      "head": "Gold-backed tokens XAUt and PAXG grew 27% in 2026 to $4.3B while gold fell about 17%",
+      "fact": "TokenPost reports that the combined market value of Tether Gold (XAUt) and PAX Gold (PAXG) rose 27% from early January to $4.3B by December 28. Over the same period gold fell about 17% to below $3,600 an ounce, the article says.",
+      "num": "$4.3B",
+      "numLabel": "Combined XAUt and PAXG market value, Dec 28",
+      "mech": "",
+      "mechanism": "Each gold token is backed by physical gold held by its issuer, so its market value is the number of tokens outstanding times the gold price. Value can rise while gold falls if enough new tokens are issued.",
+      "implication": "The rise came from more tokens being issued, not from the gold price, which fell over the year.",
+      "evidence": [
+        "XAUt up about 58% to $2.8B",
+        "PAXG down about 7% to $1.5B",
+        "Tokenized commodities nearly doubled from $4B to nearly $8B since early January",
+        "TokenPost names no data provider for these figures"
+      ],
+      "source": {
+        "n": "TokenPost",
+        "u": "https://tokenpost.com/news/investing/83154"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
+    {
+      "id": "MART-2026-12-28-004",
+      "date": "2026-12-28",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Tokenized assets grew 81% to $32.6B in 2026 while bitcoin fell 45%, Yahoo Finance reports from Dune data",
+      "fact": "Yahoo Finance reports that the value of tokenized stocks, bonds and commodities grew 81% this year to $32.6B, according to Dune. It says growth slowed in the fourth quarter, with a 4% decline through Dec. 14.",
+      "num": "81%",
+      "numLabel": "Growth in tokenized asset value in 2026, Dune via Yahoo Finance",
+      "mech": "",
+      "mechanism": "Dune adds up the onchain value of tokens that represent stocks, bonds and commodities. The article does not say whether stablecoins are left out or which chains are counted.",
+      "implication": "Tokenized asset value rose through a year when bitcoin fell 45%, though the fourth quarter shows a small decline.",
+      "evidence": [
+        "Bitcoin down 45% year to date, per Yahoo Finance",
+        "DEX trading volume down 43% to $1.36T through Dec. 14, per Dune",
+        "Broadridge's blockchain platform averaged a record $397B daily in November",
+        "Nasdaq plans a tokenized stock venue in Q2 2027, pending approval"
+      ],
+      "source": {
+        "n": "Yahoo Finance",
+        "u": "https://finance.yahoo.com/markets/crypto/article/crypto-had-a-terrible-year-wall-street-is-pushing-ahead-anyway-164756022.html"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": false
+    },
     {
       "id": "MART-2026-12-28-003",
       "date": "2026-12-28",
