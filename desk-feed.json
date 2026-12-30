@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T07:10:55-05:00",
+  "updated": "2026-12-30T14:54:09-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-30-005",
+      "date": "2026-12-30",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Market data",
+      "tier": "B",
+      "head": "Securitize expects the tokenized asset market to more than double to $100B in 2027",
+      "fact": "TokenPost reported on December 30 that Securitize expects tokenized assets to reach $100 billion in 2027. Securitize says the market grew a record $16.9 billion in 2026 to $41.9 billion, with tokenized stocks up more than 400% to $3.6 billion.",
+      "num": "$100B",
+      "numLabel": "tokenized asset market Securitize expects in 2027",
+      "mech": "",
+      "mechanism": "Securitize issues tokenized funds that record ownership onchain. PANews says these figures come from Securitize's own 2026 annual review, posted on X.",
+      "implication": "These are Securitize's own figures, so they give one issuer's view of 2026 growth.",
+      "evidence": [
+        "Securitize put tokenized U.S. Treasuries at $15.4 billion (TokenPost)",
+        "Securitize says tokenized stocks rose from $700 million to $3.6 billion in 2026 (TokenPost)",
+        "Securitize added funds on TRON, Tempo, Sui, ADI Chain and Injective in 2026 and plans Stellar next (TokenPost)",
+        "PANews says the figures come from Securitize's 2026 annual review posted on X (PANews)"
+      ],
+      "source": {
+        "n": "TokenPost",
+        "u": "https://www.tokenpost.com/news/investing/84230"
+      },
+      "links": [
+        {
+          "t": "PANews: Securitize expects $100B by 2027",
+          "u": "https://panews.io/articles/01a2c7ae-5920-77da-bea2-fa49e600cfcf"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-30-004",
       "date": "2026-12-30",
