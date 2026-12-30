@@ -1,7 +1,43 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T15:05:00-05:00",
+  "updated": "2026-12-29T19:25:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-29-006",
+      "date": "2026-12-29",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Stablecoins",
+      "tier": "B",
+      "head": "Solana says stablecoin transfers on its network topped $6 trillion in 2026",
+      "fact": "Solana said stablecoin transfers on its network topped $6 trillion in 2026 and tokenized real-world assets there passed $5 billion, crypto.news reported on December 29. The Solana Foundation published its annual Network Health Report on December 28.",
+      "num": "$6 trillion",
+      "numLabel": "Stablecoin transfers on Solana in 2026, per Solana",
+      "mech": "",
+      "mechanism": "Stablecoins are tokens that track a currency such as the US dollar, and each transfer moves that value between wallets on the chain. Transfer volume counts the total value moved, not the value held.",
+      "implication": "The figure measures payments activity on one chain over the year, which is separate from how much tokenized asset value sits there.",
+      "evidence": [
+        "crypto.news (Dec 29): stablecoin transfers on Solana topped $6 trillion in 2026",
+        "crypto.news: tokenized RWAs on Solana crossed $5 billion",
+        "PANews (Dec 29) reports the same two figures, citing the Solana Foundation's 2026 Annual Review and Network Health Report"
+      ],
+      "source": {
+        "n": "crypto.news",
+        "u": "https://crypto.news/solana-stablecoin-transfers-6-trillion-2026/"
+      },
+      "links": [
+        {
+          "t": "PANews",
+          "u": "https://panews.io/articles/01a2c19a-45b7-7639-b1f4-7228f87bb197"
+        },
+        {
+          "t": "Bloomingbit",
+          "u": "https://en.bloomingbit.io/feed/news/127597"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-29-005",
       "date": "2026-12-29",
