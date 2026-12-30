@@ -1,7 +1,44 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T00:06:33-05:00",
+  "updated": "2026-12-30T07:10:55-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-30-004",
+      "date": "2026-12-30",
+      "fr": "mechanism",
+      "lv": 2,
+      "topic": "Infrastructure",
+      "tier": "B",
+      "head": "BNB Chain switches on CAS20, a token standard with built-in allowlists for stablecoins and RWAs",
+      "fact": "BSC News reported on December 29 that BNB Chain turned on CAS20 on December 28, a token standard defined in BEP-702 for stablecoins and tokenized assets. BSC News says it has not confirmed any CAS20 token in circulation yet.",
+      "num": "3",
+      "numLabel": "CAS20 features BSC News reports open for use as of Dec 29",
+      "mech": "compliance",
+      "mechanism": "CAS20 tokens run on shared code built into the chain, with optional allowlists and blocklists plus separate roles for minting, burning and seizing. Asset tokens can use a multiplier so an issuer's daily value update reprices every balance at once.",
+      "implication": "Issuers on BNB Chain can now set compliance controls at the token level when they launch.",
+      "evidence": [
+        "The Jenner hard fork added the CAS20 precompiles on December 8 (BSC News)",
+        "Each token is created as either a Stablecoin or an Asset, and that choice is permanent (BNB Chain)",
+        "CAS20 tokens use the same calls and events as BEP-20, which stays unchanged (BSC News)",
+        "BNB Chain first described CAS20 in a December 9 blog post (crypto.news)"
+      ],
+      "source": {
+        "n": "BSC News",
+        "u": "https://bsc.news/news/bnb-chain-cas20-stablecoin-token-standard-live"
+      },
+      "links": [
+        {
+          "t": "BNB Chain: CAS20 page",
+          "u": "https://www.bnbchain.org/en/cas20"
+        },
+        {
+          "t": "crypto.news: CAS20 introduction, Dec 9",
+          "u": "https://crypto.news/bnb-chain-introduces-cas20-token-standard-for-stablecoins-and-rwas/"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-30-001",
       "date": "2026-12-30",
