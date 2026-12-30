@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T00:06:30-05:00",
-  "asOf": "2026-12-28",
+  "updated": "2026-12-30T00:06:33-05:00",
+  "asOf": "2026-12-30",
   "rwaxyz": {
     "distributed": {
-      "v": 41.9,
-      "chg": 1.45
+      "v": 41.96,
+      "chg": 1.78
     },
     "represented": {
-      "v": 455.71,
-      "chg": 49.37
+      "v": 457.64,
+      "chg": 49.93
     },
     "holders": {
-      "v": 6185931,
-      "chg": 3.76
+      "v": 6226985,
+      "chg": 3.88
     },
     "stablecoins": {
-      "v": 271.63,
-      "chg": -0.76
+      "v": 271.44,
+      "chg": -0.51
     },
     "segments": [
       {
         "k": "U.S. Treasury funds",
-        "v": 15.45,
-        "chg": 9.08,
+        "v": 15.5,
+        "chg": 9.62,
         "page": "https://app.rwa.xyz/treasuries"
       },
       {
         "k": "Credit",
-        "v": 7.79,
-        "chg": -3.86,
+        "v": 7.84,
+        "chg": -3.41,
         "page": "https://app.rwa.xyz/credit"
       },
       {
         "k": "Commodities",
-        "v": 7.16,
-        "chg": -3.88,
+        "v": 7.12,
+        "chg": -3.18,
         "page": "https://app.rwa.xyz/commodities"
       },
       {
         "k": "Stocks",
-        "v": 3.64,
-        "chg": -3.91,
+        "v": 3.61,
+        "chg": -6.91,
         "page": "https://app.rwa.xyz/stocks"
       }
     ],
     "networks": [
       {
         "k": "Ethereum",
-        "v": 14.89
+        "v": 15.04
       },
       {
         "k": "BNB Chain",
@@ -60,7 +60,7 @@
       },
       {
         "k": "Solana",
-        "v": 4.75
+        "v": 4.72
       },
       {
         "k": "XRP Ledger",
@@ -69,12 +69,12 @@
     ],
     "treasuryTop": [
       {
-        "k": "USYC",
+        "k": "BUIDL",
         "v": 2.5
       },
       {
-        "k": "BUIDL",
-        "v": 2.4
+        "k": "USYC",
+        "v": 2.5
       },
       {
         "k": "USDY",
@@ -86,13 +86,13 @@
       },
       {
         "k": "BENJI",
-        "v": 1.2
+        "v": 1.1
       }
     ],
     "stocks": {
-      "v": 3.64,
-      "holders": 5260000,
-      "holdersChg": 4.48
+      "v": 3.61,
+      "holders": 5270000,
+      "holdersChg": 4.33
     }
   }
 }

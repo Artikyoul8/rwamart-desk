@@ -1,7 +1,123 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T19:25:00-05:00",
+  "updated": "2026-12-30T00:06:33-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-30-001",
+      "date": "2026-12-30",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "South Korea will let financial firms test blockchain services under a rule exemption from January 2027",
+      "fact": "South Korea's Financial Services Commission (FSC) said on December 29 that financial firms can seek exemptions from network separation rules to test blockchain in services such as remittances and payments. Designations are due to start in January 2027, and stablecoin services are excluded.",
+      "num": "January 2027",
+      "numLabel": "when the FSC plans to begin designating blockchain services",
+      "mech": "permissioning",
+      "mechanism": "Network separation rules keep a financial firm's internal systems cut off from outside networks, which has limited the use of blockchains. Approved firms can connect through a dedicated external system with security controls, while core systems stay off the chain.",
+      "implication": "The exemption gives Korean financial firms a supervised way to test blockchain services, with limits on what data can go onchain set in advance.",
+      "evidence": [
+        "Personal credit data and unique identifiers cannot be recorded onchain, even if encrypted, pseudonymized or hashed (FSC)",
+        "Reviews cover the blockchain's maturity, how widely its nodes are distributed, private key custody and fraud detection (FSC)",
+        "The Financial Security Institute checks security conditions just before each service launches (FSC)",
+        "The Block reports the scope also covers issuing and distributing financial products"
+      ],
+      "source": {
+        "n": "Financial Services Commission (South Korea)",
+        "u": "https://www.fsc.go.kr/no010101/88484"
+      },
+      "links": [
+        {
+          "t": "The Block: scope of permitted tests and the current rule",
+          "u": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955"
+        },
+        {
+          "t": "Block Media: review criteria and the network separation rule (Korean)",
+          "u": "https://www.blockmedia.co.kr/archives/1184597"
+        }
+      ],
+      "lead": true,
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-30-002",
+      "date": "2026-12-30",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "Federal judge stays CFTC approvals of single-stock perpetuals at Kalshi, Coinbase and Bitnomial",
+      "fact": "On December 29 U.S. District Judge Lorna Schofield stayed the Commodity Futures Trading Commission's (CFTC) November 3 approvals of single-stock perpetuals. She found the plaintiff, Capital Markets Alliance Association, substantially likely to show the contracts are swaps the agency could not authorize.",
+      "num": "Seven days",
+      "numLabel": "time the CFTC has to comply with the December 29 order",
+      "mech": "",
+      "mechanism": "A stock perpetual is a derivative that tracks a share price with no expiration date and no ownership of the stock. If it is a security-based swap rather than a security future, it belongs on platforms fully registered with the Securities and Exchange Commission (SEC).",
+      "implication": "The order covers derivatives, not tokenized shares, but it shows that how a stock-linked product is classified decides which regulator and which investor protections apply.",
+      "evidence": [
+        "The opinion says stock perpetuals already trade over a billion dollars per day",
+        "Kalshi offered 103 single-stock perpetuals by December 1, CoinDesk reports",
+        "The order stays in effect until final judgment unless the court dissolves or modifies it",
+        "CFTC Chairman Michael Selig said the agency plans to appeal to the Second Circuit, CoinDesk reports"
+      ],
+      "source": {
+        "n": "U.S. District Court, Southern District of New York",
+        "u": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf"
+      },
+      "links": [
+        {
+          "t": "CoinDesk: trading data and the CFTC's response",
+          "u": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial"
+        },
+        {
+          "t": "The Block: ruling summary and SEC position",
+          "u": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2026-12-30-003",
+      "date": "2026-12-30",
+      "fr": "datadesk",
+      "lv": 3,
+      "topic": "Data",
+      "tier": "A",
+      "head": "BlackRock's BUIDL moves ahead of Circle's USYC as the largest tokenized Treasury fund on RWA.xyz",
+      "fact": "RWA.xyz showed BlackRock's USD Institutional Digital Liquidity Fund (BUIDL) at $2.54B early on December 30, up 64.33% from 30 days earlier. Circle's USYC stood at $2.52B, up 15.69%, and Ondo's USDY was third at about $2.38B.",
+      "num": "$2.54B",
+      "numLabel": "BUIDL total asset value on RWA.xyz, read December 30",
+      "mech": "whitelist",
+      "mechanism": "Each BUIDL token represents a share in a fund BlackRock manages, and RWA.xyz adds up those tokens across blockchains to get its total. Only U.S. qualified purchasers and non-U.S. professional investors can hold it.",
+      "implication": "BUIDL ranked third in the December 18 desk file. The top two are now about $20M apart, in a category RWA.xyz puts at $15.50B.",
+      "evidence": [
+        "BUIDL: 106 holders and a 7-day yield of 3.98%",
+        "USYC: 28 holders, up 3.70% in 30 days",
+        "Tokenized U.S. Treasury funds total $15.50B across 122 assets, up 9.62% in 30 days",
+        "RWA.xyz's BlackRock page shows BUIDL slightly higher, at $2.59B; its fund page and Treasury ranking both show $2.54B"
+      ],
+      "source": {
+        "n": "RWA.xyz (BlackRock page)",
+        "u": "https://app.rwa.xyz/asset-managers/blackrock"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: BUIDL value, holders and eligibility",
+          "u": "https://app.rwa.xyz/assets/BUIDL"
+        },
+        {
+          "t": "RWA.xyz: USYC value and holders",
+          "u": "https://app.rwa.xyz/assets/USYC"
+        },
+        {
+          "t": "RWA.xyz: fund ranking and category total",
+          "u": "https://app.rwa.xyz/treasuries"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-29-006",
       "date": "2026-12-29",
