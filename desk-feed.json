@@ -3,6 +3,33 @@
   "updated": "2026-12-31T00:08:23-05:00",
   "entries": [
     {
+      "id": "MART-2026-12-31-004",
+      "date": "2026-12-31",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Market data",
+      "tier": "B",
+      "head": "Less of the tokenized RWA market is being used in DeFi even as total RWA value keeps growing",
+      "fact": "Kriptofoni, citing DefiLlama data for Dec 30, says active tokenized RWA value rose $2.22 billion in 30 days to $39.211 billion. It says RWA value deployed in DeFi fell $177.1 million to $4.281 billion, cutting DeFi use to 10.9% from about 12.1%.",
+      "num": "10.9%",
+      "numLabel": "share of active RWA value used in DeFi, per DefiLlama data",
+      "mech": "",
+      "mechanism": "DefiLlama tracks how much tokenized RWA value is active onchain and how much of it is deployed in DeFi protocols. Kriptofoni reads the DeFi share as a sign of how much tokenized supply is put to work, for example as collateral or liquidity, rather than simply held.",
+      "implication": "Growth in tokenized value and growth in its use inside DeFi apps are separate measures, and this month they moved in opposite directions.",
+      "evidence": [
+        "Ethereum added about $1.4 billion and XRP Ledger rose 28.4%, or $640.1 million, over 30 days (Kriptofoni)",
+        "Polygon fell $137.1 million, and Avalanche and Solana also declined (Kriptofoni)",
+        "Morpho Blue led tracked DeFi protocols with about $962.5 million in RWA value (Kriptofoni)"
+      ],
+      "source": {
+        "n": "Kriptofoni",
+        "u": "https://www.kriptofoni.com/en/rwa-tokenization-market-growth-defi-usage-decline/"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
       "id": "MART-2026-12-31-003",
       "date": "2026-12-31",
       "fr": "datadesk",
