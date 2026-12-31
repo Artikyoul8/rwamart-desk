@@ -1,7 +1,88 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T19:08:42-05:00",
+  "updated": "2026-12-31T00:08:23-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-31-001",
+      "date": "2026-12-31",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "New York adopts a stablecoin rule aligned with the GENIUS Act, effective January 18, 2027",
+      "fact": "On December 30 the New York State Department of Financial Services (DFS) adopted 23 NYCRR Part 202, which aligns its stablecoin rules with the federal GENIUS Act. It takes effect January 18, 2027, and issuers DFS has already approved get 12 months to comply.",
+      "num": "12 months",
+      "numLabel": "for issuers already approved by DFS to meet the new rule",
+      "mech": "compliance",
+      "mechanism": "A DFS-approved issuer must hold reserves limited to asset types the GENIUS Act permits, kept separately for each stablecoin brand unless DFS allows otherwise. If reserves stay below the minimum for 15 straight business days, the issuer must begin liquidating them and redeeming tokens, unless DFS extends the period.",
+      "implication": "Stablecoins are the cash side of many tokenized-asset trades, and New York-supervised issuers now have state reserve and redemption terms written to match the federal ones.",
+      "evidence": [
+        "Redemption must take no more than two business days after a request, and issuers must publish their redemption policy (Section 202.7)",
+        "Issuers must publish the composition of their reserves every month, with a certification by the CEO and CFO (Section 202.6)",
+        "The rule adds limits on reserve concentration at custodians and requires risk management programs (DFS)",
+        "New York still has to submit its regime for federal review as “substantially similar”; the committee is not yet taking applications (CoinDesk)"
+      ],
+      "source": {
+        "n": "New York State Department of Financial Services",
+        "u": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230"
+      },
+      "links": [
+        {
+          "t": "DFS: text of 23 NYCRR Part 202",
+          "u": "https://www.dfs.ny.gov/system/files/documents/2026/12/23-NYCRR-Part-202.pdf"
+        },
+        {
+          "t": "CoinDesk: status of the federal review",
+          "u": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards"
+        },
+        {
+          "t": "The Block: custodian limits and coin-listing guidance",
+          "u": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true,
+      "deadline": "2027-01-18",
+      "deadlineLabel": "Rule takes effect"
+    },
+    {
+      "id": "MART-2026-12-31-002",
+      "date": "2026-12-31",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Stablecoins",
+      "tier": "B",
+      "head": "South Korea blocks Naver Financial's purchase of Upbit operator Dunamu, citing won stablecoin risks",
+      "fact": "South Korea’s Fair Trade Commission (FTC) on December 30 barred Naver Financial from acquiring Dunamu, which runs the crypto exchange Upbit. The Korea Herald reports the FTC’s main concern was control over the issuance, distribution and payment use of won stablecoins.",
+      "num": "70%",
+      "numLabel": "approximate Upbit share of South Korea’s crypto exchange market",
+      "mech": "",
+      "mechanism": "The deal was a share swap that would have made Dunamu a wholly owned subsidiary of Naver Financial. The FTC reasoned that one group could help issue a won stablecoin, list it on Upbit and accept it through Naver Pay, while limiting rival coins.",
+      "implication": "The ruling treats stablecoin issuance, trading and payments as one chain for competition purposes, before South Korea has a legal framework for won stablecoins.",
+      "evidence": [
+        "Naver held 59% of South Korea’s online payment market last year (The Korea Herald)",
+        "Four of the FTC’s 10 competition concerns involved a future won stablecoin (Korea JoongAng Daily)",
+        "FTC staff had recommended conditional clearance; the commission found behavioral remedies insufficient (The Korea Herald)",
+        "The companies can still form partnerships or enter the stablecoin market separately (both outlets)"
+      ],
+      "source": {
+        "n": "The Korea Herald",
+        "u": "https://www.koreaherald.com/article/10984366"
+      },
+      "links": [
+        {
+          "t": "Korea JoongAng Daily: the FTC’s 10 concerns and deal structure",
+          "u": "https://www.koreajoongangdaily.com/business/naverupbit-deal-blocked-over-market-dominance-stablecoin-risks/13046809"
+        },
+        {
+          "t": "CoinDesk: deal terms and market shares",
+          "u": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-30-006",
       "date": "2026-12-30",
