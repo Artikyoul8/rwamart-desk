@@ -1,7 +1,44 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T14:54:09-05:00",
+  "updated": "2026-12-30T19:08:42-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-30-006",
+      "date": "2026-12-30",
+      "fr": "mechanism",
+      "lv": 2,
+      "topic": "Tokenized bonds",
+      "tier": "B",
+      "head": "SBI sets XRP bonus tiers for holders of its ¥10B security token bond at the March 2027 payout",
+      "fact": "SBI Holdings announced on December 29 the XRP bonus for its SBI START security token bond at the March 24, 2027 interest payment. Zaikei reports holders get ¥200, ¥1,000 or ¥2,000 in XRP depending on the size of their holding.",
+      "num": "¥2,000",
+      "numLabel": "top XRP bonus, for holdings of ¥1 million or more",
+      "mech": "distribution",
+      "mechanism": "The bond is recorded as a security token, and SBI pays the bonus on top of its regular interest. Holders claim through an SBI VC Trade account, and SBI buys the XRP at a set price on May 12, 2027.",
+      "implication": "The bonus shows how an issuer can add a crypto payout to a token bond without changing its interest terms.",
+      "evidence": [
+        "The bond was issued March 24, 2026, with ¥10 billion total, a 3-year term and 2.15% annual interest (SBI Securities)",
+        "Tiers: ¥100,000 to under ¥500,000 gets ¥200; ¥500,000 to under ¥1 million gets ¥1,000 (SBI notice, Dec 29, as reported)",
+        "XRP is priced at 6:59am Japan time on May 12, 2027 and paid by May 14, 2027 (SBI notice, Dec 29, as reported)",
+        "Only Japanese resident individuals and companies that meet the conditions qualify (SBI notice, Dec 29, as reported)"
+      ],
+      "source": {
+        "n": "Zaikei",
+        "u": "https://www.zaikei.co.jp/article/20261230/884980.html"
+      },
+      "links": [
+        {
+          "t": "SBI Holdings: notice on the ST bond bonus, Dec 29",
+          "u": "https://www.sbigroup.co.jp/news/2026/1229_16826.html"
+        },
+        {
+          "t": "DailyCoin: SBI adds XRP bonuses for security bonds",
+          "u": "https://dailycoin.com/13-5t-giant-adds-xrp-bonuses-for-security-bonds"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-30-005",
       "date": "2026-12-30",
