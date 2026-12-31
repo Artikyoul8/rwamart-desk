@@ -3,6 +3,39 @@
   "updated": "2026-12-31T00:08:23-05:00",
   "entries": [
     {
+      "id": "MART-2026-12-31-003",
+      "date": "2026-12-31",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Market data",
+      "tier": "B",
+      "head": "Monthly RWA transfer volume tripled to $111B in 2026 as Base took the lead from Ethereum",
+      "fact": "The Block's Data & Insights newsletter says monthly onchain RWA transfer volume rose from $35 billion in January to $111 billion in November. It says Base led November with a 38% share and Solana had 20%, while Ethereum's share fell from about 80% to 14%.",
+      "num": "$111B",
+      "numLabel": "monthly onchain RWA transfer volume in November, per The Block",
+      "mech": "",
+      "mechanism": "Transfer volume counts how much RWA value moves between wallets in a month, while asset value counts what is held. A chain can carry far more transfers than the value it holds when the same tokens trade many times.",
+      "implication": "Where tokenized assets are held and where they are traded are now often different chains, so value rankings and activity rankings can tell different stories.",
+      "evidence": [
+        "Onchain RWA value excluding stablecoins grew from about $25 billion to $41.6 billion this year (The Block)",
+        "Ethereum's share of RWA value fell from 83% at the start of the year to 34% by the end of November (The Block)",
+        "November transfer volume was about 58x RWA value on Base, about 39x on Robinhood Chain and about 4x on Solana (The Block)",
+        "The Block's newsletter does not name the data provider behind its figures"
+      ],
+      "source": {
+        "n": "The Block",
+        "u": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572"
+      },
+      "links": [
+        {
+          "t": "Bloomingbit: summary of The Block's year-end figures",
+          "u": "https://en.bloomingbit.io/feed/news/127724"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
       "id": "MART-2026-12-31-001",
       "date": "2026-12-31",
       "fr": "tape",
