@@ -1,7 +1,39 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T00:08:23-05:00",
+  "updated": "2026-12-31T21:25:00-05:00",
   "entries": [
+    {
+      "id": "MART-2026-12-31-005",
+      "date": "2026-12-31",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Tokenized stocks",
+      "tier": "B",
+      "head": "Wallets holding tokenized stocks grew about 31x in 2026 to 6.7 million",
+      "fact": "Coinfomania, citing Cryptopolitan and Token Terminal data, says about 6.7 million wallets held at least one tokenized public company stock by Dec 31, up from 215.6K at the start of 2026. It puts the sector's value at about $6B, with about $1.5B of that in tokenized Bullish shares.",
+      "num": "6.7M",
+      "numLabel": "wallets holding at least one tokenized stock, per Token Terminal data",
+      "mech": "",
+      "mechanism": "The count covers onchain wallets holding at least one token that represents shares of a public company. One person can hold several wallets, so it measures wallets, not people.",
+      "implication": "The wallet count grew about 31x since January, while Cryptopolitan puts the sector's value up about 458%, without saying over what period.",
+      "evidence": [
+        "Holders were 4.3M in September and below 1M at the start of July (Coinfomania)",
+        "Solana held $2.4B, or 39.6%, of tokenized stock value on Dec 31 (Coinfomania)",
+        "Excluding Bullish shares, the sector was about $4.5B (Coinfomania)"
+      ],
+      "source": {
+        "n": "Coinfomania",
+        "u": "https://coinfomania.com/tokenized-stock-holders-grow-31x-to-6-7-million/"
+      },
+      "links": [
+        {
+          "t": "Coin Alert News: Tokenized stock wallets surge 31x",
+          "u": "https://coinalertnews.com/news/2026/12/31/tokenized-stock-wallets-surge-31x"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-31-004",
       "date": "2026-12-31",
