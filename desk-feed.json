@@ -1,7 +1,34 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T07:48:35-05:00",
+  "updated": "2027-01-01T15:23:32-05:00",
   "entries": [
+    {
+      "id": "MART-2027-01-01-004",
+      "date": "2027-01-01",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Tokenized stocks",
+      "tier": "B",
+      "head": "Robinhood Chain's 200 tokenized assets count 1.62 million holders but $152M in combined value",
+      "fact": "TokenPost, citing Robinhood Chain data available as of Jan. 1, says 200 tokenized assets on the chain had 1,617,741 total holders and a combined market cap of $152.06M. It puts their trading volume at $57.28M, down 15.55% from the previous comparison period.",
+      "num": "1,617,741",
+      "numLabel": "total holders across 200 tokenized assets on Robinhood Chain, Jan 1",
+      "mech": "distribution",
+      "mechanism": "Each tokenized asset is its own token on Robinhood Chain, and TokenPost reports one total holder count across all 200. It does not say whether a wallet holding several of the assets is counted once or once per asset.",
+      "implication": "Holder counts on this chain are large next to the value held, so average positions are small.",
+      "evidence": [
+        "Combined market cap of $152.06M, up 0.58% (TokenPost, Jan 1)",
+        "SPDR S&P 500 ETF tokens led 24-hour volume at $12.56M, then NVIDIA at $11.45M and SpaceX at $7.23M (TokenPost)",
+        "Trading volume of $57.28M, down 15.55% from the previous comparison period (TokenPost)"
+      ],
+      "source": {
+        "n": "TokenPost",
+        "u": "https://tokenpost.com/news/investing/85101"
+      },
+      "links": [],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2027-01-01-003",
       "date": "2027-01-01",
