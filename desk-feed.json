@@ -1,7 +1,78 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T21:25:00-05:00",
+  "updated": "2027-01-01T00:06:45-05:00",
   "entries": [
+    {
+      "id": "MART-2027-01-01-001",
+      "date": "2027-01-01",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "Dubai's DFSA rewrites its stablecoin and tokenized securities definitions, effective January 1",
+      "fact": "On January 1 amended token rules from the Dubai Financial Services Authority (DFSA) took effect in the Dubai International Financial Centre (DIFC). A fiat stablecoin must now hold reserves in its pegged currency or assets denominated in it, and an Investment Token must be a security or derivative in token form.",
+      "num": "1 January 2027",
+      "numLabel": "date the DFSA's amended token definitions took effect",
+      "mech": "",
+      "mechanism": "The old rule looked at what a stablecoin claimed to track; the new one looks at what backs it. For tokenized securities, issuance, transfer and storage no longer all have to use distributed ledger technology, so a token with some offchain steps can qualify.",
+      "implication": "Classification now rests on the rights a token gives its holder, so a tokenized share or bond largely follows the same DIFC rules as its conventional form.",
+      "evidence": [
+        "The DFSA made the changes on December 15, 2026, after consulting on them in July",
+        "Stablecoins that miss the reserve test can still be used in the DIFC, subject to suitability assessments by firms",
+        "No transition period: the DFSA says every fiat token it has approved already meets the new definition",
+        "Named definitions of privacy tokens and devices are removed; firms must still be able to trace transactions"
+      ],
+      "source": {
+        "n": "Dubai Financial Services Authority",
+        "u": "https://dfsaen.thomsonreuters.com/sites/default/files/net_file_store/Feedback_statement_on_CP174_part_2.pdf"
+      },
+      "links": [
+        {
+          "t": "DFSA Rulebook: notice of amendments and effective date",
+          "u": "https://dfsaen.thomsonreuters.com/rulebook/notice-amendments-legislation-december-2026-0"
+        },
+        {
+          "t": "DFSA: old and new rule text, General Module",
+          "u": "https://dfsaen.thomsonreuters.com/sites/default/files/net_file_store/Appendix_1_Amendments_to_GEN_21.pdf"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": "",
+      "lead": true
+    },
+    {
+      "id": "MART-2027-01-01-002",
+      "date": "2027-01-01",
+      "fr": "datadesk",
+      "lv": 3,
+      "topic": "Data",
+      "tier": "A",
+      "head": "Distributed tokenized assets end 2026 at $42.39B on RWA.xyz, up 69.7% in a year",
+      "fact": "RWA.xyz put distributed tokenized assets, excluding stablecoins, at $42.39B on December 31, 2026, up from $24.98B a year earlier. U.S. Treasury debt was the largest class at $15.87B, and stocks grew fastest among the eight largest classes, up 414.3% to $3.52B.",
+      "num": "$42.39B",
+      "numLabel": "distributed tokenized assets on RWA.xyz, December 31, 2026",
+      "mech": "distribution",
+      "mechanism": "RWA.xyz counts an asset as distributed when its token can move to wallets outside the issuing platform and between wallets, including tokens limited to approved holders. Assets that cannot move this way are counted separately as represented.",
+      "implication": "Most of the year's growth came early: the total rose by $13.44B in the first half and $3.97B in the second, with Treasury products still the largest part.",
+      "evidence": [
+        "Month-end totals: $38.42B in June, $41.24B in November, $42.39B in December",
+        "Commodities rose 97.1% over the year to $7.08B; U.S. Treasury debt rose 74.9%",
+        "Stocks fell 11.3% over about 30 days, and commodities fell 3.3%",
+        "Represented assets, counted separately, stood at $481.92B"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/index.md"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz docs: how distributed and represented assets are defined",
+          "u": "https://docs.rwa.xyz/frameworks/tokenization-type.md"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2026-12-31-005",
       "date": "2026-12-31",
