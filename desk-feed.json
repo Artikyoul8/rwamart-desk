@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T00:06:45-05:00",
+  "updated": "2027-01-01T07:48:35-05:00",
   "entries": [
+    {
+      "id": "MART-2027-01-01-003",
+      "date": "2027-01-01",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Data",
+      "tier": "B",
+      "head": "Tokenized assets on the XRP Ledger grew about 17.6x in 2026 to $3.02B, led by one energy token",
+      "fact": "BSC News, citing rwa.xyz data, says distributed tokenized assets on the XRP Ledger, excluding stablecoins, were worth $3.02B on Dec 30, 2026, up from $171.53M a year earlier. It says the JMWH energy token accounts for $2.40B, about 79% of that value.",
+      "num": "$3.02B",
+      "numLabel": "distributed tokenized assets on the XRP Ledger, Dec 30, 2026 (rwa.xyz)",
+      "mech": "distribution",
+      "mechanism": "BSC News sets distributed value apart from represented assets, which are recorded on a chain but cannot move freely between wallets. The figure leaves out stablecoins, which rwa.xyz reports on their own.",
+      "implication": "About four fifths of the ledger's distributed value sits in a single token, so the total can move sharply if that one asset changes.",
+      "evidence": [
+        "Value peaked at $3.21B at the end of November, then fell 5.9% over 30 days (BSC News)",
+        "The XRP Ledger ranks fifth of 41 networks by distributed value; Ethereum leads at $15.02B (BSC News)",
+        "Franklin Templeton's sgBENJI holds $192.70M and Ondo's short-term U.S. government bond fund $169.77M (BSC News)",
+        "460 RWAs are held by 2,738 holders (BSC News)"
+      ],
+      "source": {
+        "n": "BSC News",
+        "u": "https://bsc.news/news/xrp-ledger-rwa-value-1662-percent"
+      },
+      "links": [
+        {
+          "t": "BSC News Debrief: tokenized asset value on XRP Ledger grows more than 17-fold",
+          "u": "https://paragraph.com/@bscnalpha/tokenized-asset-value-on-xrp-ledger-grows-more-than-17-fold"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2027-01-01-001",
       "date": "2027-01-01",
