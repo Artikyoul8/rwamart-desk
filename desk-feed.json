@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updated": "2027-01-02T00:06:35-05:00",
+  "updated": "2027-01-02T06:49:29-05:00",
   "entries": [
+    {
+      "id": "MART-2027-01-02-004",
+      "date": "2027-01-02",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Tokenized stocks",
+      "tier": "B",
+      "head": "Solana added 164,500 new tokenized stock wallets in December, the most of any network",
+      "fact": "BitcoinWorld, citing the RWA Foundation's December report, says Solana gained 164,500 new tokenized stock wallets in the past 30 days, ahead of BNB Chain at 119,000. It also cites Birdeye Research figures putting Solana's tokenized RWAs at $3.2B by Dec 10, about 2.2x for 2026.",
+      "num": "164,500",
+      "numLabel": "new tokenized stock wallets on Solana in December (RWA Foundation)",
+      "mech": "",
+      "mechanism": "The RWA Foundation's monthly report counts new tokenized stock wallets on each network over a 30-day window. Tokenized stocks are tokens that track a listed share and can move between ordinary onchain wallets.",
+      "implication": "Solana gained more new tokenized stock holders in December than any other network the RWA Foundation tracks.",
+      "evidence": [
+        "New tokenized stock wallets in December: BNB Chain 119,000, Base 26,700, X Layer 6,200, Ethereum 6,000 (RWA Foundation via BitcoinWorld)",
+        "Solana's tokenized stocks grew about 3.2x in 2026 to about $630.5M (Birdeye Research via BitcoinWorld)",
+        "Solana added $327.6M in tokenized stock value in December, the most of any chain (Birdeye via BitcoinWorld)",
+        "KuCoin's republished AMBCrypto report gives the same wallet counts"
+      ],
+      "source": {
+        "n": "BitcoinWorld",
+        "u": "https://bitcoinworld.co.in/solana-rwa-assets-grew-2-2x-in-2026-sol-still-fell-17-5-in-december"
+      },
+      "links": [
+        {
+          "t": "KuCoin News (AMBCrypto)",
+          "u": "https://www.kucoin.com/news/flash/solana-s-rwa-growth-in-2026-outpaces-competitors-despite-sol-price-drop"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2027-01-02-001",
       "date": "2027-01-02",
