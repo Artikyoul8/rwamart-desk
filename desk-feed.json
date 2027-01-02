@@ -1,7 +1,118 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T15:23:32-05:00",
+  "updated": "2027-01-02T00:06:35-05:00",
   "entries": [
+    {
+      "id": "MART-2027-01-02-001",
+      "date": "2027-01-02",
+      "fr": "tape",
+      "lv": 3,
+      "topic": "Policy",
+      "tier": "A",
+      "head": "Maryland's stablecoin law takes effect, requiring state certificates for issuers and service firms",
+      "fact": "The Maryland Stablecoin Act took effect January 1, 2027. It names the state's Office of Financial Regulation as payment stablecoin regulator and bars nondepository trust companies and credit union service organizations from stablecoin business under the act without a certificate.",
+      "num": "60 days",
+      "numLabel": "standard time for the state to rule on a completed application",
+      "mech": "compliance",
+      "mechanism": "A nondepository trust company can apply to issue stablecoins or provide services such as custody, exchange and reserve management. Credit union service organizations can apply only for the services role, and each certificate lists the exact products and powers allowed.",
+      "implication": "Stablecoins are the cash leg of many tokenized asset trades. A state certificate tied to the federal GENIUS Act defines who may issue them, hold them and manage their reserves.",
+      "evidence": [
+        "Chapter 514 (House Bill 1355) was approved by the governor on May 12, 2026, after votes of 130-1 in the House and 46-0 in the Senate",
+        "The commissioner must apply for certification of the office as a state regulator under the federal GENIUS Act of 2025",
+        "Certificate holders may not make loans, accept consumer or insured deposits, or say that customer funds are insured",
+        "The application fee equals the new bank charter examination fee, which the act cuts from $15,000 to $7,000"
+      ],
+      "source": {
+        "n": "Maryland General Assembly",
+        "u": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_514_hb1355t.pdf"
+      },
+      "links": [
+        {
+          "t": "Maryland General Assembly: bill history and votes",
+          "u": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1355?ys=2026RS"
+        },
+        {
+          "t": "Department of Legislative Services: definitions and fiscal note",
+          "u": "https://mgaleg.maryland.gov/2026RS/fnotes/bil_0005/hb1355.pdf"
+        }
+      ],
+      "lead": true,
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2027-01-02-002",
+      "date": "2027-01-02",
+      "fr": "datadesk",
+      "lv": 3,
+      "topic": "Data",
+      "tier": "A",
+      "head": "Tokenized assets on Arbitrum rise 17.92% in 30 days to $1.20B, led by Spiko's euro funds",
+      "fact": "RWA.xyz showed $1.20B in distributed tokenized assets on Arbitrum as of January 1, 2027, up 17.92% from 30 days earlier. The three largest holdings were euro fund share classes offered by Spiko, worth about $632M combined, or more than half of the total.",
+      "num": "$1.20B",
+      "numLabel": "distributed tokenized asset value on Arbitrum, January 1, 2027",
+      "mech": "distribution",
+      "mechanism": "Two of the three are share classes of a French-regulated fund that Amundi manages and Spiko tokenizes. It uses fully collateralized total return swaps with banks to seek a yield above overnight rates, and its shares can be transferred around the clock.",
+      "implication": "Growth on this network came largely from euro cash-management funds, showing that tokenized fund demand is not limited to dollar Treasury products.",
+      "evidence": [
+        "Spiko Amundi Overnight Swap Fund (EUR): $239.45M on Arbitrum, up 54.0% in 30 days",
+        "The fund's EUR D share class stood at $205.03M, and Spiko's EU T-Bills Money Market Fund at $187.86M, up 30.1%",
+        "Holders of tokenized assets on Arbitrum rose 21.44% to 18,326",
+        "Across all networks, the swap fund's main EUR class totaled $2.52B and is listed for non-U.S. investors"
+      ],
+      "source": {
+        "n": "RWA.xyz",
+        "u": "https://app.rwa.xyz/networks/arbitrum"
+      },
+      "links": [
+        {
+          "t": "RWA.xyz: swap fund total value and eligibility",
+          "u": "https://app.rwa.xyz/assets/eurSAFO"
+        },
+        {
+          "t": "Amundi: fund structure and how it works",
+          "u": "https://int.media.amundi.com/article/spiko-and-amundi-introduce-safo"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
+    {
+      "id": "MART-2027-01-02-003",
+      "date": "2027-01-02",
+      "fr": "tape",
+      "lv": 2,
+      "topic": "Policy",
+      "tier": "B",
+      "head": "South Korea's digital asset bill misses its end-2026 target over exchange and stablecoin ownership",
+      "fact": "South Korea's Digital Asset Basic Act remains stalled after lawmakers had aimed to pass it by the end of 2026, The Block reported January 1. The disputes center on a 20% cap on major shareholders of crypto exchanges and a rule that banks hold a majority of won stablecoin issuers.",
+      "num": "20%",
+      "numLabel": "proposed cap on a major shareholder's stake in a crypto exchange",
+      "mech": "compliance",
+      "mechanism": "The bill would put exchanges and won stablecoins under one framework. Stablecoins would at first come only from consortiums in which banks together own more than half, with full reserves behind the tokens.",
+      "implication": "Until the bill passes, the question of who may issue a won stablecoin, a possible settlement currency for tokenized assets in South Korea, stays open.",
+      "evidence": [
+        "Regulators could approve exchange stakes of up to 34%, and existing operators would get three years to adjust",
+        "A National Assembly committee held a public hearing on December 3, 2026; The Block says no formal review has followed",
+        "Stablecoin issuers would need at least 5 billion won in capital, about $3.7M (The Block)"
+      ],
+      "source": {
+        "n": "The Block",
+        "u": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105"
+      },
+      "links": [
+        {
+          "t": "Herald Business: December 3 hearing and bill terms",
+          "u": "https://biz.heraldcorp.com/article/10958440"
+        },
+        {
+          "t": "Financial News: opposition to the stake cap in the subcommittee",
+          "u": "https://www.fnnews.com/news/202612231444184350"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2027-01-01-004",
       "date": "2027-01-01",
