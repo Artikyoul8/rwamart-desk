@@ -1,7 +1,40 @@
 {
   "schema": 1,
-  "updated": "2027-01-02T06:49:29-05:00",
+  "updated": "2027-01-02T15:09:11-05:00",
   "entries": [
+    {
+      "id": "MART-2027-01-02-005",
+      "date": "2027-01-02",
+      "fr": "datadesk",
+      "lv": 2,
+      "topic": "Tokenized stocks",
+      "tier": "B",
+      "head": "xStocks says its tokenized stocks on Solana passed 1 million total holders",
+      "fact": "TokenPost reported on Jan 2 that xStocks announced its tokenized stock products on Solana had reached 1 million total holders. xStocks says its products make up six of the 10 most held tokenized stocks on Solana.",
+      "num": "1 million",
+      "numLabel": "total holders across xStocks products on Solana (xStocks)",
+      "mech": "",
+      "mechanism": "xStocks did not say how holders of several products were counted, and one person can control several wallets, so the figure does not show how many distinct people hold the tokens. TokenPost notes the tokens give exposure to share prices without shareholder rights or a legal claim to the underlying shares.",
+      "implication": "xStocks now counts 1 million holders across its Solana products, though the figure measures reach rather than unique investors.",
+      "evidence": [
+        "Six of the 10 most held tokenized stocks on Solana are xStocks products, incl. NVDAx, SPYx and SPCXx (xStocks via TokenPost)",
+        "TokenPost notes the announcement did not say how holders of several products were counted",
+        "CoinTurk, citing Dune data for Dec 31, lists NVDAx at $146.6M across 273,500 wallets",
+        "CoinTurk puts Solana at about 2.4 million tokenized stock wallets at the end of December"
+      ],
+      "source": {
+        "n": "TokenPost",
+        "u": "https://www.tokenpost.com/news/investing/85508"
+      },
+      "links": [
+        {
+          "t": "CoinTurk",
+          "u": "https://en.coin-turk.com/xstocks-reaches-1-million-holders-6-solana-tokenized-stocks-top-adoption-charts"
+        }
+      ],
+      "record": "Wire only",
+      "xUrl": ""
+    },
     {
       "id": "MART-2027-01-02-004",
       "date": "2027-01-02",
